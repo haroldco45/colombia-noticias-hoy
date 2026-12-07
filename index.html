@@ -19,9 +19,21 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://colombia-noticias-hoy.netlify.app/">
+<meta property="og:site_name" content="Colombia Noticias Hoy">
 <meta property="og:title" content="Colombia Noticias Hoy · Carlos Anaya">
-<meta property="og:description" content="Las noticias de Colombia del día, al minuto.">
-<meta property="og:image" content="icon-512.png">
+<meta property="og:description" content="Las noticias de Colombia del día, al minuto, con Carlos Anaya (838 mil seguidores). Colombia's news, minute by minute.">
+<meta property="og:image" content="https://colombia-noticias-hoy.netlify.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Carlos Anaya y sus reels de Colombia Noticias Hoy">
+<meta property="og:locale" content="es_CO">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Colombia Noticias Hoy · Carlos Anaya">
+<meta name="twitter:description" content="Las noticias de Colombia del día, al minuto.">
+<meta name="twitter:image" content="https://colombia-noticias-hoy.netlify.app/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,900&family=Archivo+Narrow:wght@600;700&display=swap" rel="stylesheet">
@@ -205,6 +217,30 @@ footer .nota-f{font:400 11px 'Archivo';letter-spacing:0;text-transform:none;marg
   .hoy{padding:20px 22px}
   .lista{padding:16px 22px}
 }
+/* idioma */
+.btn-ic.idioma{font:800 12px 'Archivo',sans-serif;letter-spacing:.08em;min-width:44px;justify-content:center}
+.btn-ic.idioma b{color:var(--oro)}
+.trad{color:#93c5fd;text-decoration:none;font-weight:700}
+/* tema sin muñequitos: barra de color */
+.tema .em{display:block;width:26px;height:5px;border-radius:9px;background:var(--c);margin-bottom:8px;box-shadow:0 0 12px var(--c)}
+.etq{border-left:3px solid currentColor}
+/* reels */
+.reels{margin:22px 0 6px}
+.reels .sec-h{margin-bottom:10px}
+.carril{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;scrollbar-width:none}
+.carril::-webkit-scrollbar{display:none}
+.reel{position:relative;flex:0 0 150px;aspect-ratio:9/13;border-radius:16px;overflow:hidden;scroll-snap-align:start;display:block;border:1px solid var(--line2);background:#000;animation:entra .6s both}
+.reel img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 6s ease;animation:respira 9s ease-in-out infinite alternate}
+.reel:hover img{transform:scale(1.08)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(3,6,14,.88) 62%,rgba(3,6,14,.97))}
+.reel .play{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;background:rgba(220,38,38,.92);display:grid;place-items:center;z-index:2;box-shadow:0 0 0 0 rgba(220,38,38,.6);animation:late 2s infinite}
+.reel .play svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.reel .cap{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;font:700 12.5px/1.25 'Archivo',sans-serif;color:#fff}
+.reel .cap small{display:block;color:var(--oro);font-weight:800;margin-top:4px;font-size:11px;letter-spacing:.04em}
+@keyframes respira{from{transform:scale(1)}to{transform:scale(1.07)}}
+@keyframes late{0%{box-shadow:0 0 0 0 rgba(220,38,38,.6)}70%{box-shadow:0 0 0 12px rgba(220,38,38,0)}100%{box-shadow:0 0 0 0 rgba(220,38,38,0)}}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(min-width:980px){.reel{flex-basis:180px}}
 </style>
 </head>
 <body>
@@ -219,11 +255,12 @@ footer .nota-f{font:400 11px 'Archivo';letter-spacing:0;text-transform:none;marg
   <div class="top">
     <div class="estado"><span id="punto" class="punto"></span><span id="estado-txt">Conectando…</span></div>
     <div class="acciones">
+      <button class="btn-ic idioma" id="btn-idioma" aria-label="Language / Idioma"><span id="idioma-txt"><b>ES</b> · EN</span></button>
       <button class="btn-ic" id="btn-compartir" aria-label="Compartir">
-        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v14"/></svg><span class="lbl">Compartir</span>
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v14"/></svg><span class="lbl" data-en="Share">Compartir</span>
       </button>
       <button class="btn-ic" id="btn-actualizar" aria-label="Actualizar">
-        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5M5.1 15A8 8 0 0019 17.5M18.9 9A8 8 0 005 6.5"/></svg><span class="lbl">Actualizar</span>
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5M5.1 15A8 8 0 0019 17.5M18.9 9A8 8 0 005 6.5"/></svg><span class="lbl" data-en="Refresh">Actualizar</span>
       </button>
     </div>
   </div>
@@ -234,13 +271,13 @@ footer .nota-f{font:400 11px 'Archivo';letter-spacing:0;text-transform:none;marg
       <div>
         <p class="marca">colombianoticiashoy <svg viewBox="0 0 24 24" fill="#3b82f6"><path d="M12 1l2.6 2.2 3.4-.4.9 3.3 3 1.7-1.2 3.2 1.2 3.2-3 1.7-.9 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-.9-3.3-3-1.7L3.3 13 2.1 9.8l3-1.7.9-3.3 3.4.4z"/><path d="M8 12.2l2.6 2.6L16.2 9" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
         <h1>Carlos Anaya</h1>
-        <p class="rol">Colombia Noticias Hoy · Medio de comunicación</p>
+        <p class="rol" data-en="Colombia Noticias Hoy · News outlet">Colombia Noticias Hoy · Medio de comunicación</p>
       </div>
     </div>
     <div class="cifras">
-      <div class="cifra oro"><b data-n="797" data-suf=" mil">0</b><span>Seguidores</span></div>
-      <div class="cifra"><b data-n="10.1" data-suf=" mil" data-dec="1">0</b><span>Publicaciones</span></div>
-      <div class="cifra"><b id="cifra-hoy">0</b><span>Noticias hoy</span></div>
+      <div class="cifra oro"><b data-n="838" data-suf=" mil">0</b><span data-en="Followers">Seguidores</span></div>
+      <div class="cifra"><b data-n="10.2" data-suf=" mil" data-dec="1">0</b><span data-en="Posts">Publicaciones</span></div>
+      <div class="cifra"><b id="cifra-hoy">0</b><span data-en="News today">Noticias hoy</span></div>
     </div>
     <nav class="redes">
       <a class="red" href="https://www.instagram.com/colombianoticiashoy/" target="_blank" rel="noopener">
@@ -257,20 +294,25 @@ footer .nota-f{font:400 11px 'Archivo';letter-spacing:0;text-transform:none;marg
       </a>
       <a class="red" href="https://ig.me/m/colombianoticiashoy" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="var(--oro)" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.4 8.4 0 01-9 8.4 8.6 8.6 0 01-3.8-.9L3 20l1.1-4.6A8.4 8.4 0 1121 11.5z"/></svg>
-        <span>Denuncia</span>
+        <span data-en="Tip us">Denuncia</span>
       </a>
     </nav>
     <a class="cta" href="https://www.instagram.com/colombianoticiashoy/reels/" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.1v13.8a1 1 0 001.5.9l11-6.9a1 1 0 000-1.8l-11-6.9A1 1 0 008 5.1z"/></svg>
-      Ver los reels de Carlos
+      <span data-en="Watch Carlos's reels">Ver los reels de Carlos</span>
     </a>
   </header>
+
+  <section class="sec reels" id="sec-reels">
+    <div class="sec-h"><h2><span class="vivo-dot"></span><span data-en="Latest reels">Lo último en sus reels</span></h2><small data-en="Swipe · tap to watch">Desliza · toca para ver</small></div>
+    <div class="carril" id="carril"></div>
+  </section>
 
   <main class="grid">
     <div class="col col-a">
 
       <section class="sec" id="sec-hoy">
-        <div class="sec-h"><h2><span class="vivo-dot"></span>Hoy en Colombia</h2><small id="hoy-hora"></small></div>
+        <div class="sec-h"><h2><span class="vivo-dot"></span><span data-en="Today in Colombia">Hoy en Colombia</span></h2><small id="hoy-hora"></small></div>
         <div class="hoy">
           <div class="hoy-cab"><p class="fecha-hoy" id="fecha-hoy"></p><span class="contador" id="hoy-cuenta" hidden></span></div>
           <div id="hoy-lista"><div class="sk"></div><div class="sk" style="width:70%"></div><div class="sk" style="width:85%"></div></div>
@@ -280,23 +322,23 @@ footer .nota-f{font:400 11px 'Archivo';letter-spacing:0;text-transform:none;marg
       <section class="sec" id="sec-noticias">
         <div class="sec-h"><h2 id="lista-titulo">Días anteriores</h2><small id="total-txt"></small></div>
         <form class="buscar" id="form-buscar">
-          <input id="q" type="search" placeholder="Buscar: Petro, Barrancabermeja, Ejército…" autocomplete="off" enterkeyhint="search">
-          <button type="submit">Buscar</button>
+          <input id="q" type="search" placeholder="Buscar: Petro, Barrancabermeja, Ejército…" data-en-ph="Search: Petro, Congress, Army…" autocomplete="off" enterkeyhint="search">
+          <button type="submit" data-en="Search">Buscar</button>
         </form>
         <div class="lista" id="lista"><div class="sk"></div><div class="sk" style="width:60%"></div></div>
-        <button class="mas" id="btn-mas" hidden>Ver más</button>
+        <button class="mas" id="btn-mas" hidden></button>
       </section>
 
     </div>
     <aside class="col col-b">
 
       <section class="sec" id="sec-fuerte" hidden>
-        <div class="sec-h"><h2>Lo más fuerte</h2><small id="fuerte-txt"></small></div>
+        <div class="sec-h"><h2 data-en="Top story">Lo más fuerte</h2><small id="fuerte-txt"></small></div>
         <a class="fuerte" id="fuerte" target="_blank" rel="noopener"></a>
       </section>
 
       <section class="sec" id="sec-temas">
-        <div class="sec-h"><h2>Temas</h2><small>Toca para filtrar</small></div>
+        <div class="sec-h"><h2 data-en="Topics">Temas</h2><small data-en="Tap to filter">Toca para filtrar</small></div>
         <div class="temas" id="temas"></div>
       </section>
 
@@ -304,9 +346,9 @@ footer .nota-f{font:400 11px 'Archivo';letter-spacing:0;text-transform:none;marg
   </main>
 
   <footer>
-    Software por
+    <span data-en="Software by">Software por</span>
     <b>Vibras Positivas HM</b>
-    <p class="nota-f">Titulares de medios de comunicación vía Google Noticias. Se revisan cada 30 minutos y al abrir la app.</p>
+    <p class="nota-f" data-en="Headlines from Colombian news outlets via Google News, in Spanish. Checked every 30 minutes and every time you open the app.">Titulares de medios de comunicación vía Google Noticias. Se revisan cada 30 minutos y al abrir la app.</p>
   </footer>
 </div>
 
@@ -318,13 +360,27 @@ const $ = s => document.querySelector(s);
 
 // Temas: palabras con las que se reconoce cada noticia y la búsqueda en vivo de cada uno.
 const TEMAS = [
-  { t:'Todas', em:'🇨🇴', c:'#facc15' },
-  { t:'Gobierno', em:'🏛️', c:'#facc15', p:['espriella','gobierno','presidente','ministr','casa de narino'], q:'"Abelardo de la Espriella" OR "Casa de Nariño"' },
-  { t:'Petro', em:'🔴', c:'#ef4444', p:['petro','pacto historico','izquierda'], q:'Petro OR "Pacto Histórico"' },
-  { t:'Congreso', em:'🗳️', c:'#3b82f6', p:['senado','senador','camara','congres','representante'], q:'Senado OR "Cámara de Representantes" Colombia' },
-  { t:'Fuerza Pública', em:'🎖️', c:'#22c55e', p:['policia','ejercito','militar','fuerza publica','armada','soldado','patrullero','general'], q:'"Policía Nacional" OR "Fuerzas Militares" Colombia' },
-  { t:'Justicia', em:'⚖️', c:'#a78bfa', p:['fiscal','corte','procurad','juez','captur','extradi','condena'], q:'Fiscalía OR "Corte Suprema" Colombia' },
+  { t:'Todas', c:'#facc15' },
+  { t:'Gobierno', c:'#facc15', p:['espriella','gobierno','presidente','ministr','casa de narino'], q:'"Abelardo de la Espriella" OR "Casa de Nariño"' },
+  { t:'Petro', c:'#ef4444', p:['petro','pacto historico','izquierda'], q:'Petro OR "Pacto Histórico"' },
+  { t:'Congreso', c:'#3b82f6', p:['senado','senador','camara','congres','representante'], q:'Senado OR "Cámara de Representantes" Colombia' },
+  { t:'Fuerza Pública', c:'#22c55e', p:['policia','ejercito','militar','fuerza publica','armada','soldado','patrullero','general'], q:'"Policía Nacional" OR "Fuerzas Militares" Colombia' },
+  { t:'Justicia', c:'#a78bfa', p:['fiscal','corte','procurad','juez','captur','extradi','condena'], q:'Fiscalía OR "Corte Suprema" Colombia' },
 ];
+const TEMA_EN = { 'Todas':'All', 'Gobierno':'Government', 'Petro':'Petro', 'Congreso':'Congress', 'Fuerza Pública':'Security forces', 'Justicia':'Justice' };
+// Reels recientes de @colombianoticiashoy (fotos reales tomadas del perfil, dic 2026)
+const REELS = [
+  { img:'reel-1.jpg', es:'Petro arremete contra Abelardo', en:'Petro lashes out at Abelardo', v:'226 mil' },
+  { img:'reel-2.jpg', es:'Santos quiere sentarse con Abelardo', en:'Santos wants to sit down with Abelardo', v:'62 mil' },
+  { img:'reel-3.jpg', es:'Polémica por el esposo de una concejal', en:'Controversy over a councilwoman’s husband', v:'111 mil' },
+  { img:'reel-4.jpg', es:'Petro denuncia un golpe a su cuadro', en:'Petro reports his portrait was kicked', v:'' },
+  { img:'reel-5.jpg', es:'El diésel va a subir en Colombia', en:'Diesel prices are going up in Colombia', v:'' },
+  { img:'reel-6.jpg', es:'Sacerdote desafía al régimen de Venezuela', en:'Priest defies Venezuela’s regime', v:'' },
+];
+let lang = (function(){ try{ return localStorage.getItem('cnh-lang') || ((navigator.language||'').startsWith('es') ? 'es' : 'es') }catch(e){ return 'es' } })();
+const L = (es, en) => lang === 'en' ? en : es;
+const loc = () => lang === 'en' ? 'en-US' : 'es-CO';
+const nomTema = t => L(t, TEMA_EN[t] || t);
 const VIVO_GENERAL = ['Colombia política', 'Colombia "última hora"'];
 
 let noticias = [];
@@ -337,20 +393,21 @@ let ultimaVisita = Number(leer('cnh-ultima') || 0);
 function leer(k){ try{ return localStorage.getItem(k) }catch(e){ return null } }
 function guardar(k,v){ try{ localStorage.setItem(k,v) }catch(e){} }
 const diaBogota = d => new Intl.DateTimeFormat('en-CA',{timeZone:TZ}).format(d);
-const horaBogota = d => new Intl.DateTimeFormat('es-CO',{timeZone:TZ,hour:'numeric',minute:'2-digit'}).format(d);
-const fechaLarga = d => new Intl.DateTimeFormat('es-CO',{timeZone:TZ,weekday:'long',day:'numeric',month:'long'}).format(d);
+const horaBogota = d => new Intl.DateTimeFormat(loc(),{timeZone:TZ,hour:'numeric',minute:'2-digit'}).format(d);
+const fechaLarga = d => new Intl.DateTimeFormat(loc(),{timeZone:TZ,weekday:'long',day:'numeric',month:'long'}).format(d);
 function hace(fecha){
   const s = (Date.now() - fecha) / 1000;
-  if (s < 60) return 'hace un momento';
-  if (s < 3600) return `hace ${Math.round(s/60)} min`;
-  if (s < 86400) return `hace ${Math.round(s/3600)} h`;
-  if (diaBogota(new Date(Date.now() - 86400000)) === diaBogota(new Date(fecha))) return 'ayer';
-  return new Intl.DateTimeFormat('es-CO',{timeZone:TZ,day:'numeric',month:'short'}).format(fecha);
+  if (s < 60) return L('hace un momento','just now');
+  if (s < 3600) return L(`hace ${Math.round(s/60)} min`, `${Math.round(s/60)} min ago`);
+  if (s < 86400) return L(`hace ${Math.round(s/3600)} h`, `${Math.round(s/3600)} h ago`);
+  if (diaBogota(new Date(Date.now() - 86400000)) === diaBogota(new Date(fecha))) return L('ayer','yesterday');
+  return new Intl.DateTimeFormat(loc(),{timeZone:TZ,day:'numeric',month:'short'}).format(fecha);
 }
 function esc(t=''){ return String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])) }
 function sinTildes(t=''){ return t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase() }
 function clave(t){ return sinTildes(t).replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim().slice(0,70) }
 function plural(n, s, p){ return `${n} ${n===1?s:(p||s+'s')}` }
+const pl = (n, es, esP, en, enP) => lang === 'en' ? plural(n, en, enP) : plural(n, es, esP);
 function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('ver'); clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove('ver'),2600) }
 function estado(txt, tipo){ $('#estado-txt').textContent = txt; $('#punto').className = 'punto ' + (tipo||'') }
 function temaDe(n){
@@ -366,7 +423,7 @@ function contar(el, hasta, dec=0, suf=''){
   el.dataset.v = hasta;
   const paso = t => {
     const k = Math.min(1, (t - ini) / dur), e = 1 - Math.pow(1 - k, 3);
-    el.textContent = (desde + (hasta - desde) * e).toLocaleString('es-CO',{minimumFractionDigits:dec,maximumFractionDigits:dec}) + suf;
+    el.textContent = (desde + (hasta - desde) * e).toLocaleString(loc(),{minimumFractionDigits:dec,maximumFractionDigits:dec}) + suf;
     if (k < 1) requestAnimationFrame(paso);
   };
   requestAnimationFrame(paso);
@@ -458,11 +515,11 @@ function tarjeta(g, i=0){
   const [p, ...resto] = g.notas;
   const nueva = ultimaVisita && g.fecha > ultimaVisita;
   const otros = g.medios.slice(1);
-  const resumen = otros.length ? `También: ${otros.slice(0,3).join(', ')}${otros.length>3?` y ${otros.length-3} más`:''}` : `${plural(resto.length,'nota más','notas más')} del mismo medio`;
+  const resumen = otros.length ? L('También: ','Also: ') + otros.slice(0,3).join(', ') + (otros.length>3 ? L(` y ${otros.length-3} más`, ` and ${otros.length-3} more`) : '') : L(`${plural(resto.length,'nota más','notas más')} del mismo medio`, `${resto.length} more from the same outlet`);
   const tm = TEMAS.find(x => x.t === g.tema);
   return `<article class="nota" style="animation-delay:${Math.min(i,8)*55}ms">
     <a href="${esc(p.enlace)}" target="_blank" rel="noopener"><h3>${esc(p.titulo)}</h3></a>
-    <div class="meta">${nueva?'<span class="nuevo">Nuevo</span>':''}<span class="fuente">${esc(p.fuente||'Medio')}</span><span>${hace(new Date(p.fecha))}</span>${tm?`<span class="etq">${tm.em} ${esc(tm.t)}</span>`:''}${g.medios.length>1?`<span class="medios">${g.medios.length} medios</span>`:''}</div>
+    <div class="meta">${nueva?`<span class="nuevo">${L('Nuevo','New')}</span>`:''}<span class="fuente">${esc(p.fuente||L('Medio','Outlet'))}</span><span>${hace(new Date(p.fecha))}</span>${tm?`<span class="etq" style="color:${tm.c}">${esc(nomTema(tm.t))}</span>`:''}${g.medios.length>1?`<span class="medios">${g.medios.length} ${L('medios','outlets')}</span>`:''}${lang==='en'?`<a class="trad" href="https://translate.google.com/?sl=es&tl=en&op=translate&text=${encodeURIComponent(p.titulo)}" target="_blank" rel="noopener">Translate</a>`:''}</div>
     ${resto.length ? `<details class="otros"><summary>${esc(resumen)} ${flecha}</summary>
       <ul>${resto.map(n => `<li><a href="${esc(n.enlace)}" target="_blank" rel="noopener"><b>${esc(n.fuente||'Medio')} · ${hace(new Date(n.fecha))}</b>${esc(n.titulo)}</a></li>`).join('')}</ul>
     </details>` : ''}
@@ -484,18 +541,18 @@ function pintarTicker(grupos){
 function pintarHoy(grupos){
   const ahora = new Date(), f = fechaLarga(ahora);
   $('#fecha-hoy').textContent = f.charAt(0).toUpperCase() + f.slice(1);
-  $('#hoy-hora').textContent = 'Hora Colombia ' + horaBogota(ahora);
+  $('#hoy-hora').textContent = L('Hora Colombia ','Colombia time ') + horaBogota(ahora);
   const deHoy = grupos.filter(esDeHoy);
   $('#hoy-cuenta').hidden = !deHoy.length;
-  $('#hoy-cuenta').textContent = plural(deHoy.length, 'historia');
+  $('#hoy-cuenta').textContent = pl(deHoy.length, 'historia', 0, 'story', 'stories');
   const el = $('#cifra-hoy'); if (Number(el.dataset.v||-1) !== deHoy.length) contar(el, deHoy.length);
   if (deHoy.length){
     $('#hoy-lista').innerHTML = deHoy.slice(0,7).map(tarjeta).join('') +
-      (deHoy.length > 7 ? `<p class="vacio" style="padding-top:10px">y ${plural(deHoy.length-7,'historia')} más de hoy abajo y en Temas.</p>` : '');
+      (deHoy.length > 7 ? `<p class="vacio" style="padding-top:10px">${L(`y ${plural(deHoy.length-7,'historia')} más de hoy abajo y en Temas.`, `and ${plural(deHoy.length-7,'more story','more stories')} from today below and in Topics.`)}</p>` : '');
   } else if (grupos.length){
-    $('#hoy-lista').innerHTML = `<p class="vacio">Todavía no hay titulares de hoy. Lo último que salió:</p>` + grupos.slice(0,2).map(tarjeta).join('');
+    $('#hoy-lista').innerHTML = `<p class="vacio">${L('Todavía no hay titulares de hoy. Lo último que salió:','No headlines yet today. The latest:')}</p>` + grupos.slice(0,2).map(tarjeta).join('');
   } else {
-    $('#hoy-lista').innerHTML = `<p class="vacio">No se pudieron cargar noticias. Revisa tu conexión y toca actualizar.</p>`;
+    $('#hoy-lista').innerHTML = `<p class="vacio">${L('No se pudieron cargar noticias. Revisa tu conexión y toca actualizar.','Could not load news. Check your connection and tap Refresh.')}</p>`;
   }
 }
 
@@ -505,11 +562,11 @@ function pintarFuerte(grupos){
   if (!g){ $('#sec-fuerte').hidden = true; return }
   const p = g.notas[0], n = g.medios.length;
   $('#fuerte').href = p.enlace;
-  $('#fuerte').innerHTML = `<span class="rank">🔥 ${n>1?`La cubren ${n} medios`:'Lo último'}</span>
+  $('#fuerte').innerHTML = `<span class="rank">${n>1?L(`La cubren ${n} medios`,`Covered by ${n} outlets`):L('Lo último','Latest')}</span>
     <h3>${esc(p.titulo)}</h3>
-    <div class="meta"><span class="fuente">${esc(p.fuente||'Medio')}</span><span>${hace(new Date(p.fecha))}</span></div>
+    <div class="meta"><span class="fuente">${esc(p.fuente||L('Medio','Outlet'))}</span><span>${hace(new Date(p.fecha))}</span></div>
     <div class="barra-medios">${Array.from({length:8},(_,i)=>`<i class="${i<n?'on':''}" style="animation-delay:${i*70}ms"></i>`).join('')}</div>`;
-  $('#fuerte-txt').textContent = 'Últimas 36 horas';
+  $('#fuerte-txt').textContent = L('Últimas 36 horas','Last 36 hours');
   $('#sec-fuerte').hidden = false;
 }
 
@@ -518,7 +575,7 @@ function pintarTemas(grupos){
   $('#temas').innerHTML = TEMAS.map(x => {
     const n = x.t === 'Todas' ? grupos.length : grupos.filter(g => g.tema === x.t).length;
     const nh = x.t === 'Todas' ? hoy.length : hoy.filter(g => g.tema === x.t).length;
-    return `<button class="tema ${x.t===tema?'on':''}" style="--c:${x.c}" data-t="${x.t}"><span class="em">${x.em}</span><b>${x.t}</b><small>${nh ? plural(nh,'hoy','hoy') : 'sin novedad hoy'}</small><span class="n">${n}</span></button>`;
+    return `<button class="tema ${x.t===tema?'on':''}" style="--c:${x.c}" data-t="${x.t}"><span class="em"></span><b>${esc(nomTema(x.t))}</b><small>${nh ? `${nh} ${L('hoy','today')}` : L('sin novedad hoy','nothing new today')}</small><span class="n">${n}</span></button>`;
   }).join('');
 }
 
@@ -526,13 +583,31 @@ function pintarLista(grupos){
   const buscando = tema !== 'Todas' || filtroTexto;
   const hayHoy = grupos.some(esDeHoy);
   const l = buscando ? grupos.filter(coincide) : (hayHoy ? grupos.filter(g => !esDeHoy(g)) : grupos.slice(2));
-  $('#lista-titulo').textContent = buscando ? (tema !== 'Todas' ? tema : 'Resultados') : 'Días anteriores';
-  $('#total-txt').textContent = l.length ? `${plural(l.length,'historia')}` : '';
-  $('#lista').innerHTML = l.length ? l.slice(0, mostrar).map(tarjeta).join('') : `<p class="vacio">${buscando ? 'Sin resultados con ese filtro. Toca "Buscar" para buscar en toda la web.' : 'Aún no hay noticias de días anteriores.'}</p>`;
+  $('#lista-titulo').textContent = buscando ? (tema !== 'Todas' ? nomTema(tema) : L('Resultados','Results')) : L('Días anteriores','Earlier days');
+  $('#total-txt').textContent = l.length ? pl(l.length,'historia',0,'story','stories') : '';
+  $('#lista').innerHTML = l.length ? l.slice(0, mostrar).map(tarjeta).join('') : `<p class="vacio">${buscando ? L('Sin resultados con ese filtro. Toca "Buscar" para buscar en toda la web.','No results with that filter. Tap "Search" to search the whole web.') : L('Aún no hay noticias de días anteriores.','No news from earlier days yet.')}</p>`;
   $('#btn-mas').hidden = l.length <= mostrar;
-  $('#btn-mas').textContent = `Ver más (${l.length - mostrar})`;
+  $('#btn-mas').textContent = L('Ver más','See more') + ` (${l.length - mostrar})`;
 }
 
+function pintarReels(){
+  $('#carril').innerHTML = REELS.map((r,i) => `<a class="reel" style="animation-delay:${i*80}ms" href="https://www.instagram.com/colombianoticiashoy/reels/" target="_blank" rel="noopener">
+    <img src="${r.img}" alt="${esc(L(r.es,r.en))}" loading="lazy">
+    <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5.1v13.8a1 1 0 001.5.9l11-6.9a1 1 0 000-1.8l-11-6.9A1 1 0 008 5.1z"/></svg></span>
+    <span class="cap">${esc(L(r.es,r.en))}${r.v?`<small>${L(r.v+' vistas', r.v.replace(' mil','K')+' views')}</small>`:''}</span></a>`).join('');
+}
+function aplicarIdioma(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-en]').forEach(el => {
+    if (el.dataset.es === undefined) el.dataset.es = el.textContent;
+    el.textContent = lang === 'en' ? el.dataset.en : el.dataset.es;
+  });
+  const q = $('#q'); if (q.dataset.esPh === undefined) q.dataset.esPh = q.placeholder;
+  q.placeholder = lang === 'en' ? q.dataset.enPh : q.dataset.esPh;
+  $('#idioma-txt').innerHTML = lang === 'en' ? 'ES · <b>EN</b>' : '<b>ES</b> · EN';
+  document.title = L('Colombia Noticias Hoy · Carlos Anaya', "Colombia Noticias Hoy · Carlos Anaya · Colombia's news");
+  pintarReels();
+}
 function pintarTodo(){
   const grupos = agrupar(noticias);
   pintarTicker(grupos); pintarHoy(grupos); pintarFuerte(grupos); pintarTemas(grupos); pintarLista(grupos);
@@ -544,7 +619,7 @@ async function actualizar(manual=false){
   if (actualizando) return;
   actualizando = true;
   $('#btn-actualizar').classList.add('girando');
-  estado('Buscando noticias…');
+  estado(L('Buscando noticias…','Looking for news…'));
   const antes = noticias.length;
 
   const robot = await cargarRobot();
@@ -554,13 +629,13 @@ async function actualizar(manual=false){
   noticias = fusionar(noticias, vivo);
   pintarTodo();
 
-  if (vivo.length) estado('En vivo · ' + horaBogota(new Date()), 'vivo');
-  else if (robot) estado('Robot · ' + (robot.actualizado ? hace(new Date(robot.actualizado)) : 'sin fecha'), 'vivo');
-  else estado('Sin conexión', 'error');
+  if (vivo.length) estado(L('En vivo · ','Live · ') + horaBogota(new Date()), 'vivo');
+  else if (robot) estado('Robot · ' + (robot.actualizado ? hace(new Date(robot.actualizado)) : L('sin fecha','no date')), 'vivo');
+  else estado(L('Sin conexión','Offline'), 'error');
 
   if (manual){
     const nuevas = noticias.length - antes;
-    toast(antes && nuevas > 0 ? plural(nuevas, 'noticia nueva', 'noticias nuevas') : 'Ya estás al día');
+    toast(antes && nuevas > 0 ? pl(nuevas, 'noticia nueva', 'noticias nuevas', 'new story', 'new stories') : L('Ya estás al día','You are up to date'));
   }
   $('#btn-actualizar').classList.remove('girando');
   actualizando = false;
@@ -569,8 +644,8 @@ async function actualizar(manual=false){
 /* ---------- eventos ---------- */
 $('#btn-actualizar').onclick = () => actualizar(true);
 $('#btn-compartir').onclick = async () => {
-  const datos = { title:'Colombia Noticias Hoy', text:'Las noticias de Colombia al minuto con Carlos Anaya', url:location.href };
-  try{ if (navigator.share) await navigator.share(datos); else { await navigator.clipboard.writeText(location.href); toast('Enlace copiado') } }catch(e){}
+  const datos = { title:'Colombia Noticias Hoy', text:L('Las noticias de Colombia al minuto con Carlos Anaya',"Colombia's news, minute by minute, with Carlos Anaya"), url:location.href };
+  try{ if (navigator.share) await navigator.share(datos); else { await navigator.clipboard.writeText(location.href); toast(L('Enlace copiado','Link copied')) } }catch(e){}
 };
 $('#temas').onclick = e => {
   const b = e.target.closest('.tema'); if (!b) return;
@@ -583,14 +658,19 @@ $('#form-buscar').onsubmit = async e => {
   const q = $('#q').value.trim();
   if (!q) return actualizar(true);
   $('#q').blur();
-  estado('Buscando "' + q + '"…');
+  estado(L('Buscando "','Searching "') + q + '"…');
   const antes = noticias.length;
   const res = await buscarEnVivo(q);
   noticias = fusionar(noticias, res);
   pintarTodo();
   const nuevas = noticias.length - antes;
-  estado(res.length ? 'En vivo · ' + horaBogota(new Date()) : 'Sin resultados nuevos', res.length ? 'vivo' : '');
-  toast(nuevas > 0 ? `${plural(nuevas,'noticia nueva','noticias nuevas')} encontradas` : 'No hubo noticias nuevas en la web');
+  estado(res.length ? L('En vivo · ','Live · ') + horaBogota(new Date()) : L('Sin resultados nuevos','No new results'), res.length ? 'vivo' : '');
+  toast(nuevas > 0 ? L(`${plural(nuevas,'noticia nueva','noticias nuevas')} encontradas`, `${plural(nuevas,'new story','new stories')} found`) : L('No hubo noticias nuevas en la web','No new stories on the web'));
+};
+$('#btn-idioma').onclick = () => {
+  lang = lang === 'en' ? 'es' : 'en'; guardar('cnh-lang', lang);
+  aplicarIdioma(); cifras(); pintarTodo();
+  toast(L('Español','English'));
 };
 $('#btn-mas').onclick = () => { mostrar += 8; pintarLista(agrupar(noticias)) };
 
@@ -605,7 +685,9 @@ window.addEventListener('pagehide', () => guardar('cnh-ultima', String(Date.now(
 setInterval(() => pintarHoy(agrupar(noticias)), 60*1000);
 
 /* ---------- arranque ---------- */
-document.querySelectorAll('.cifra b[data-n]').forEach(b => contar(b, Number(b.dataset.n), Number(b.dataset.dec||0), b.dataset.suf||''));
+function cifras(){ document.querySelectorAll('.cifra b[data-n]').forEach(b => { b.dataset.v = 0; contar(b, Number(b.dataset.n), Number(b.dataset.dec||0), L(' mil','K')) }) }
+aplicarIdioma();
+cifras();
 pintarTodo();
 actualizar();
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(()=>{}));

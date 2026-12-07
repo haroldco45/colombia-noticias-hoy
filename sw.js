@@ -1,6 +1,6 @@
 // Service worker — Colombia Noticias Hoy · Vibras Positivas HM
-const VERSION = 'cnh-v1-2026-10-24';
-const BASE = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'carlos.jpg'];
+const VERSION = 'cnh-v2-2026-12-06';
+const BASE = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'carlos.jpg', 'og-image.jpg', 'reel-1.jpg', 'reel-2.jpg', 'reel-3.jpg', 'reel-4.jpg', 'reel-5.jpg', 'reel-6.jpg'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));
