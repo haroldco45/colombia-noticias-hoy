@@ -1,12 +1,334 @@
 {
-  "actualizado": "2026-12-30T00:10:22.707Z",
+  "actualizado": "2026-12-30T06:59:54.080Z",
   "noticias": [
+    {
+      "titulo": "Petro y Deicy Jiménez: lo que revela The New York Times del caso - Emisora Atlántico",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSFBGNW5haFZtbDlKa082VTctcHpiMnR0VFNSUEJiQW5KZzFEdUtxMFdNc09ubGlGbkY3OFJyMmh2eUozeTk1SXFWdkRORndTMklwdXBEWTFNR1JsTDlOd3lpM0liWHgwQzVJdTNMUFhBSUU5dVYwWUdqd3hhT3JIenJGdGFZRnR1QURua00tei1iczhFVzZHS2JSZWdpbHlSanlTTXpKQ08xT2_SAbMBQVVfeXFMTmQ1bDBSelFzbVhZbnBLUm5rUlBDRjlLVnFBSDNtTmZfV2dQME16WnJVV3FTbVdfZU83ZmtvQ3pMNkQxUEdWNHV5MUJwVURSSExWN204RTYzT0RUZUt6R3JzemJHMS1mbHZraHEyNHpTcmktQVp4anVnUWE3RG5STUZyb0dOZEpxY2h3b3VBWi1GMmYxODhQOEFOd2wxQVRpa1lBZWdEdnQ5Wko0TWNiTlRSS0k?oc=5",
+      "fuente": "Atlántico en Noticias",
+      "fecha": "2026-12-30T05:06:34.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "El primer viaje a Madrid",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV0hTMVdoYkJmcE1uYUx1VjkyS05IdHc4UEpETGlSTWdmOGg1VmtWZS1lbkpvRkFyOF8wVGtNanV1cTBvZmlqYnNCZHZwZHZBSldvTlRlUXpIQVoxZjZkYVlZTGVFVllReFB1cEg0SmE4alRKMzd3bW04UE1YVENVTGNJQUxhRjhF0gGjAUFVX3lxTE55b2tpbWh3VWJUYnI3Z0tISFNQMzdVd3dVekpMSTlrR2JBSi1aUTl6ZmNXc0YxeDBPbWlGcm9MUkc2VHpxYXdmSldpTUh6VXZxSVdLeko5UXR5NS1RVnVSdWlOcFNOeUJFbTQtZHBQYjN2VktWYjFQVzZ2ZmxjRTFYLWtkanVKb0ZjY2FST2ZIZ3RRa0hsNXYtZ2o3NUlETlAxZEE?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "fecha": "2026-12-30T05:05:42.000Z",
+      "tema": "Regiones"
+    },
+    {
+      "titulo": "Embajadora de EEUU: su nominación quedó sin tratar en el Senado",
+      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0xVaTlxbmlqcUVoTXZHR3pIU042eWZmNHlkbHNwaEVLUi1MYzJ5Wl9mb1AtaEZHeXMzbmFoWnBkV2hmaGpZc2ZyZWMxZTl0TnRyck5fM2tRQkljaWJXa0RZTzl1d0NLTjlZR21IZEZkM1JNZnhOVV8yMFo2RHlHZGsyNlk0UHZhMHAybVo5cEZLakw1dzRFbWFINzQ?oc=5",
+      "fuente": "elpost.com.bo",
+      "fecha": "2026-12-30T05:03:00.000Z",
+      "tema": "Congreso"
+    },
+    {
+      "titulo": "Ataque con drones en Amalfi, Antioquia, deja un soldado sin vida y dos militares heridos",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamZobVdYTmpvQko0Nkh0Q1JyY2dQMGJTRGkzLUQyeDEzVlQzVXhwNDkzZjNYeDF4RnRRMUtHZ3BsZkh4dDM5ejVuZmQ4cEJMQlZYWWRudTc5My1YTmRFZ2RlWWd3RVhEVWZ1WTZnQm54TlVfS000dFdoQ2JwcF9sWEVOaC1wZDN6c0VLLWRDN1Z1VDZSSFFRMHlIdGVHajN5NVNHQWV6bndhWDBuU1dudVptRQ?oc=5",
+      "fuente": "Colombia.com",
+      "fecha": "2026-12-30T05:00:05.000Z",
+      "tema": "Fuerza Pública"
+    },
+    {
+      "titulo": "Procuraduría continúa la vigilancia preventiva para garantizar la conservación y recuperación del caimán llanero en Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ2J0am9JNG5jZEtuelFLZHlwa3NnSVJkUExoLUJrRnJ1dkt3LTMycnFicjRYVnA0TE9sNW02d1d6cXkwUGM0ZWVwUjVQd3cyYUwteTZSVHU0X2NoQklHcFpvMHZTYWRIMVd0VTVQaFJvNW1wSlpYVVctSTBPRG93cDZlcjJCM2xIOVdoTGVrSmlMRVpxRmJtTXowZEVOWG1vX1NOc3BqMTUzZElLN0pjM3h1aGR0eEpGT3h4dGVreUlycjVDZFJQMDFMaElzV0Zlb3J5bjJTc3EzUTg?oc=5",
+      "fuente": "Procuraduria General de la Nación",
+      "fecha": "2026-12-30T04:52:30.000Z",
+      "tema": "Justicia"
+    },
+    {
+      "titulo": "Escudo antidrones de $33.471 millones para proteger a Abelardo de la Espriella y su familia: así será el contrato con Indumil",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMGZIYW9iVGU2ZWFjX3hBVUZMaGVDZnVXYU10c2hLWXU4enZ0Ml9Gc1ZiMEdhT0hKTWxwUGJMY3g4a2tfcmZLNEl4UUluV0xnX0R2OUEzUmMwT1l0VU5ZdkF5OGxYbzQ5WnV4QkZ5cFBJNWZybDlnV1lEa01BN1pVdV9jQTRNY1RvZTNCWU0xM2wwWmFYaGxtSmxxUXNoLVlfcHVNSU5mWXNRZ05xZDZaZVJESTdFVU5VU3lyNE54V3lWOGk4MW02TlpBOU9DeGE3cUNQMDBEb2Nob2k3Um5BbHpTN1I?oc=5",
+      "fuente": "Focus Noticias",
+      "fecha": "2026-12-30T04:09:37.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "Así fue la intervención de José Manuel Restrepo en reunión del Escudo de las Américas convocada por Trump: “La libertad debe ser nuestro objetivo”",
+      "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQeGpKTFV3LXZ1RXJsQW1MbkozVDIxbmRjMW9EZXRjYnlEODE0cU9fWnVBdW9rb3h1XzNHUnpXX2k5Y3h0R3lHN3BZWm14TmVXOHRGVlRSTDNFUTJaejJKenVfdDJIeHBrZC03UXRvTDY0SmxMVTE5R0htMXZ2Q25UVS1pcGxwelhrWk8yNWdZQkU4X183LWhCSms5X0Y0TXhCRktTeHBOTnVuZXkyX3M0UDNleUVsUElIU1pUS0I4U3ZGUWVMR1V6WEJfSmdGdFo3Z3FycHZURUthMkJsMVZ5T0R1dWZaOUZzbF81SFN4TGtwNDlrVzFnR0d2bFpOdXp2WTl6LTNRMzdzZUtJcHFfYndZdDJxekU?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-30T04:07:00.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "Ejército frenó millonaria compra de aeronaves tras advertencias de De La Espriella y la Procuraduría",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaHllSktzOWxuQ0FCYzRqREprVjBqX0FPZlM4UTdnbEpIWWVxUGpXSjVKN1h4dV91YWwyTDRWX2oxSzZsb2JfSUlrakRQU0VGbkI0Ym4tWG1WTjdJVTBEa1d2aEdFOVVySGR6VEtXVnZNbC0weGVRTEZkTks1ZEo2b0pMd0hKQzRXR2JZVjRjRDhXLVNkT3oxcDZMVEJfTlNCRktEMHY1ejgxQUw4dmR6cFo3NHpaSWJqUFl6UktnLUlKaUExVGRiaHBmM0pvdGZtQmE4dDJBaTdGb1lFaHplVQ?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-30T03:52:03.000Z",
+      "tema": "Fuerza Pública"
+    },
+    {
+      "titulo": "Ejército declaró desierta la adquisición de aeronaves livianas multipropósito por $273.535 millones",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbkFqbTV3U3dFc1YtNExSSWRtYkpIZ2dCWkE1cDFfajQ5cmpPTmNTblp5ZG94TEVSb2x6OGpiSk5XNURIcEF1Q0xObFd0cVJqN3JfQTlSc2RnUDJfY0pDd3NYSVB6cXc2ajRyYTl5TDFnWXFycE5NbTVmMHJLeDlWbnJ0NHZ3NXhrUVhzSEY5cENsc1FWZC12T3d1bFNUYWlBLUhwMDVKRHpyN28zS3JGYmdpVmpfZ2VHa3hfSmVIZkNqY011cmtSV1JHYXZTWklBUTdrdVRIWktiYlXSAfYBQVVfeXFMUG92eXg4bzZYWm5NSFBHdTJQMTdaZ2I0b1A1REMtb1R3bjQ4N1kxM0tqR2VfbG1vTlQtd0JiRTlneDc5bmdFNmlTSGU3T0dkQTdyaDJNX1o2ankzQ0tjNHNHX0tQVC1zTTJWUENmanFsVjF1Ty00aWhrbWduVG9uTGR1TW04d2lHU2dpS2t4NFVDMDJITnEzTWNEQUtObkdvVTFPc0RwdS12SjhIVl95REJfWlp1RlJrZkEwRzRBZlJGOFRRQjJlUnEzSzhScGt5UGV6Qnh2djlNTGV0Rl83UFM0dG1TS29rXzhzUGZxMUFWa24wdjN3?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "fecha": "2026-12-30T03:45:00.000Z",
+      "tema": "Fuerza Pública"
+    },
+    {
+      "titulo": "COMUNICADO DE PRENSA",
+      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SOExMemxPcmNDdV9qZUxSWWNVUGhxNXR5S2Jua1NtVzVjM1hUT3lMU1BEWE4tb3lKektZaFBVZ3o4X0ljc1A5UnFCUmE3dXR3TUNEN0FFTzhrRUhqZEFncVVvelJkdw?oc=5",
+      "fuente": "Ejército Nacional de Colombia",
+      "fecha": "2026-12-30T03:29:06.000Z",
+      "tema": "Fuerza Pública"
+    },
+    {
+      "titulo": "Feminicidio en Colombia: Procuraduría reporta 1.069 alertas y pide medidas urgentes",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMHQxMlhxOGs4NldFSzZOQmhTTW9YZElNVEdWUHpnOE9aWmZtVVg2NnhiZTRNSktOUUdjMFFEUUY1TzJtQl8zTktzbWg5dHdxZ0FuN0MwUVpPdjlsTmxwVFJaN3c0VksyOFRWSUt6ZlVybEljSUhZX0ZZekpVSWl0YnNyMnJUeVBpdm9FYjdDbWNfeGdBNTQyLThaX2YzWU4xYWJxdjV0cHFGaEVHbWpGcnExdHrSAboBQVVfeXFMTXRKQU02NmlpT0RfUGhJbWg2M1dnSzNNeVl2bkFyaUhVbnV6b19mcHdoek9kWWRWemljMmY1SVRzbEhHVXlEeW5uY2tPTG5FSTExZXdYLVJOVGkyekpWWGctOWFBWk1kM0RhZ1FEakRwVXBJMWJucHBFQ29ZaG9qNzdsNmJHMks1aHdGWEZzdHRKcjZrQzNENTZnMnZLZUJVMC1lby1BcTRlakNHVFlaLVB6dnZKU1ljeXRn?oc=5",
+      "fuente": "Canal 1 En vivo",
+      "fecha": "2026-12-30T03:23:48.000Z",
+      "tema": "Justicia"
+    },
+    {
+      "titulo": "Gustavo Petro confirmó a NY Times que sostuvo una relación con Deicy Jiménez y que la conoció en una plataforma para adultos",
+      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc2pkSEl0TENxY0N6V2V2ODQwVHFjVnR1NUxXUkdZdUdVR041ZTdNQ2dGZHFHa1pwTDQzVTJyal9zNmVQREh6blpmcC1ucG43TVhWd0pIbFpSZmIwYU5qVVE0UERHRXZOTHRYUmJHLU5xamVuUFJwTDdPSnFSOWoyc2d3WTY5VVVlX18xV040QmVMTVFENi1OYUIwbE5KMkxEUlM4ZFZOSC15QnZvUTZqY1RobDUwTDlDbkRiQ3pib0o2emtmRlNJZnU5QUZXVDBrTENyWDlVNktMaHc5bkEycXY2WVVIRVVoRWRoTmczcjFWcHBkVW9Db0hCQVVrdGRXd0pR0gGIAkFVX3lxTE1ReE1Zemo0ZWFyd0NsVE9Tak9LRmlubGx6SnMzT1c5elhLR1djWHhfZm9LazZfUS12Wkh2Slh3WjFLeWd4WGRGb2doTDFMbFFTTEppQVZYem1INTZIU0RnTF8wck00TXF0X29rWHNqMXVGTHZ6T3dhV21vOTQ4R21lSEpCVFhYbGo4NEZXQ0xkazJmZ2Q5UEYwc2VoRFNSUFNZSWNsUGJLLUhuTnNfcGNiRFAzclRmOGt3U1pEdTV0Vi13aHVkZkcxYkl1MFZlX0lKQU5PaTZWN0NFa2RCS0RDdXpPLUQ0RWl6SldjTEFkUzNZU2ZVZVp3ZU9FNEpCcG5MU2FpX3lyWg?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-30T03:19:09.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Abelardo de la Espriella pidió a Marco Rubio ayuda para capturar a cinco cabecillas del ELN que estarían en Cuba",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa3ByNGgwOXBrdEZNUFpmektQSS15bnc5QTNlQ1QyZzdwTy1DUk42Z3pTYWZBanhWZ3ZsaGhQUUhBUHBtV0NjdHlpMGJqcm5KYVpHbk8wNWVkcko3QXlMUnJnbGFPa3QwbFpDUnUwTlBCOVcteE1iS256UWZ4TFNQR0xlUGpIZnZLR19PT3pBNUhNSG85YUhIaUF4TEZ2SUhhM2FpbGtZSHd4bG1HWDVIeDdqY1ZFNzJUb3YyajlKNEd0WkJTeDZ6X3VvMTBOaldIY3hXeG5PZzNuTlZuRUhxUVdLeGM2VGF2?oc=5",
+      "fuente": "Diario La Libertad",
+      "fecha": "2026-12-30T02:44:10.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "Ejército neutralizó 27 explosivos improvisados en Norte de Santander y Guaviare: los atribuyen al ELN y a disidencias de las Farc",
+      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWFdNaUphUWJYWHF5VWVVODJtM0twSWR6NE1uZmNlOUljdWVucWNUaDBxNktIcjlNM2pZZ0JPdHBxOFZjb0Fqc0FlM0hPbXN4ZEhLVEw3RklsTG0xQkM0aTNkckx0YnIxLU5ldFJ2OTlWTEtibnYtQ2xVbTJIMkQwdGxRVGc4RlVoWEhHeHZCTldIdFA3UG5USmFVbXp2Zl85RWlKdk5jWmFaRkJzVVR0WktaWVNQQ1lkN25KY01PbGFrVmR3OGhpR3ZRNDdlYl9GU2M4UnVKMlA5RVBuZ2NOMG5tTGtURHdva0JnQlhJSzZTNmRJT3I5Q1AwZnRtQ1IyNk8w0gGeAkFVX3lxTE5WWVd6eXFueWtjdzM5RnFCMnBFbUFMdk42ZlVhNkNiRFpyYVZxWF9WdVZ3dVBuQ1otc2ZWcW9IeDNHal83VXBVYjVkMDNJZUtfOHhLRGxBMnY1blBlcUR4Ujh1VGFLVDlIX1pPNTBaTmxDcHlJRzF6WmxEVVlhZldRRnd3a0M3dzlUWHY3bEQtVEUteTBJanFaWTlYRmZ2dDlyd3I3UHJibTJ0TUt3ZXFTaFAyeUlQN09MZE9vYmI5RWEwR21IR0NyZy1CX2lnX0htVVpsVkF6MXFIYTgzbU9RZU04OTN2V1RWWnN5VDJwZ3daMG1lM3ZRT0Zna1dMSTBMY1ZJLWhCdlgzOU4wUm05UTVlM3pyNWJUMHlzNUE?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-30T02:39:00.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "Atlético Nacional anunció acuerdo con sus dos primeros fichajes para 2027",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHR3cWNBa0FuNlR3cE1BYWdJOHhXcDZaVC1scTZkMEc0MEFsNElyb2FRNGVPUF9RaVQwdjcwTVRGZTEtUm1MUDRKdWxHeTlvTWNNdFZjUHNoM2ZEaEJUM0FwakZacFo3X2QtbXNZNDkyWkxqQmxpNjQzYmZweDljZnYwaVFLSjlXZXFSczJaS1ZkU2pRcXJMdlNWSGVnanJIR09lTlBPWnJwQXdT0gHAAUFVX3lxTE5mRE5kaGpaM2ZiazdSQndXbXc3VU1xWVlGQ2VZY0ZaeTV2YzA2MkVORFRTTUdpRC1DODJKVFo5TTdKQzVwWTVadlJTN2JQS253SVVWbV9FQ3g4YVhmUGszZ2lvckY4Rlg3VUIxdWNHZl9XMTVwZGFkOEJtRmN6VC1tWlMwVDFBWXpvRmFNTl9FdEhtaHgyY3VlbTNjclFSLUtwdmEyRGNURlc5QmU5Q1M3OUZfRWdkMEZxZUpUNVZOUw?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-30T02:31:54.000Z",
+      "tema": "Última hora"
+    },
+    {
+      "titulo": "De la Espriella habló con Marco Rubio sobre Cuba y el ELN: estos fueron los detalles de la llamada",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSzc2c0JrUXI3UEcwQVlIM1NuVDMyRDU0WHEzV3FDRVdJQU9GYjdtRjVCY1dER19lWEdScW1wOE55blFyTHBMaVlCZHNWNXMwR0FrSWxCYWEzdVJfaUtrU2FZRDJ3OGl5aVlzSE1VdXlkX1NHa3hTcGhUUkcyRWJOMDRyUE5mUjh6U3pZNW53NzFZeXdvZ3QxSjlnTDAxZlQ2dk9uUmpaRVQ4Rm9sMnpBR0JlTUREUXhDdlZwa1FlUXhLWWRWb0JoaE9wUlRXOEVnMzVUM3NYdmJ6QdIB3wFBVV95cUxQV2NXYmVscV9GbkF2UF84aENBTzFCQnlEVFJEWTlxSF9CTWNPOTV0U3VGS0JoTl9vdzlhMWRWbkVRNkNqMFVSX3ZvWC1ncnVTRDJFZ2xxVzlFY0RMdkMzU2tMNV9TTXE1ZjR2WGgyN2lxLWh5NGw1T0ZpWnNndldRYWVqNl9FRkhtX1BLbWNqWFR1QUQ5S2lnTkxpV0xGMEtYNjZBSDhHNi1TT3QzMlNjQXMyNFZhSEFFRy1MUzk2Rl9rbUx4R204RnpaejM0VlBuSmlmcFNKVkVKM3V5Rmg0?oc=5",
+      "fuente": "El País",
+      "fecha": "2026-12-30T02:29:37.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "Ministerio de Igualdad respondió a Gustavo Petro por criticar el proceso de liquidación: “Un proyecto ideológico fracasado”",
+      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT2FCUEM5bEx4ZkEtNHFlUURnYW9qX0NnNVNuUnUwTk5oWG5NWHBQUHRfT2xXdmJvSFNPU2xUMlMwMUN0ajZOaXJLYVR2ZUFnaDNCQm1uZE5yTmEtZHkwSEtsU3dCRlFoSG1Ka1RMS09IcnE4WWlrSGRVY2tCS0JDeDhvcXgxeGpGVlBZUy1yN1JOTHBkUnMyZnJUcGRRMlhnQ05Vb0djWjJ4WHpQdDh2RlJYcmhFVHYtMEpoazVla1FnN3RIdDdDRzhnaFM2ZURucVdYV21hQ2gwQ1FxM29yMjNISElSVDhBUEhsT2Nod3FUS3ZTck9sU9IBkwJBVV95cUxNOTdHdU44bjJldmYzYVN2ZVJud0RvUEl0UDdQUDJmN3NHRzhsOWVTWjg1eWZ4ZFZBTndDTEdSRUF2ZGlkclc1c0Ftc3d1RV9OVEdxWm9xYlk3ekU2MGI1MkFvQ1pmdHdhMnVTYmM2QV9CeEdnQ29OY2FTTmRuVUdfOUxQUFN5ZHZXN2Z4LVZIZHdPYU4zTDlPOXhSTFNQY1lUUmdUUG5rZURieXdJVTctRmZwUW5MZ2NtWGo1OUlFcUJKQVRKcTcyRHpIZFpKdDg3Q0tqejdzbUZZWl9jZlJFc0M1cW4wQTlWa0hPVW0zR3pKUmVwLU1ybWotemRFV2NzeFhiZkxPMkVhTlY1WU1vd0VWcw?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-30T02:26:00.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Abelardo De La Espriella habló con Marco Rubio por la operación de EE. UU. en Cuba y reveló qué le dijo",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc082bWUtSXNtcTFSaEM3UHhfNDVHX1NLQlpTb1N3VkQ5MTdsemt3UC1QUVBKR1FBN3pDVzlacjhFRHlBQ01DNURuaFhaWjFUM200Z2dnd1Z1cC1NMWplLS1JMEZCcC1pNEhCWG1JTjQyOXE5QUVPTUhSQmtZM1FMbVE4amo0UUc1UkxRRTktcllsaXRqaktfNXl4N0hvS3VGU1cxTk5ISFZVdWxKdnBOLU9rRmh4ZkViOEVaNGdnandiUl9LTjNHblhGTWNDU29sWFlQREVBN1dZTW1sWUpWR3BkTkXSAeoBQVVfeXFMTkg4d2FMYWtHUmFyMGJlaW9MVzBnQXlJelNLRktlU3poY3lsSk4zWExOVVJsbDBIbDdlNHFXSDJ6N1FxUUhReU1OQ2tBNDRJUWR3ZE5DdFNZSkZ6aEhqZXBEaFM4T0Q4UmVDUmhIZm43WnFOM0I1bmhKSHhudlVLaWczbzBhWWJ4a2R2eDlDcEdySlhVcW9JVUw5dHJramZTNUxtbGNRcEltTGt3YmtsUzdvWVpma1A0UEdPZ3E4eEIwTU5tWjJuUTFKbHF4NGRTMkpBOUZUM2ozSmtYS2EyMWtDR21vVVcxd21R?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-30T02:20:24.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "Margen neto % de South - West Petro Vietnam Fertilizer and Chemicals Joint Stock – HOSE:PSW",
+      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQXZHYzBncUN3T3Nrczg3Nm9NcXktQTZ2RWxtbDFwekl1MGZKdHpoWW5WR1h2a1JSX190Tl9QTVVDZmdwc0lNQ2VVQVJJOGowb29iVURpdEU5UUp6a3RLV0p2X25UOGtDS0I3TVFrNVUwazBtMlJnemNRN0dtazU5bGdlRTdVS0JXNWVDSGhPVW5wZw?oc=5",
+      "fuente": "TradingView",
+      "fecha": "2026-12-30T02:00:26.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Llevan a cárcel de máxima seguridad de Ecuador a alcalde investigado por lavado de dinero",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMzlXUkdINHo1SUZ3TTZoRnc1WXp5SHp0WUMxOVNSNnRlbm1fVnJ4VWpmRU1UVzZtNzBYNk55cFltY0gyb2hzV3ZrREQ3SmpzdGRJc284NDZZR1BKZXQ0eVoyTFFZRmdtbXZMLUJ0WmY2cDNGNTlpeHBETzJLMjJFUlpaV2pzUG4tOHV4RUJ1VHBFZlh0aFMwZENsckFEbHpnZEJWTldhRDRrM2NWakJKSnY0NTVEQWVMTUlQX2dWUE9oZzUwU29BeV9IRXdBRUFJQnR6MS0teS1jZ9IB9AFBVV95cUxNb1o1YmlIaldlS0lFWEs4U3I0Q2M3aWpVVG1Od1V0cWF3UV9EWjBXNGRrN0xnRWxfWTlzNkVQZnQtWTZsZmwxY3RYMmtBTE9xVktuRndJekR2aG4xemRwZ0JOLW41LWlTdkRURTJUZi1PQmlUYVZ0NDZZVzdaRU8ydU5ja0wycUQ2cGVYdVhUYm1reDduYklTcW01RHVEcDRHLVlLV2tGYTNRWTNLd1JpeEh3OVNUcTNuaDUyR1l1NFA4VHNsb2ZGUTlXREtCWXpwYnBuTXhxQ3VpVEpZeFhuZ1J5T2JIM04xM1hYSUNya0xkbnlw?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-30T02:00:00.000Z",
+      "tema": "Regiones"
+    },
+    {
+      "titulo": "Polémica por millonario sistema antidrones para proteger solo a Abelardo de la Espriella y su familia",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZnFLbjcwdWk2RkU0WHJMMG1lcXZZSVBxZXREWk9DckVhbmd4NHpMcElNWmxkY0tKLWtaQUdDTGJwaV8wRmE4anRHdG5hS1gwejFOeUpjZ3d1U1FLakdZa21nV0VLQ0xnbXBxNENJODNGZXk2NEhzeEd6eGctRjl6aWJPX2xMb2p4TmZCNWYwVGFSb2k1VFAzM09wM2laUmtHQmpkSEFNcUZ6Tmw0TWZ1eWQ3VlFqbURKMlFTZEI2YTU1TGtJZjZhSGdHOWVNTmxXQW95QlVYSnphZWd0RkF6VmJB?oc=5",
+      "fuente": "Publimetro Colombia",
+      "fecha": "2026-12-30T01:50:28.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "Regalo de Año Nuevo en Bogotá: Alcalde Galán entrega obra crucial que promete mejorar la movilidad en concurrida localidad de la ciudad",
+      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNLUhBMk9CajBpN3k4Z0dIMi01UldsdlA2cXQzU1ZqNTd4UVFaZHV3VU1yajdIMF9IdzJZRUtsSmhYOGlNMlFwRlRWQUdyMlltcVRKWnBnaWk2Y01PenM3U2RDQUxtdHV6bldtRkJ5TVpyeGNYejBSS2tWMUNTUGppN25NNnVTSkRUTlNlNll0dHh1ZzdrbU5CWUpNa0tMbEN6WkIxWHpZVHR2MkF5eHhxNVNkUllLZFNVVU5rWE15eXpZSjVneG5ab0duSWNxSERCMHlpbmhZcENRQndOMk1lbWQzWkJnSUxBU19LdmZPRzZHd1IweTZmQlhaM0dBSUZVdXd6VVRUdDdWU1kzdTdkODl3?oc=5",
+      "fuente": "RED+ Noticias",
+      "fecha": "2026-12-30T01:43:47.000Z",
+      "tema": "Regiones"
+    },
+    {
+      "titulo": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba",
+      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGRFVXo4U3BHSFotVXYxVHhMMHktdVBJUkZBTVkyTk1YVXIyemJMTGRFM0plMF9FYTF1QkV6N0ktQzlSX2VEYldlYldPeDF5YmJhVUhVd2ZfZnRKbDlaSWxxVzZCOXdNWVQ3bE9jcjVKWnAxVWpyLXlCYUI4TXFCOWtKcmZ0UE96VmNWWXI2RXBFUWhjbGhLVkF3UlQxMy1LZWVobVdwSdIBpwFBVV95cUxQdVc0UUw1OHFXTHhoeGZUSHo5VS16eEJ5cXVjSGRDZlFYRFRZOF9jbUEwN3FWbkF1c1llNXQ3dTVVcm1JTnpuT2RLRld5QkNyN1V5LUJaMDAtMmNOM2hnemJYZEtmUEI2WEF2YmhBWDhvSXUzNDE0UE1ESFI4U2F0UEYtSUZOa0NkRG51dnBRTW4xY0dqTno2RnFiVUVyWmx1LTdiWGduSQ?oc=5",
+      "fuente": "DW.com",
+      "fecha": "2026-12-30T01:40:05.000Z",
+      "tema": "Última hora"
+    },
+    {
+      "titulo": "Abelardo De La Espriella cambia para siempre el servicio de luz: miles de hogares pagarán menos con nuevo beneficio",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTDdTWGFPUk82bmE4ZnBhQ1hSZGhpazdKYlhSWWMyZ2pqaE1Ecms4VVhFYm95bE9DZFN4dnlTZ1pPSURxWTluejNackNncTUtaGdnLXk0bkl0SVdydnlrSHV3bVMyLWlrQ1VDa2dTWU5zTEEwSUtBUkxEbE5zc1RZZG52TG92VFJHN3doZUJyUlRXTFJ5SEV5MHpUVEdLOGljQzF0Z3VDeGozLWhuUENBa2FEWllxWmxsWWxSNWRhdW5sbHdCbEZ3OVZqQjlBQV9RVkZhSHRVSmdWUDNFcjRoNkdBUmtCR01OTlJ1WFJ3Sl95bU9rS0JF?oc=5",
+      "fuente": "RED+ Noticias",
+      "fecha": "2026-12-30T01:34:05.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "Presidencia destina hasta $33.471 millones a sistema antidrones para proteger a Abelardo de la Espriella y su familia",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRmNYMVprSzlqVVhaMG9tYzZxT29nUzd5OHB5aDdOMlJhZmo5RGJCZlM0eGpYRlZFdXc1ZjU3SC1RYkJ1WGttdWc5Rm9FQWkxQU1zeVdDVzhfeHVFTUdLSlBIQ1pGY1IweTd6dUgtMjg0WURxWDdqOFh4RmpFM2hNQm1UelFQdWI4QlVFekx6TFRVTzNVY0pZVF9wdnlsaUlmRHV0YjFJNDUtaUF4eWVNUURmMnpvZmJNdllrT0xwQkJfYU5WMDB6REgxeF9FTTdwd09PNUFtQWZoQUlJemdTTDdMZjhNY3ZJOTk0VE1n?oc=5",
+      "fuente": "Diario La Libertad",
+      "fecha": "2026-12-30T01:33:47.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "North Petro Vietnam Fertilizer & Chemicals JSC Balance de situación – HOSE:PMB",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EN19LUkpLTklYalRNZlBVLTQ0N0J3bENwTjVBeFVTc2lQTG9Mb2xSQS1FaDc4c3E3T1dVWkpQUjI4QUJaU01BWkhYcU4xYWQ2TDkyVEFGLTBjTXg3MF9aRF9PZ0lrU3RVODhCbUU0ZVMtb20xTHQ0Uw?oc=5",
+      "fuente": "TradingView",
+      "fecha": "2026-12-30T01:30:08.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Incorporan 180 policías para combatir la criminalidad en Barranquilla y Área Metropolitana",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFd0a05kcnBlSXh3ME00Q2NlankzdlNURXNwcFJUbFFPMFVNdG9BZ09wMmlfRzVIQ3ZzT1lmZlJsMEhsY08zYmh4YUVxU0ZZSzVXRk5famZJaUtnRlNEaExja1IyZV9XUDlEaFh2ckU3a1F2cE5rcFBMN1kxbjNOSDN5dWVsRmtFWmtpZkcxOGd1d1lqNkFXZ2FXQV9JeUJTd1JwVFdqekFjbkxD?oc=5",
+      "fuente": "Zona Cero",
+      "fecha": "2026-12-30T01:28:00.000Z",
+      "tema": "Última hora"
+    },
+    {
+      "titulo": "Concejala denunció presuntas irregularidades en contrato de $332.000 millones de la Aerocivil para el radar de El Dorado: responsabilizó al gobierno Petro",
+      "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQTGhUaUtDZkVyYmVvYlAzT1lTbmVHMXR4U202SVpUSjNLUFBZdmtybXRCczJXZllIWjJSSnM0VV9LVTdRVE50TmRqeU13QnNPeTR4Zk9IRWVEZVlVaTRJV2xkYVRhMzJ4QlRLZnpOWlJ1RjQ2VHpKZTYzWjNsdHYyZGkxdEZRX1Bxa01DMHg4eW4wbVpQMWNsSUJqLW02UkN3cjRiM0RqS1VKRUs0cDNoNVplUTlTTnpHMVZOWWoyMElrdUFyR1ZuSG5NSkphUlFPNFJFOWFWRF80TmNILXZFbGNkMmNSbFRTdnlEN08zUDQ5TFIxYVR6M1laU3hyVGJ6Si1VTVRmbktFSkdqQTEwVThxUGZsQy1lSnEzcVd5Z0hwZ9IBvAJBVV95cUxPbmlBcjY1bjNBUTlDbXZtWjgtS2NtNktLWXFDZ0tfQjFxc25JeVBNSDVPck5EV2dwRXZULTRQTEllVGZIVlJWTV9YdjRVNS0tNGE1ZlUzTl9ZVEZPN0tJaWRKMUJEY09xVzFyVTZKdG5MalVVQWVqMV9IZzJnSC01Q3lhdHNrRVNNRkJpWHJCRUhZTzE2Nlo5MG9YUG9wd3BzcnV3OUZpQ2hzekFBNjl4WUpJVkZMOUpnbEJDeFlHN0poYXM1djJTVGF0YWl1UkszTEZJM3pHbDhENTEtLU1wbExLaVE4N25YbGpJX045eW56bXQzLWkzQXlEaUxWTWd4eU9Oc1NPbzVxOFhtZ1RBamxfdFFEMC1VQmNERGFjYnZubEJGZXFkRkludlVpcHZCMUFmQXNVTGR2ZFJG?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-30T01:26:00.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "La Justicia colombiana procesará a seis jefes de las disidencias de las FARC por el crimen de Miguel Uribe",
+      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0NndFgzS1EzX0syYl9ET3pleW1HNDBBLTEtaEdDMWNJLXNKMHlaQlRna1dRekVOOVExUWR0WWdERlNkQkhrSmpLenkta0pHcGlQVkljSnRsTHhTTU9EZHZnMmdFY29RUWgyZXZaVDhVc1pfN1RPR0pPNW41WTZmZWFwMFA?oc=5",
+      "fuente": "EFE - Agencia de noticias",
+      "fecha": "2026-12-30T01:20:51.000Z",
+      "tema": "Justicia"
+    },
+    {
+      "titulo": "Caso ‘sexocontratos’: The New York Times reconstruyó cómo Deicy Jiménez pasó de conocer a Petro en una plataforma webcam a trabajar en el Estado",
+      "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTndadE8wc2RqUEMyS1h4aHFaUGkzMDBKLS1SdDBLWWcyYjUxekRKYWJRVDJGdHNwNTBkQXF1YlQ2QktaNXBWYlNyYnhwYmhJaVZvSHYyYlJTU3AySmpPeE50R2Z4R2J4RmJtcnpYVE1Nc1YwTXRSWW1ybjFoSGd3ZjNlLUhocWNYUjlLNXdCbHVYTk9WNkRuLVlHYzFyVDZlcmpGWU5oUVhEQ0RWNUZIcGVETDYtYUZlMW5lOWJLeENCT0lfZmtwaHZMZnp0LTE4eG5iRC1QRHpFdXRCckdIbUt0OVRwTHQtOU5kSTJxcTNQMFVzOC1wR2lBMW9EOXV0YVc3OU5Pdm5KWEhQWE4wdVRMN0PSAa8CQVVfeXFMUG5kMFg1NVNqdHhIVWZSbjVnRnpIMlM5NWxvQ0wyN0tWV0lJZnVFd2d2eWtzRG1BcjJWVEljV3ZTdDF1bDhfcFV0Y091M3oyOWdfQ1hDVE96Y3VmS242NmNIQ0NwU3RzSGdpQmFabWV0Y1ZqdndldmxmVkJFckV2X3NRaDFSUlRMYTZnNmxqZWU3ci12S3A3M0MxZTc0bFVzczdQWEltU19sbE9EWmlMZEx5OGJtVUQ2RWFUdVhxcEpIc2FNdkR3RGp2bGplWHdsSVFOcEpWN2JETkdwa3lSMlhiTkFCUXNmNk5jc25SODJIaFpxdURBMDhlOEE1ckRHUFphOEpmOHdpSWJJdGNqa3FfRjVTazdERDlWNktoQmdvSFFYdWRvYUFsaGJmSDJF?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-30T01:14:00.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Retos y gestión de la Cámara para aprobar leyes clave y mantener el equilibrio político en el Congreso de Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNnlGOTJRZU5rbVVUZFJPTFRLU09nUm5DSzg3RElfaVJoRTRkbS14M1JPU0J0X3p1VHJZRUxxdVJpWGJiNENtUkp5SHVmWVZPYkRWX0h2eE1rcTB6SDdwMmV5ekhCZFU5UjRJNm9BN1RxRldjOFFqSjZ6RUFZbFFteVAwMXE0UF8yUzVwS19DbkI2OUZLMlJUYXhiM0ZUWXJfQjEyR2lGWVdWdTFkODZ1aEZDN2VUX21kSmFnMW16TURCUU5ubmF1R2IzcTBnVG_SAdQBQVVfeXFMTndpX0QtV0FmSlZmLVNfbk1fYk54Q2FINW02TlowR3lmYXBYeFVjNXd0UWQ5bGd2eEprOU92SDNFTkVJbGxyMXdQdDMxLWM0REdYZmQ3bTFoUmtQaDhyLUdBOEl3UDFjYTUza3hZbE03cDNSaEVxT0FzSXFPUzV3YmRiMElnYmJrXzhrT1RkajVJaVM3a1RsYTdyNDR4ZlphbEdRVUM0VzVnNXFHbWlVSGVXWVRWX0RqM1B3SFpLbGZqWEFJeEoyVkQycmFmcGVLeVVGY1c?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-30T01:10:48.000Z",
+      "tema": "Congreso"
+    },
+    {
+      "titulo": "Petro admite vínculo con Deicy Jiménez ante el New YorK Times, pero rechaza los ‘sexocontratos’",
+      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQalZPUlN0bWppUG9jMERPTDJrVmRtLXp2VWJKdHBxZGRBdERGT3pHRDFkSGtzY3Vfb3d1ZjJrdW42V19wX2ZPcEhUQkU3MTV2WnVPMDlNQnNNVGtZbHNPZVJPQ2tDUFZFeWpfdmhHbjZCQVhuUXIxenI2blJJMW42ZnJCdW44MWRnbU9LeUs3bElkNGlUWFFweUNKYWpDdWctSDg5TXlpd3NRNDRNS3Y2aWFIOHc1S2VsNjd6Y21IbHBWUzd5eXkwWWVDakdNN2xLZ3lQZ9IB7wFBVV95cUxPOTZiQVQyQjkyMzhQRUU5eERlbEFlZG0wRG93UjdjNGlQMDhMQXdHNlFGRkItQzRhTWdmd2ljYTFVdDNWN3ctaWZ5RDRjTmtHbnpWcjFRdmJmT0xqd3FuSGptQXE3OXhvdHJTUkc3cWFYMDEyNThVSzZSZ0xVV3lvWXJYZkJBRGN1VnllWXdlRnV1WFNncTU4dEFoTV9WUndQMUFMb25icXl2UGZJUnZieE9GZ2M5Qkg2MXM2WHVlOF9mWlZyVzhIektxYjdTZUVrYVRtWnE5SGlNWXN5a3E3cGlOckpHTnpXS2tzVFR6NA?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "fecha": "2026-12-30T01:07:36.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Trump confirma conversaciones de Marco Rubio con Cuba durante reunión del Escudo de las Américas: ‘Son extremadamente buenas’",
+      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTDZTME1rMm5VQTZwUDVRSXZKNlhkZ0U5NUhnN1lkUXNTb1Q5RE5HMUFOQ3hKdEFwNy11bEhPdnU4TUZVSzZTUExVRzhyOFc0YnZaeFJuVldaSFNUa2syOU1uTkMzYS10LVIwRzhoMGMyR2d6c2RJWXIwU0U3cm9MZW9TRk1LOWQ0dDRRTWh3WFBsZUJyR0RWaC1PbjN0dWMxRjBoQkJMY3JtZEFzRUxPQVcwWUhZVFdhM2Z6NGRXVC14X3NIS0o1X1FUeVMybHpVcjhqSlhpc2I4bkJ4QlFSX3cyVXpiY3EtOXo0R1U4bElfQmpVTnlIS2Zwc1hvOG9sX3piUXFR0gGLAkFVX3lxTFBNNDd6dGtQOENFdjRiWGNGdlhwM3RFOHJYRjhnYS1PbnR5UXVaNWQ3MnBZeUdHbnU0VGx3cGtqZ3dXalV0VDhCZ0dfZ2NPT1NNTklKTlVpajh0X2ZWSlJWVHVKVW1GWTdIRE9JeGNyM3pIbjVHTTFCdWF0bDNQY1luV1FLd3djNTBxc3RTa1pGb1RrZlJYMmI5aHZFZ2FKenl0MTVCRndpbTllZGd4RnI3TDdtai1Fa2l2UV9xZTRtWHgxNk9NUHJqMHA5V2VPZkdUWXVsUEc4YnBSSERsTDBHWXpvVkVfMEJNSy0tUmZQT3ExMDItNk1YNk9xTjFPOVE3TGZubkkyLXEtbw?oc=5",
+      "fuente": "El Tiempo",
+      "fecha": "2026-12-30T01:05:00.000Z",
+      "tema": "Última hora"
+    },
+    {
+      "titulo": "Abelardo de la Espriella respaldó incursión de Estados Unidos en Cuba tras hablar con Marco Rubio",
+      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbnpVYXg1MmNVNUdmYVBTOWNJdFUzbDVna1BlTF9BYnFvQUtvQWNuNU9DUnF0UUtZUVNmdmRqUU5lNERQcld1Z3VDLVpIckloLV9qYnN4Y3NwbHhTeW42SlgtTTRsc3g3ZGhCb2N5VUw2SlJOdlJURE8tZTg2bGR6czN3Mm9uM19sT3Rla1R2eXU2UXFUOThfeEhnb3hvanBHUFdPT0ZwcHJnd2ZaV2hHTUc5cTBiRUdSVnpxZEctLUFQYWZrdDdvMWJLN21BY09CMXpPSm9OckwwLXhpUV8tRS1NN1FvSE1fTnNZ?oc=5",
+      "fuente": "CAMBIO Colombia",
+      "fecha": "2026-12-30T01:02:40.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "“Deja de mentirle al país”: alto funcionario del gobierno respondió a señalamiento de Petro",
+      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQanJKT2R6N3E1ajUzZnBzSXd4VzBlb3BsYWZsNV9ZVkNkVGw5NG1uOUpPNXgxZWhXTUZjUVFVLXZmaEM5UkZobmVJMGtVanB6NHdLRVJqMklXZ1RpTVFYUGQ4cTJWb2MyQzd0Q1FWbjNHbEJnTUd2RzVnbEF6WXk5MXJsYUotbDB5bjFvbDJDX0xfWTVYa1BVV1ltTjFrdXU5SkwyZlJWa3pzd0tYMjBPbm8zVi1MRGw3VThTbzVRUHlJUERkUmlJN0VGeWxGTkxVOUVR0gHYAUFVX3lxTFB0eXFiMnZRT2o1TEQ0dzJjbTRKQ19hM2ZKcjBDdzFqMEhxOEJnRnlMaXA4NlI2X0E3eG9hc202aEdoX01LNlc4dmY5WUZoVWlXVjU4MHdheDVXaWpGOVU1eVQ3ODJzbWtIcVRkeWdjblNUdXBrZlliMW5lS21XVkNWSWFwemNGcFZoUUVfQTZ5TFY5T1FydFlMMkRiQm5WQWpDLVFoWW5lZ0ttR19hZDMyNEloREl5TG53X1pzN19DMEVjVlhqSnExUXlNeG5KNVFLMmVFUEZnWg?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-30T01:01:30.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Usted no sabe lo que significa igualdad: rifirrafe entre el Gobierno y Petro",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTkyX1ZGWUlIeDF4OUFKT2M4bUVvZ3N0NlItSVZTVC1tSzVaWWdhbTBpRXR5SkNjc0pEZ0VMY3hlaFZYNjBGMFBfeFFIY3RiR1pPRjROSDY3eDd2NE52bVhUM0lreUpSdzY1V3lFZkJreDFETHA2Q0NsX2hKTXdDOTNrbTZYQ1p5YVFXZ0tGZ1BvSmo3MVVSMHlwM3ZTLUpGcDlpdy1ZVXo?oc=5",
+      "fuente": "La Opinión Cúcuta",
+      "fecha": "2026-12-30T00:58:19.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Límites entre Barranquilla y Puerto Colombia quedan en manos del Congreso de la República",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVdkY0dkLVhQTHhCT192cVkzU0l3SzBYZUxNTGNyaVhFbDYxMmkzY1k0VmhqT2Q3Y1dXV0hPNUgybmRWR1RVTGtMb09NbGFlY1FHZDg3LVNjZHJnUi1HRUs3VHdBZzV5b2RYRW9oRGtjZ1ZPTXo5THJDMGRXZTN6bmJlbnVPLTlnbk9Odnp1OUQ5MGNpYk1PcjVRQWlkZw?oc=5",
+      "fuente": "Minuto60",
+      "fecha": "2026-12-30T00:42:21.000Z",
+      "tema": "Regiones"
+    },
+    {
+      "titulo": "‘Sexocontratos’: el escándalo que persigue a Petro llega al New York Times y el expresidente responde",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOE1aancya0lIeVl6OXp6cHZncG1NTDl4SUhDZFFybEZ1QmlTOXVXMEszb3FGanFPaXEzTHd0b1h3dXYwQ3J3TTYwemkwbXlOel9EVjJpd3Q0TlMtQjlKV2NxUlJnZEd1eklCV2UwRUk3LVNfWEhEVTB3UEF3eTdhTTkzY2hsWDZ3RGRTUU1CUmJIOU5XVFNRbUNiTmZ2ejYtRzdPQnd2c1RfSkxoSURsRFZlSHhnOTNaNjdvelJKb0ppODFPWmlERm45aHFFZkN1dmRMVW45S2w4WHloUEE?oc=5",
+      "fuente": "Publimetro Colombia",
+      "fecha": "2026-12-30T00:30:47.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Gustavo Petro reconoció haber tenido una relación con Deicy Jiménez, pero negó algunos detalles contados por ella",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd1psTmhza3FDOWlMQ2dONWkyYWNpVnBnWF9TU0dOOV94WnU4ekduTFUzYmxaVG10Qjl2TUNsTFE1NnZGcEJsS0RRaHBuSk5KZXJBUThYN0NZUUpReDdxNWVJSG9kY2hxZW9iUW9qaUoyWFgwYlF1UFI3TC1KbDFxblRGcG9vbHVnNHgxVkJwek5FSFVweXM5SGUxUHo4eFdUYWRwU3JnbzRYMldjTGtXM0hBWHR0aHZoTU5MWjJ1U1BJRDNUT3NVMkttNENUY3hfdEZUVGlORmFhbkxYWTdtelR0UTZjampYcEdFUjh30gHzAUFVX3lxTE93RnFHM0tIVUNmRUJEcHpJbEtva3FuaUI2ZGFKQmtfWUtsN1BoTTZieE51TWtJOFJLbzZmSFBTa1NuaGNJWXhXaHRhMU1PYzJwVUhmSnlVbGJ2VXozZ3ZsekJ6d3kzRE00VnZmYnQyZE9MRnlCSXpaUVZzMWJiSFlqTFh1N2pPUFJwaWpUTGRWRFVQcGdKdUZ1Y3lQQ29KcXJHbG91Qm10M3VUNkhzVWlnTEhxUDZyWFJHNUZyQVJEemMwSmtQVFpnMHB2OGFPMWJCcXg0OUEwYkRnWlFueVRxQ2M2NmxyQWFXWDUtbDI3b1hkOA?oc=5",
+      "fuente": "El País",
+      "fecha": "2026-12-30T00:29:12.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "‘Sexocontratos’: los dos chats que ponen en aprietos a Petro tras su respuesta a The New York Times",
+      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uYmM1QTN3MnR2UkdxQ3RrNkxzNXgwbjlzdHcxazNXbl9jLTBhZmpzR2R4WF9tWGtqMmFV?oc=5",
+      "fuente": "Howl.Link",
+      "fecha": "2026-12-30T00:21:43.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Exponen llamada de De la Espriella con Marco Rubio: puso en jaque a alias muy buscado en Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVM3WFVIQ3Z5eUhYazRsZE1hUi04WkVYcEYzUXJKQ3FncXZLQlBRb1Jhb0ZUN2k4WFEyT0VUemI0WDZVOFRfY3pxYkdhMXh4U2xzQkhGQWQySm8yMXBKXzlWd08ta1JMdjRKN1JQcjlDNTRmY0JpZVVqTlg3cFFqb1Q0TXR2TFNCeTBKczYzT1VjUkVLR1cyRXVMLVFOUGhmTlFTTFdBRnN6RlJKa0HSAbMBQVVfeXFMTWhlZHJFZ05ZWFdnM3BHSXhtMGZ1YkpFWGY5Q3RELXlBT3BqbldpNHlfRnpudWVVRFVpT3MxNElpdi1keXcxVUsta0xyNG04OWtSd3NrQmJ1aVNOLWlmZVhLZ19fY0JpeGN6cTBfZDl1bzN6dHRRWXZ4RXJYMGtZc21OUDNaZlRqekZya190STQ0dnhFSUhuVzJhTTlkTEFYVVpsME9EMmJsM2dNU0RuOGx6cWs?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-30T00:11:12.000Z",
+      "tema": "Gobierno"
+    },
+    {
+      "titulo": "SOLICITUD PUBLICACIÓN PÁGINA WEB",
+      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94UWVqbkNjRTYtMUhsZzBGaEVFdk1YeVpsNzcySmpwUEg5Ynd1Mm1Kbmw0WTV2a1NiekFTY0lJd2UtVmNWbjNKUUpKWWVUWEhIeTYtR2lQOEtpRDNyUlU1dXo4VHA5Vy1Nazl1TDRiQ252Q1VxVVE?oc=5",
+      "fuente": "Ejército Nacional de Colombia",
+      "fecha": "2026-12-30T00:06:11.000Z",
+      "tema": "Fuerza Pública"
+    },
+    {
+      "titulo": "América de Cali anuncia la salida de David González pese a clasificar a fase previa de Libertadores y busca DT para 2027 | El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjBpN01Eemo2MEV6dEI0ajNyUTY5RTRPNGgxSzRkeWFnUklFUmctY2wxc1hWVUp6WDlFUFNUYkduRGZwRVhPY0tjNnUwRnZaY3Q5ZENYaVk0M1A0a3BSV3I4cE9MTXNJWWtLY1lPQVdNLXc5TW5Yc2hvcXNTaDlqUVcwMUxJNUd0MmliZTFRS2ktR0lMY1R0cGhMSHJqdU1hX2pneEw3VGU4UdIBrwFBVV95cUxNc0tUcy1BSXdWanhHb3dUVWNGdUhTNWlJSEowR3piRGlKNHlwMlg2QWUzY2UwbldRRGlPZy1xUDVuX1dlQzV4ZUZzSGhSeUhnRzJhSWQ3WHctNVJGUmFZUThkYWJVRUN3QWt5cFYzekhlWncxRkhIb2Q0RFRYMDQydXREb0pzQmxKWmpWa1ZhTUZLNG9xbDM3ZWdNR1pKTFBkSl95UzZ5VzdpV1RHZDYw?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-12-30T00:00:23.000Z",
+      "tema": "Última hora"
+    },
+    {
+      "titulo": "Caso Yahir Acuña: implementos adquiridos para los bomberos voluntarios de Sincelejo no eran los idóneos y tenían sobrecostos",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPa1BLSktrT2RKUnk4TGV6Zi1vWFk0cTR3R2Q3TWtaSGQ2VUZtN2lfb2dtTHVGMElYMWMxWU5NS0UwY2tYcnh3VXk3RXZOdnhvMXpyQ3dvdlBFMkZXT0s2VFF4ZFdadnMwNjUwQmpPc0JHaWNCNFlreEZ2Zmc3dGJieWpkYzkxNXlkNUtDQ1RhSWozamhtRktWOUdOenp5aF9mQk5WV193M2dxX2lIb1E5czlQOXlhcUNuQWtiUndRUk5YYllPT0FIY1Y2T3VHSVgwa0t2cTVKQmo2a0U3ZXVZWDFEekJZcHBSZTJUOFh6REpJNWpCd2hkSXZFN0VmZ9IBmAJBVV95cUxQRng1ZV8wdG1RZ1dKaW5qRjBaeVRLWEZJVDRpVkN6X1FUOThIZVZkM2diWEp6U1RqWm5CVDhNTTFKQ2Q1TmVoX21zWDhGdzF6SGE4XzFqRFExSnB6eWpwXzZOTFR0OVhFZlJWR0h3S0M5eFNZbEhLTGYxTXQxbVF5MjRidTcyemE1cDRmYzNXOEdocGR1NVc2UjlvaTdxcVV5eER5Y0pIblNiNHZKWlZNc3JRZnQtbmJnMkM1S1RTV3hhNUI1UnVDbDM1Rk1JbmE1S2hzLVZNT2hSSlhtS29Ca2RfSVdwcEVycFBnYzUtUElQd1hzMnNsaWJ3VVZpQzBzSDdoMXA1b25uZXYwTUZCbFBaWF9jbks3?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "fecha": "2026-12-29T23:58:54.000Z",
+      "tema": "Regiones"
+    },
+    {
+      "titulo": "Asesinaron a un mochilero argentino en Colombia: el dramático pedido de su familia",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaWFlb1pnWW5OVkJhakx3NzMzaTc0d2VycWNrUUdoeHcyelhXYUZ4aDdOaERGbE9KVGZPYUs5NXRQMl9kWm1UUFFLZ2JCaWFoVlpUNXBzUXZzcVZFTWR6d0R2cnd2X3BtMFBmWkdIN29WdnVUeEh6Tm42U2JmQ3IxVTNIUzNLVjFGc09ZVGVyZFlwd1ktSTlnaGRlSWtfc2ZGX2x4dWdqcEJJRWNW0gGyAUFVX3lxTE05MmZlS3JKbjVkcUs0YS1TcS1pOE9vOUtIZmNGQW03aktvUExFS09qZ3ZYSkFsZUJDZXMtMXNPLWNnYjlCcXhUREpWOHlxcnFHYjR2dUFnT19sOVF1Vy11QXJ2UEhMT1ptYlBzYVRsTlF2cUQtWnBDM2paQUJpTk4xNERXQjU2RWk3NDNIelg4MkZNa2NlUW9FTTRTdFNBdV9vSnIxR191aG5YNUg2UDhvX3c?oc=5",
+      "fuente": "A24.com",
+      "fecha": "2026-12-29T23:51:00.000Z",
+      "tema": "Fuerza Pública"
+    },
     {
       "titulo": "Mario Hernández: “Me propusieron ser alcalde de Bogotá”",
       "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWkpTcERCRUZ3V0VETjI3bW1zaTY0RDlGbTM4c1NuWktkemZmRElaSVJKSmFvalNjYVNQenVvWEVUVERxbTVrVnNBQUJ2TkxQRTVsZEtzTlRQMUgyd1JxQnJjNjBqNWtkWEdnMFBBaVR3dHlEcGMzOXpRdmlnS0lRb2l2TVhzNE55eEFJMg?oc=5",
       "fuente": "360 Radio",
       "fecha": "2026-12-29T23:50:37.000Z",
       "tema": "Regiones"
+    },
+    {
+      "titulo": "Dapre destinará hasta $33.471 millones del Presupuesto General de la Nación a reforzar la seguridad presidencial",
+      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTkRzMkNzaTF3dGktelR1Sm12Vno1RnducDV6UElMekdjTUItOWJ3b2FGNGV6M0JJRkN1dkVPRHBoT1Y4TDgtekFvZGNsMVk0T1pNMi1udHhKVG1zaS0xMFh0Uk9hQnlZR1dqMHB3c0NjeDRBOU9CdE52Q3lyY3ZtNlFvZFhWaWNUVVF4RG1jcVNwdy1Yb3Axd18xbjVZWjVXaWNuYmtlaEQwc25uX3hKMlA0Wi1ZclFRMU1kLU05MFRxcnF6OVJuWWN3NFVNZW1PSXNVUng1dzZlRU1FUEVmLU5QWTlhY2Z5Smp1cHFtNTNXdEZW0gH6AUFVX3lxTE54QmE3R3FBY3EtalVlaGp5ZzYyajRtNWhxbkNfZGJmQXY4Mm0ta1BPbXFKNzh1Rlc1X2MwWGdoeTNWeExOSXhaTlZzU1YzMkpiMmJCNmFzVHdPSFNpZUVjSURHU2ZsdnRwdG1RNXpKbnhLY3p6bFFVQ3VMMnBJOG4tTy1DdmhObU5DUi1kN2xmVnBpcGtwcERURFF3MHBJZmZoQ2E0d1FScV9NNDZFNV9CMm5XSExnMDRwTHBKTF9zZDhTdFd4ZWdTc0ZaQURSb2pIVy1KOTBBdnJtYld1X0pQbkJzX3ZzdnEtT2pGSm1RcWVWb2lRTkxUaUE?oc=5",
+      "fuente": "Portafolio.co",
+      "fecha": "2026-12-29T23:42:00.000Z",
+      "tema": "Gobierno"
     },
     {
       "titulo": "Policía Nacional abrirá más de 35.000 cupos para incorporación de oficiales, patrulleros y auxiliares en 2027",
@@ -16,6 +338,13 @@
       "tema": "Fuerza Pública"
     },
     {
+      "titulo": "Presidente De La Espriella habló en llamada con el secretario de Estado de EE. UU., Marco Rubio, y reiteró su apoyo al ataque contra Cuba: 'Prioridad'",
+      "enlace": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOanY1WldabWNLVHZhLVAyQWpycVJVdzJJdDVvc2t2VUFYUlBUb0JqeWtjakoyZGhNQnEzRWZTOVFqcmd5VjVPZVR3ZjNQcXZndS1NbzNCcTVudFM1bmhFa0NtaGR1b3lYelpOT1hXZmllTTJNZmktR0djWU03eFFwOG80RGNBX3IxT2o5LVdCWGZNVVAzWFhXTVQyU3c3UmlSTDFWbmtWYkh2M2JSYWVHZDZuX0ZHRV9wTmo0djRGdkdYM0JVakJTUjNTNG83SWIyNW1JOFNUMTFmeXhPZHVDbm1WeGp1QlFGWFo5QU9CbTgweVk3c0t3YWtZVXE4OUdEYWZzd0dVZ04yZFJpa01NRHl5UDduUmdGcmFqZWIyeEdVVTNtMGdCbnVsUlJNSlQwa2dpN9IBugJBVV95cUxPOXpRRmU5dnB2cXBfRVRGQm1OSVFabFV2QjVZbnBHamVkZGJvbnhGOXdLS3NVc0VpU21uNFIweGhNWFQyWGJkUmxkZ3JzWnFXaFJ3OVlZV0NNN2xHeGNoaHI3SlNvaUJFSWZRZXNtWnRpS29PanVuOXRoTVpTU1hZOFVuVG52b01MNlozRjJjOTRjWDNEUmhzVFlfNjZiMU1abmtjR1ZtLTNPMG02UVhoNzBpYXNGcE1BYTI4aXhxbjBZTFJDZjlTNDk0QlV5LW9YMVE5VFZYZm5mZjA5Z2tYOXNGLWV1czFyWWxrclVOa2J4ZTM5ZHc2ejVONjNLZVpKSjhxYkRaak1sa0YwWWtDZWU3cFNwdF9BZ2VPenoyeDJLZlg2Vi13bmZEdF90VUtyaHlwZnp2ckNKUQ?oc=5",
+      "fuente": "El Tiempo",
+      "fecha": "2026-12-29T23:29:10.000Z",
+      "tema": "Gobierno"
+    },
+    {
       "titulo": "Andi cuestionó el plan de Abelardo de la Espriella de reubicar a funcionarios que salgan del Estado: “No podemos comprometernos con puestos que no existen”",
       "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNR0pSNVVELTVuUEVyUDlIcGtic0JBU0hwN0tORk1FS2tLdGxfM2NESjRwS0ZNU3R4eGpXdmlqOWRtQmp3QS1SQVJOMlBsSVVFQjI2b21ZZjFDbHppUTZjRVhvSXJoZ25GOWRBckVUYjhoQ2ZpYzgyd1hRTy1acFl2OXMzUGxHeUlnYnU4MzJiSWxycnlEaGQ0OXlpNFVFNEJwTlRsRHhHX0dmMXFNX3QyRmJZOW4taVhJOHV5bzg4WTlJVGpDTk9xc2RuUHpaUTlTRGZXZmlzemVVQ2FnUzVkeTllbnlCb3NFMU1iYmctWG96MkI5QnRrd1Q5bnl5MXhRNjl4bmVHNDZta3Y2OHFTMkh2MnE3aENGWFBxdFJfUjFmaTjSAb4CQVVfeXFMT1F1V2p5cmkyMlRmMDFKV2dHdGIxc0tqWXZFOFBBY2lyQ2lJM1Mxc2U0VHltbWJ2a1lUQ2RobmJ2dFBvRWZHOUJsTEhZNTlzZHp2VVd6em43UllmbTlwc1pRaF9hb182c2FReHE1aHFyX1BQUWplMW50SllodllSeVRCeUZfRUMteDNqbDRtRW54RnJpaE9XNFRBZ1ZkZDZoZXZLUDh1NE11SGlsQVFQc3VZV19SRnNOWFkxcGtjX1lEWVBxWFJhSnRJb1hsWDh0YmJjYXg4ODNETUpYclBYcW1jME5qU19IUFBDT3hDY3JMZm9oMHluRlVaRzhxZmRjRnZiM2M2cmo5VXFPNGVrRFVrV0FyWTNWbmFWTlJBSHhJTTRjVHd1Z1JCTEFDa3o4TTVjcXJhaVpobkU4NjZR?oc=5",
       "fuente": "Infobae",
@@ -23,18 +352,18 @@
       "tema": "Gobierno"
     },
     {
+      "titulo": "Capítulo 86 Alas Rotas: Khan huye de la policía y embosca a Cemre",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUHo4QUw4bHF4NnRCMHJqZmswMElRcEV2c2ZPTjlNMUZob1g3UWl2REtyMTdCWUhJOHRxNm9YaFhRSjU2VFFfOXV2dDJ5eU1UbzRZemMyRXJIckJjRlRtQnZvSjlGcEp3MTBxaE5QaGpuOE40azJNUnJhYTB0eXA5anl2X2R3U1hGeVBUSnQ5d2pSQmVzOVpfN1NzWHMzZmhpTVdkeExLVlRYMmhTUW1LRHdQcmVuSTA?oc=5",
+      "fuente": "Caracol TV",
+      "fecha": "2026-12-29T23:26:31.000Z",
+      "tema": "Última hora"
+    },
+    {
       "titulo": "¿Qué se sabe del escolta que recibió el mayor número de disparos en atentado al periodista José Antonio Hurtado, en Arauca?",
       "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSEdWWV9GQ3Jjb1l6XzF0aFE2VnpLUHN6NWktcC1DUWNkcUpEaUh6eVc3WG1mWHBVN1pxd3R0Nk0yTVZXdEpRc0JBMHJhWWMtOEY2TUdjOTd5Z2VvcjJYb1JSNkNuZmFWTkVXS2tHek04YWZpQy1DNzJnR3FWaENab1pkT1lVR0JIQWt1eUczVWFEQVMxeHBEMXZQVGdkRjdjZmJaMDU0bVdPVGR1UzZZQmdiOWlSdHBLaUtkbE1tVHBIdDZXZFpmM1V6NXI2U2cxQmpvb1J4S04xVEdZN0pnLVhON3BITDd4VWFpTm1zY2hyc2NuSURvU3FTeElBR2s5Si1zbg?oc=5",
       "fuente": "El Tiempo",
       "fecha": "2026-12-29T23:19:37.000Z",
       "tema": "Última hora"
-    },
-    {
-      "titulo": "Abelardo De La Espriella habló con Marco Rubio por la operación de EE. UU. en Cuba y reveló qué le dijo",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc082bWUtSXNtcTFSaEM3UHhfNDVHX1NLQlpTb1N3VkQ5MTdsemt3UC1QUVBKR1FBN3pDVzlacjhFRHlBQ01DNURuaFhaWjFUM200Z2dnd1Z1cC1NMWplLS1JMEZCcC1pNEhCWG1JTjQyOXE5QUVPTUhSQmtZM1FMbVE4amo0UUc1UkxRRTktcllsaXRqaktfNXl4N0hvS3VGU1cxTk5ISFZVdWxKdnBOLU9rRmh4ZkViOEVaNGdnandiUl9LTjNHblhGTWNDU29sWFlQREVBN1dZTW1sWUpWR3BkTkXSAeoBQVVfeXFMTkg4d2FMYWtHUmFyMGJlaW9MVzBnQXlJelNLRktlU3poY3lsSk4zWExOVVJsbDBIbDdlNHFXSDJ6N1FxUUhReU1OQ2tBNDRJUWR3ZE5DdFNZSkZ6aEhqZXBEaFM4T0Q4UmVDUmhIZm43WnFOM0I1bmhKSHhudlVLaWczbzBhWWJ4a2R2eDlDcEdySlhVcW9JVUw5dHJramZTNUxtbGNRcEltTGt3YmtsUzdvWVpma1A0UEdPZ3E4eEIwTU5tWjJuUTFKbHF4NGRTMkpBOUZUM2ozSmtYS2EyMWtDR21vVVcxd21R?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-29T23:18:09.000Z",
-      "tema": "Gobierno"
     },
     {
       "titulo": "Gustavo Petro responde a acusaciones sobre contratos públicos y relación con Deicy Jiménez reveladas en investigación de The New York Times",
@@ -107,17 +436,17 @@
       "tema": "Petro"
     },
     {
+      "titulo": "Medellín confirma a Matías de Los Santos",
+      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa3prbjI4TlFHX04xRE1FdVZQWkU2a1NlZ1BkcTdhN045VGVtMDNnU1dtc1ZvbmcyTzBGaWwzNEtlbWhFTWQ2U05YYUNWNWJBVXdlX2tHdDk0Y2s5NTFid2xQTW9NUTdpTWNxM2NuaXJOMUJHeVUwRUxYakZJdVRUTG1EamtUVk1Hd2fSAZ4BQVVfeXFMUGNLT1hBZnVrNFp5Nmc4S25od0JpcnB0OGkxQnZRZmVLaXJHT3FVZ2xQaXVjS1JBM0ZJeFoydGFFRjFBMU1fYk9aMjEtNzl1VnJsMUNidWw1bW82YlAxelJ6YzIxUFZiZXhHcDAxR1puajNBcWZfRUtKdUl6ZWVFTV9NcWo0SzJjU01OYzB3YnQ0Tkk0THctOFBhVjRtSGc?oc=5",
+      "fuente": "AS Colombia",
+      "fecha": "2026-12-29T22:33:56.000Z",
+      "tema": "Última hora"
+    },
+    {
       "titulo": "Abelardo de la Espriella y su familia tendrá un sistema antidrones en su esquema de seguridad; así funcionará",
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRFN2bDhvc0NIRWczWUR5bmtON2txa1BWLXg3RkFMNm5qeFlWOV9rYjl4YVo1VmUtMDFSTmZKWUt4bTJDMjJsaG9teE5xVmdhSm5idXg1bk9PREwyQWVpbW9tdjVSdmcyUEZIS2VBczRpbnMtNXRfREJJUnE0bWozOVFSa2pGRU5aMHFsbThvamRNWXY4cTExYnR0QTFxeU1PY25vajhxcTZKQzlxcTZMNFpQU2s0SUo3UjNENTFRbFQ4c0FXZEVDdzBOaXdkbi1sVlVsM1NaWk0tVlRMSkNpTVdJRDhOZEo30gHuAUFVX3lxTFB1Qm5KbHB0ZFpkSFRwVE5CSGRUSlNwS21EVlEyRXZhY0hCeTY4cmpFODdPTE9MdGs3c3hCMW5kNGtZajQ0ejhtQ0ZmV0FXZjdXdURKdHNVNlBYS2lIbGRrRmtPazBGczdneVozMXV5a1o4WjVYRGhfUUNmZDdxOGhRM3lWbzhYVWp3WW9qcXFYVGtHYl8tSWlSdGlNUGpTUDE1M3FRTHBvY1pXZ2lsUUlDbHFLblJzRG5kMmdwbVJRRWJSTENoYnNPdklwZk1rZUNXWjJnVWdsUGJiZW81NlQ4aXpQS1VlUDI3YWlXaXc?oc=5",
       "fuente": "El País",
       "fecha": "2026-12-29T22:32:02.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Escudo antidrones de $33.471 millones para proteger a Abelardo de la Espriella y su familia: así será el contrato con Indumil",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMGZIYW9iVGU2ZWFjX3hBVUZMaGVDZnVXYU10c2hLWXU4enZ0Ml9Gc1ZiMEdhT0hKTWxwUGJMY3g4a2tfcmZLNEl4UUluV0xnX0R2OUEzUmMwT1l0VU5ZdkF5OGxYbzQ5WnV4QkZ5cFBJNWZybDlnV1lEa01BN1pVdV9jQTRNY1RvZTNCWU0xM2wwWmFYaGxtSmxxUXNoLVlfcHVNSU5mWXNRZ05xZDZaZVJESTdFVU5VU3lyNE54V3lWOGk4MW02TlpBOU9DeGE3cUNQMDBEb2Nob2k3Um5BbHpTN1I?oc=5",
-      "fuente": "Focus Noticias",
-      "fecha": "2026-12-29T22:29:00.000Z",
       "tema": "Gobierno"
     },
     {
@@ -140,6 +469,13 @@
       "fuente": "La FM",
       "fecha": "2026-12-29T22:17:35.000Z",
       "tema": "Gobierno"
+    },
+    {
+      "titulo": "Precio del Dólar en Colombia hoy, martes 29 de diciembre 2026: TRM, valor de USD a COP y a cuánto cerró el tipo de cambio",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVEhOeGdITzRkdGVtR18xbDVkY2lZUUk2eU9SY2FiRko4YTdFZGNGRmZkTnVLM0EzSGlOMFRxdjFNaTlfU0FFWVRGY3VOZmFsQzAwd0czTThWSXNzZHZQVUU1Vy0yS2tnTXdiQlFaY0EwWmFUcEJfa0RxOE5rS2M2MUc2RUk1cllpRTlHbGpZZ2h0bkIyRkZ0clhhdlFMcUNaVlNMRTU2SmNFYkozaVZUTUVUSS1VUmhpbEFzV3c0T1NfSzhsTmlyTWZDcjlyaEtyU0FnN3JQNVZlenhQNlpXV2NDeWhiRXVnWVN2em5VU2laUQ?oc=5",
+      "fuente": "El Comercio Perú",
+      "fecha": "2026-12-29T22:15:00.000Z",
+      "tema": "Última hora"
     },
     {
       "titulo": "Fiscalía realizó levantamiento del cuerpo de la perrita asesinada en Plato",
@@ -177,11 +513,32 @@
       "tema": "Gobierno"
     },
     {
+      "titulo": "La peligrosa tesis de Colombia sobre Cuba: ¿se puede bombardear un país por ser dictadura?",
+      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dExfeGc4bW9DUVVkUjN2c3plclhNZE5SdGRHUi1SZS00Tzk2WW50Rkc2SWJWaWpoVnVwVUp6a0ZEQ0h2RUV0TEszdHg4STFaS210MGJ3aW52Qks5QkNkNEpmYzhObzViQ2tESm9VSlVhQzBNZ1HSAYoBQVVfeXFMTVdjaWJIMjR2Ty1pSlJ5emlOTlFyTFVEWmFYblItN0RJckpQYzlRa3pGR2tlQUVLUWw3LXZLekk5YmhsTmhJMlAwb2pfMmFVbEJtZEJHdklweUt1M2U4TzBOT0Y0NDJaTUt6UXNKcy10M01BdmR6eXVlajRSVVZlTUxOdmROR0NOQ3F3?oc=5",
+      "fuente": "El Espectador",
+      "fecha": "2026-12-29T22:04:28.000Z",
+      "tema": "Última hora"
+    },
+    {
+      "titulo": "Elecciones de mitad de mandato 2026 en Texas: Resultados en vivo",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdE16V1MyM3YwZXUzbklUdTQ4c0pfZktOVmxsX0RVQUhYYjg0OWotTC1iT1BRNi05UUZwaVo3VVIxcElGNUFoa1MtOVFJZmIzYW03blNjb3pNOG94M3NQd2lMTjllZ28zaFhPRUk4OFhSWEJwNmdPYlVDSUJDMTFYNmdUcF94VlVBRVZVZHIzZElwWkZzTXBGRmRwQlI2RXJWRktZ?oc=5",
+      "fuente": "Telemundo",
+      "fecha": "2026-12-29T22:00:21.000Z",
+      "tema": "Congreso"
+    },
+    {
       "titulo": "Dapre firmó contrato con Indumil para adquirir sistema antidrones que refuerce seguridad del presidente De La Espriella y su familia: detalles",
       "enlace": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPdEJWU1BaYUxjdGFuOW9wOFB5WU9RNTlyamVIeTM5VGdkR1dqdE9OQTJMVnl1aGkxcHFTdnlmckhQZ2Z6RTJMQjBhdktEYlhmT25XcGM5T25iNUdma3NZemhKd0JBS25lQU9mY1F1RkFyZUNMbUFNM3h4aWZQRF9XTXlZNTFFOVJ2NkhfSTFFelI3U21KU1pWZTZQbm4xcHEyVEVNUkxHMkhLVEhqQVRBQUVoaG5sTEk2UTFUYkRieVdtVmZmNHVwaV9uU2xMVUlPN3d3SFRIZXNlOGcyWk9mTmlCLXpjc3NoVjR4TzdYX2dtdEVTUDlXVllZRWRzRVROblJBNTJZWHdpNXJ2cFFud0xBbWg3Vl91LTdQMTJrckRfU3lRREIydFAwVk5qeUxQS09tSVM4cGpqV2Vv0gHCAkFVX3lxTE5jeko0OUl6SlhBY0dZZGlDUnlWLVNXU3MzbTdNU2lJYlU3WkgxamN4VU15aGptTmtWMXhpS3ZqZXRvRDNDTm04eThzamtnQjhEZ25ZSUR6TXFudTJBVS0tVXBSZU9jckd6dHZCaU0wcXE1d09adncyM0VBek1WUUJxZFRjQ3hybFZGTGJFa0tqOUgzaWcyRml6VGJpT2VJZWEwRlplVlU0LVk4d3BsYThYNktWdWlHYjRyOFc4LW55dzlqS2xwby01cVdjSjdsZndmM3o3RXBmMl9PS1FKRjU1bEZVa0p3VXl3YjNQVnJJeXhZM2dWUlN6LXZTaDJRT2kwTHd4Q2N2c1ZoYlRxMnFaVmJ6eVhnOThQT2puczlFNFZ5WnVtbEJ4OENDakRVbTVsWmNrZjdCYkRNVXhyRUlBN1E?oc=5",
       "fuente": "El Tiempo",
       "fecha": "2026-12-29T21:54:24.000Z",
       "tema": "Gobierno"
+    },
+    {
+      "titulo": "Margarita Guerra recibe la medalla Fe en la Causa de las Fuerzas Militares",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNjNQa0Y3X01uQldVUjlqTjVyMGY2YW1QYmRlOENJM0d2V0RNandENU0tY21uSVFZM0NMVHk2VjNrQmtYQW9xVXhPeFlBNUlFRnVhU0NkNjZ2b0VGZzhLZjhsQTVydGc1c3R4ai0xYUxWZFpnemstcUlEM0x6cE8xNUI2R19EMVlncUlvSmtISFlmS293c2tZZHViejJpRER3bEhYT0hMS0ZSOVNEajEzcEIzM0dTRzNxZkdfODRUVVQ0TFpUZDc4ci1R?oc=5",
+      "fuente": "Seguimiento.co",
+      "fecha": "2026-12-29T21:44:00.000Z",
+      "tema": "Fuerza Pública"
     },
     {
       "titulo": "Un argentino de 34 años fue asesinado en Colombia: viajaba como mochilero y ahora su familia busca repatriar los restos",
@@ -219,13 +576,6 @@
       "tema": "Gobierno"
     },
     {
-      "titulo": "El escándalo de los ‘sexocontratos’ de Petro llegó al New York Times y el expresidente respondió | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc3hFMElDMFE3WTN1cFpYek1uakdudzNORkx1bFZ0YndoRUxZc1JSNjBaTm1ZNkJFNlBFWGpGb1BKYnBMaU45NmdteF9ReXVQX05QVUdWNGFCeWFCQmloa1hkNEZkSnN4R3VHZk5LSU5WY2VhMXljSWE3NUpVbDMyTnN5UHc1SnB1QjNiNzNhOUJCRGtvTHBKaGZta242M09hMVVvNWE1UVRXMVXSAbABQVVfeXFMT1FKTmcwLVNUbnMwdEhMempUeTVUUjVmcWVFRGNwNXJlU3o1SzlrYmQ1d2dIVmhNSGtXaFJEdW1YdkNVSzZkbHdfNmxwcGxnMGpnSW5sMUwyNmRleThmNTRKMlBRWWx4MDNKbG1xMjJqeldNYUV4RDNWWXNHUE9JampTY0J3TGpnZ0xTLUE1VWMwX2FBdWpuZjFzMThsMmNHYWU1SkJtUk84RmRaV2RTOTU?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-29T21:33:39.000Z",
-      "tema": "Petro"
-    },
-    {
       "titulo": "Amenazas a políticos de distintos partidos generan llamados a reforzar la protección de figuras públicas en Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVdsUGpKUjM5MURVWnowSUkza3U1ZVIzZUFSWjd3SUdxaDVueS1zNC1DVk1kbExSdU5TQzN2TnRlN1F3MHBZS3UxVmxPRTJvU2o2SlZmQkIxTzNoczFoSGFhRkE3V3BGVk9XOUl4UDhQVl9PZmVlb2hMTXF2d3luNzZqeXdoV2xubTBrMHB5Qm5rdE10bnNTdlg4cEViZW5TZ0FkeEdVSDFhcURISF9KSF8wbFh1bVhvQTFRR3VHajRDSkszcjJKMXdR0gHPAUFVX3lxTFBSZjVZMm0wa0luTzlITGt2ZHF5RlZIRUdKTWhGNW03OW5CR0NkM2dfdUw2YVVDNXA5RGlJXzdYa3VOb2pFS013NEtWTlU4TS16NXZXNXIzZGxYN2RDeU1tN0xMYk8zUGJ1ZWdQRzBoYmpTY0J0UkJ1LTVzd3VpcGZtaG5MM2lSYTdxSTlOYXh1cVcwSXBnT3VJYTVzOU56MF9FM21zcmY3bGFOTlI3ODF3c2VIa0Q2em40VUVmYjYxY3Byb18ybFFleTZzcnlucw?oc=5",
       "fuente": "Pulzo",
@@ -238,6 +588,13 @@
       "fuente": "El Irreverente",
       "fecha": "2026-12-29T21:27:37.000Z",
       "tema": "Justicia"
+    },
+    {
+      "titulo": "Estas son las estaciones del Metro de Medellín que tendrán nuevos ascensores, ¿a partir de cuándo? | El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY3ZobW1HMXFUYmdFelM0SDRxM1Q4bEdsY3R5amEtbFZmekZVU3llRU4xY005LURMeFZZLW10YjZ6b2V0LUZUUm4yS0tYcDIyMDZuYVhKLWE1SXQzWHozSTFyV0xnWDhZcEdnT3UtMk1FM01wUEpscGJoTnRJS1Y0S2ZYcThiOTkzVjRGVURlU3BtdW1FUUE?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-12-29T21:27:03.000Z",
+      "tema": "Última hora"
     },
     {
       "titulo": "\"Le tienen asco a la palabra igualdad\": Petro responsabilizó a la Corte por desmonte de MinIgualdad",
@@ -296,13 +653,6 @@
       "tema": "Última hora"
     },
     {
-      "titulo": "Presidente Abelardo de la Espriella ordenó eliminar trabas para importar paneles solares",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcE9ETmZ3VVFnYXNyTmx0YURrbzh0MV9fVTQwbjA1SUZveTk2d1pqdmZCWUkzeUVxWWI3TnJGck1GTHRtN1l5MEx0dVphbmNLS0hVWVRURWdaSjkyc25rbGxhdTdQdWNlRlFVdGM2TWtjRFpKdDVhRTNCOXBxcHhyMk51b1JqSVd5UHl5NWVtNnE3MFhWaHNnM3puRmpkX0tMaWRBWnRRQzNyclVybmhlYjZHRlJJelB4R21xZnB5RndTZXdCSnVaLU01V3hSVDBCSVdHRmt6ZEhUODdJRDY5aVl5WldOcU5ZY3NaUlEwUjRCUHZFeWg4Tmg4UQ?oc=5",
-      "fuente": "El País – Cali",
-      "fecha": "2026-12-29T20:48:12.000Z",
-      "tema": "Gobierno"
-    },
-    {
       "titulo": "Gustavo Petro es investigado por presuntos 'sexocontratos'",
       "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcnhQNDkzaVJmYUFLd0QzSmdxQzRPaWJ2U2dLQkQ5SVhxUmxCUUlYT2hLa2RJUXNxdU9YaDJJSGZpdGdVY2l0UXJILTlXZUY3Mm02ZjJrNmFPRDhUMUx0aVJyZTNmelJCY244em15TDNmaWdOQWtMbXIyanpmQ1NGS3g1R29hMUhqZ29RSkc5cHkxQ2U0WTJ2dFFHb3dHaWM?oc=5",
       "fuente": "Aristegui Noticias",
@@ -347,7 +697,7 @@
     {
       "titulo": "Erasmo Zuleta responde a Petro que el acueducto de San Bernardo del Viento se financió con el Pacto de Morrosquillo y no con su gobierno",
       "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdkIxQ01Qb2Jremo1N3V5SnJYZmpoVnhnTXRKUG9qVU9IaXAtaXpGOGZ4WTk2d2ZzSEZxMTN3dEJMaHdhaldubFdNblVUWnFCSWp0S0FoSkU2Y09yazUxQ0EwWHlEelFla2VjdXlrZU1jR2JtbkRLbW0xYXpPaVBOS1llWXlSS1pabjUzeXk4X3o1SFZTWjFHZ3NuS3V1YnNURzlEM1NiS3F4WFIzaVRNMVE3c011cFFlWjNVaHFRX0lEa1pVMXE2MS1rZkQtVEl6azN2RkxFaGtGNWVwZy1KMHdoZlY1ZDRQUlhzbA?oc=5",
-      "fuente": "larazon.co",
+      "fuente": "LA RAZÓN.CO",
       "fecha": "2026-12-29T20:16:43.000Z",
       "tema": "Petro"
     },
@@ -357,6 +707,27 @@
       "fuente": "Pulzo",
       "fecha": "2026-12-29T20:16:37.000Z",
       "tema": "Petro"
+    },
+    {
+      "titulo": "El escándalo de los ‘sexocontratos’ de Petro llegó al New York Times y el expresidente respondió | El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc3hFMElDMFE3WTN1cFpYek1uakdudzNORkx1bFZ0YndoRUxZc1JSNjBaTm1ZNkJFNlBFWGpGb1BKYnBMaU45NmdteF9ReXVQX05QVUdWNGFCeWFCQmloa1hkNEZkSnN4R3VHZk5LSU5WY2VhMXljSWE3NUpVbDMyTnN5UHc1SnB1QjNiNzNhOUJCRGtvTHBKaGZta242M09hMVVvNWE1UVRXMVXSAbABQVVfeXFMT1FKTmcwLVNUbnMwdEhMempUeTVUUjVmcWVFRGNwNXJlU3o1SzlrYmQ1d2dIVmhNSGtXaFJEdW1YdkNVSzZkbHdfNmxwcGxnMGpnSW5sMUwyNmRleThmNTRKMlBRWWx4MDNKbG1xMjJqeldNYUV4RDNWWXNHUE9JampTY0J3TGpnZ0xTLUE1VWMwX2FBdWpuZjFzMThsMmNHYWU1SkJtUk84RmRaV2RTOTU?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-12-29T20:14:14.000Z",
+      "tema": "Petro"
+    },
+    {
+      "titulo": "Senadora Alejandra Omaña denuncia difusión de fotos íntimas y pide investigar a la UTL de Germán Rodríguez",
+      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXl2T2tkc3VoNG1CaHVSaTRJY3lrSmJjMkNOclNQOWNUX0daWXoyc2dpc2Z5dUNSTXZjLVlJWXZvMWJ3QkROaF84bE92T2VoWmtJZkxoWWVyMnRxTFlPR244eEUwUWd1OVNrQUlDOWFSQWV3djZJNG8zN0t2dnVLVzBLdld5UEZJVk12czRNYXoxUQ?oc=5",
+      "fuente": "Minuto30",
+      "fecha": "2026-12-29T20:14:05.000Z",
+      "tema": "Congreso"
+    },
+    {
+      "titulo": "Abelardo de la Espriella firmó 23 extradiciones: un exalcalde y alias 'Muñeca' están en la lista",
+      "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFeVN6bEwxUEdjdTU3c2pUUlpJc0gwcWlnM1ZHd054UDB6SnpLbWcxenlhSE1WNFhqM0dES0NoV2RCRUJnNzl5TGJXN29mZlo3ZFlqaEo0SkxBRG04a1R5YnVVVGVLQ042Umw4UmtRRQ?oc=5",
+      "fuente": "Hora 13 Noticias",
+      "fecha": "2026-12-29T20:11:36.000Z",
+      "tema": "Gobierno"
     },
     {
       "titulo": "Abelardo de la Espriella firma 23 extradiciones: un exalcalde y alias 'Muñeca' están en la lista",
@@ -373,18 +744,11 @@
       "tema": "Regiones"
     },
     {
-      "titulo": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba",
-      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGRFVXo4U3BHSFotVXYxVHhMMHktdVBJUkZBTVkyTk1YVXIyemJMTGRFM0plMF9FYTF1QkV6N0ktQzlSX2VEYldlYldPeDF5YmJhVUhVd2ZfZnRKbDlaSWxxVzZCOXdNWVQ3bE9jcjVKWnAxVWpyLXlCYUI4TXFCOWtKcmZ0UE96VmNWWXI2RXBFUWhjbGhLVkF3UlQxMy1LZWVobVdwSdIBpwFBVV95cUxQdVc0UUw1OHFXTHhoeGZUSHo5VS16eEJ5cXVjSGRDZlFYRFRZOF9jbUEwN3FWbkF1c1llNXQ3dTVVcm1JTnpuT2RLRld5QkNyN1V5LUJaMDAtMmNOM2hnemJYZEtmUEI2WEF2YmhBWDhvSXUzNDE0UE1ESFI4U2F0UEYtSUZOa0NkRG51dnBRTW4xY0dqTno2RnFiVUVyWmx1LTdiWGduSQ?oc=5",
-      "fuente": "DW.com",
-      "fecha": "2026-12-29T20:08:39.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "El escándalo de los ‘sexocontratos’ de Gustavo Petro conmociona a Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzJtTktyY0lzbFRoOUVmemYwQU1Wa0Vic1BNbTNMQlFWMVU5Q21MLTV1dk1EckZGQnV5dmFjMG5MZTc5OUx3Qnp1eUM5eVBwa192VF8tenJrRzB0MmxsODA3RzJPWHU0SV9tQ2NxTDNBTnB2SmZ6Yk8tTU40cTdKYWJBN0MzUXcwSGhjSnhwVVFaOGJjN05UX2RR?oc=5",
-      "fuente": "The New York Times",
-      "fecha": "2026-12-29T20:01:45.000Z",
-      "tema": "Última hora"
+      "titulo": "Alcalde de ciudad afectada por el terremoto se cansó de esperar ayudas del Fondo",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXNZWE5BTldCeXRJdURGejBfU3B4Qkc4S3E2MXB2dTFLYmF5c2U0TGl4bTlKV3ROU1JGeml3eGVvUFZNRTdwRlVYM05OWHVHVEtDMkxORF9hOEVYMVdBX1oyclBsN2g1R2hVTlhLOFNMdlNJdjE5Ylk4NjUtTDhIbEJoMFE1eDZqUVNFdmprdFYtNGY5UHU1a05WX1BLU2Q1NUt4d3J4T1AwSVYxc1dvYTB3?oc=5",
+      "fuente": "El Nuevo Dia (Colombia)",
+      "fecha": "2026-12-29T20:02:42.000Z",
+      "tema": "Regiones"
     },
     {
       "titulo": "Presidente De La Espriella tendrá sistema antidrones para su protección: costará $33.471 millones",
@@ -420,6 +784,13 @@
       "fuente": "El País",
       "fecha": "2026-12-29T19:44:58.000Z",
       "tema": "Gobierno"
+    },
+    {
+      "titulo": "Ejército destruyen tres artefactos explosivos en Ituango, Antioquia",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlplSXdPRGUyNnJRWnVrZ09KT1RCQ3k0VUlSTFhVLUJlQjVjU051Z01GY0pNclpSZjNBM24zbEU5b3dIOWFaMlNBcG42M0VoUklzVElpQ3FfdTExeHIyM2ZUTkRoeHpiQVp5VXhmWXh5S3o4NFd4NU9Wb19LRlBWOVhjbXgzOG44YWNlY1oxak1PRGZxbTVQZEpZQ0dqOUZjakxv?oc=5",
+      "fuente": "Análisis Urbano",
+      "fecha": "2026-12-29T19:31:13.000Z",
+      "tema": "Fuerza Pública"
     },
     {
       "titulo": "Fuerzas Militares otorgan medalla Fe en la Causa a la gobernadora del Magdalena Margarita Guerra",
@@ -541,11 +912,25 @@
       "tema": "Gobierno"
     },
     {
+      "titulo": "Presidente Abelardo de la Espriella ordenó eliminar trabas para importar paneles solares",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcE9ETmZ3VVFnYXNyTmx0YURrbzh0MV9fVTQwbjA1SUZveTk2d1pqdmZCWUkzeUVxWWI3TnJGck1GTHRtN1l5MEx0dVphbmNLS0hVWVRURWdaSjkyc25rbGxhdTdQdWNlRlFVdGM2TWtjRFpKdDVhRTNCOXBxcHhyMk51b1JqSVd5UHl5NWVtNnE3MFhWaHNnM3puRmpkX0tMaWRBWnRRQzNyclVybmhlYjZHRlJJelB4R21xZnB5RndTZXdCSnVaLU01V3hSVDBCSVdHRmt6ZEhUODdJRDY5aVl5WldOcU5ZY3NaUlEwUjRCUHZFeWg4Tmg4UQ?oc=5",
+      "fuente": "El País – Cali",
+      "fecha": "2026-12-29T17:44:00.000Z",
+      "tema": "Gobierno"
+    },
+    {
       "titulo": "Gobierno de Abelardo de la Espriella incluyó cambios para los CDT en la Ley de Rescate: puede perder su dinero si no lo reclama",
       "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbkN1N19kcElvb3RCU0VmT0gySHpaU2VrUmlDUmhQMFJiVkcxTkhiNEEtM0JwM2swM1phQXBRM1NaR1pocWw0SzlFWVVzVVZSaWlzbzYzNzNuVVdxNmhfWXN2R1NIa1doTHZlM1JobEJucTdrb3ppemNxaUUwMVBxUC1sSC1vUEFtaHZRYjhMSDFEbHpSYUZFUmoycnNMNmVWZXE5VlRaYTR6TnU1YTR3N3JTQ3BHcDVZbUI1SFQ0NnJoRk02UmcxcEFkWHM4RVBKTGg1UEE1UnJYa2NiRGJGWm4zM0tuWDdhOTBPY2dGaUZnbDZ1OUtzUjRfSm45U3RU0gGbAkFVX3lxTE9hVHYta2NNel9aWlJuZjdvYmhFQy14S2ROVUlpdlAzSkJvbWhLdWRoYTBIdkVhb1NhOGRXTGctazJOSG02OUhONnlLTEQwckh2emRVTjBlTTFlVm5DRUNjYWVjQU43MVBQcWRGcjB4YktkZ1lNNFAwN3daZmlrX3R1R004VWdLNU1DVDJXejVmZ1AxSFNIcEJXR1kwTllCSklRMXFvTDhKamNTMGRoUGV2cXh6aFJQR21GYnU5VEk0cnZONW81QVNRTWdkSlN5YmM5OGFUVjBoa295ajNwVFgzRFg5WnhBdGQzLWxBZzFyYXZrNm5JVFFnOGptQ0tITnNpY0FvVXB3a2l3SjdfVTdQeTZMZUEyWTBYNGs?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-12-29T17:35:00.000Z",
       "tema": "Gobierno"
+    },
+    {
+      "titulo": "Así quedó al descubierto la red de fabricación de explosivos para drones del Eln en Chocó",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRHdWVU03RnJpMGlmNmdlcHJUcld1cklqaVZqT0V3QzI0ZjJJNTAwN1hjNExnYVpJRXoyRFVnSUo4cHRqVkZFSFc5amxtNmJ4MUpGdjJzNGhaWVo1SXNVMmtDTnRSMmp1Uk13Mnl1UnZyYU04YzVFNUJmeDFyOHA1b0twemZUZlN2TFZtbl9aekRHSVBWRkhhakVrZFVoTm9kR0lCdnJSZDBWLUNJQkJKMW4wSWM0R19NTnMzVjh6a1hNRkZ0MTFGbzlyMFhzd1FfQlVSeENQWlFWQWNNRnpVV3BCWTNyX1hfbkh0ddIB8gFBVV95cUxPRDNFWkhTeG51el9iZG5jaFMzaUlMUHdXLWdmWVFCTENNZWxnVUlxaFhFeTFJVlhIMjZremR5SHQtdDV1SWdqekc4d24yZ3dvNy1fRkFqVGFSSlJydkI5cld5WjJVOGRkVVd3Y05RTWFTYThQcUI3RUlCWkFjVDZaVElMZTBNYk4zZ1R2UEp3WUZkQWxyS1ZDelpxV1RyQnJQem5PeFJzVUsyVXhkeWRNNmdtZGpZUDZsbXl4VG43c3RIeGtxUXBoc1p0emJkTVFsanRQZzdfS2lUQVhmTkpoOUdpb19UN1hjQUxrc19YUTF1Zw?oc=5",
+      "fuente": "El Tiempo",
+      "fecha": "2026-12-29T17:27:32.000Z",
+      "tema": "Última hora"
     },
     {
       "titulo": "De la Espriella y MinHacienda avanzan en estrategia para reducir el tamaño del Estado",
@@ -604,6 +989,13 @@
       "tema": "Última hora"
     },
     {
+      "titulo": "La apuesta de Elon Musk en Colombia: Starlink busca probar antenas para mejorar el internet",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbTV0RnNHaTNkazRJRlU3SzdsRXJ1dk4zRjBGTUlDcjJJb2dtY2FjaE8yLVhOempyVElvTmtDTDdTV2UtdGwyLUdmYVhCMGNDMUw1Wm5ZTGxxek50dEFnSFZXcUlZWjBLMHlfdnJ1aHkwT0tSMXAyVVRrOUJ2UGRac1gtRVE2RThycXhFSUtXd2NrT1FOak5xOGV4VWZ3YlhMQ2VMNkVtcWpHb01VOXo3NjBRUGVzZUNfSGEyazd3ZkpYUnJxbk1Za2FTNjBxV3N6LUhnWTNZaV9TZVnSAeABQVVfeXFMUF9QblQ0d1Q4Q25VNTRBUW9uNG9SVERQVWJPSzNqN1dxRHoyZHFYVEZiRng5bGcyX05FUTBMUWN3bzVidUsxOFVteF9RSngyalhYNUFfZjNSM190aTdUWkNUSE1Rd2FzdE9kdVNXdmNqd2xYUzhxTUVoQXNDM3dEblk5R25QalA5b2U4XzRkaS03ZHN4RmhpOGt6OHZ3VVlDNTgwNHh5TWpfNFNkMjN1dlcyS1F0NEVjRU1OTFl4aC1rQzVJWXludXhvQ2tvbFFGSlZGWGoxVThpYWVYTTRVMEI?oc=5",
+      "fuente": "Portafolio.co",
+      "fecha": "2026-12-29T17:04:43.000Z",
+      "tema": "Última hora"
+    },
+    {
       "titulo": "Abelardo De La Espriella ordenó eliminar barreras y facilitar el acceso a energía solar",
       "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYmlqZ2dNS3EyOVZjRjZfc3g2OVBhM2xPMzdVaGtBNHZ3RnJBMndDS1h4TzBHWTE3YUpzQnNrN3N0Rnh0eERiUWVMQi13QUNFYTVLZm82Q2Jzb1Fha01vakxsUlR5Mm9qbEdRckVDX2NrLUw4U21wRF9OanMtRmJwcGNjcFhSdkdFN2dwT2hnRFloU3lKT1dUekxQVTVIaktMSG1vOVZrdVM1cnpPYkZCMDdfeFN3ZTVaZ1pBUFhqalgtVEtwVHYwMXNYLTgxNWhxblHSAdcBQVVfeXFMTUYzMFdDa1hYRFlMTVd4SWpFejE0cWJJb0taVlBzN1dLNmIyNE1jOEVXRTRrTXk3ZllmYjA4RzdXUEdlOHpjbTNPWVhaUzRHQjRVd0ZNZldHTXBNWFNiNkg4M05UNFlnY1Z6cnUyZFVWQXdEbUdZT2U4V0tpYWJXQlpqNTM2T2hMMXNIcXl2XzV5ZjVWT1NaOGg4ckhNbDJKNFdoODl6ejNIYlVEdHNRSjA0MUxkQ3k5ZzFZWmh4YjFGQm42ZXo0SXhTRWZmNGowaDhmUG5iNjQ?oc=5",
       "fuente": "Revista Semana",
@@ -650,6 +1042,20 @@
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2N5UXhVdnFGQ05ydlp0N3YtZjJtVjRxcmt5WGtVaktDVGZVUTBTVDZoM29PZGxoMjY0MHZ3S3g4SFFuWmw4VThSSEhMdzNDcHMydU1FOVdaWjhMSzg2WVg4T1FQVGdmS08zNUtqTWtvR3haWXNjTWMyQ1lldHRmT2tBeTFaaGNpOGZqWnNPMENiR3BqUXJZTGZTS1BRQ3VzeEdWQ3JHV1VsSWFUNlE4SXFBSmRyZ3ItUGpLZ0pKNThxalhnN0HSAdoBQVVfeXFMUENyc1hpS21EQ3A5SEctazlFODNsSExxRTJodE1FWkI1Z21xMTNfV041YUVyR2RSTjdLRExaemxDZVZXbjY3ZmZfSU5PNHlzOXp3NW9FSzZ3OTIzcG5OXzJyR1NvYkluNUpuTmhkQ3JTTXd2Q1FFMlUzSFZZbGxaYklQY0lrcFowTlBJVlVjSnZ6S1U3NzJwZGVjTm9PVTJod0JYQjJXdjVIWU1pbFFLV3lwNldXOVNkREtWZU1FRGlkMkk0M2g1RUNzNjJJVGxQZE5lQWNWSjVNMUE?oc=5",
       "fuente": "El Espectador",
       "fecha": "2026-12-29T16:37:01.000Z",
+      "tema": "Última hora"
+    },
+    {
+      "titulo": "Putin habló con Miguel Díaz-Canel y emitió un contundente mensaje tras el ataque de EE. UU.",
+      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVXBjbFFhM1VkTkM3OXFmSllBVEhLQXpMa0FjUVB2SFRlRzE1STZwaWdPZ0VsTHlWNzQ4bzlmME5fRnhDLU5wWUJtUm8tVmw1RmRsQ2Q1NnZHOS1lSnhteUZZMmgtcE80UkR0c2FKa3FoRU52WmMzWllpTllHOWpuZ05zanNIRnFwXzVKVktUdFhYR0RfZUxSenJheUkzT19SZ3BOaFlxNDZoc2lBbVpaR1plcm1adUpCWmE2LWFQSl9DM202U0JxNUMzSUxkekhB?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-29T16:34:32.000Z",
+      "tema": "Última hora"
+    },
+    {
+      "titulo": "Bogotá estrena nuevo TransmiCable: Inicia operación del cable de San Cristóbal que beneficiará a 400 mil habitantes",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ2FLNFQ5eXh1Y2NnU2g5VFVmZVFXUTB2bk85R0hmS1VUVEpFWmVYMkt1NmE5QUx1dzA1Z0xyYlZxX1VIblJybXRjaTZpRGlONFB4ZExZQkpyRDZ5andZMXdoQ3J5Q0ZOdEdrZVFHVGVhMWxHeXEtWm9yRXJEa2VkYndyY3FwN3Yxa0U1Mmpwa192LS1FVXVGNkFfaHVLdVJWakVBODhiSTdFTS1tMWZ3Y1ZEVWNBTmQ4Wlp6cw?oc=5",
+      "fuente": "Bogota.gov.co",
+      "fecha": "2026-12-29T16:32:44.000Z",
       "tema": "Última hora"
     },
     {
@@ -714,412 +1120,6 @@
       "fuente": "Pulzo",
       "fecha": "2026-12-29T16:11:30.000Z",
       "tema": "Petro"
-    },
-    {
-      "titulo": "NY Times publica reporte sobre el escándalo de ‘sexocontratos’ que sacude a Gustavo Petro",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWkdrT2VyMTVvaXdEd3R4SkhvYXNMNXJXVmFSZlFyblV5bzlnc3J2akNaTkNsOTRfamRMbTY2VXRadWt3WHlSbDM4UkcwWWNZdDdNbm05SEcxQWNESWFoSXR6ejF1T2lVUW1yNnl2WHI4bG9aY2FLbUpESVk3cC1ZcW9oVHBkWklxVUVBRmV6SC1FcjlYTzVrcmtxTlItYVpNMkhMTVM1eE1iTlBDYjRoUFhDMmNCMjJZMER2YlZEeUlNSlk5MjJ4MS1GbWRLd9IB0wFBVV95cUxNSXJnaTB3TkI2U3BTb253S1BlN1dydzZxYU84SWJQQjQ3NDRRaWplZzJVdEhZbkhfdjZCTGZBNnNFem0wREdGSVdxc0FEa1RXTjVIalRVVUhnWDNRWE9HNDhlX182WnIxeTZFYXluLXZYWHVfa2FYV2d6SFB5SDM2d1UyVVBjMG4yX2Z6NEFHS1kzN0pZQW5ZdWlBUE5qalhqUlJMR1luWVBERS1EZlRud0RSS01YX3JKeW84emdwc1lndWdlREJnbEs4N0YtTUVvRUlZ?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-29T16:10:21.000Z",
-      "tema": "Petro"
-    },
-    {
-      "titulo": "[Video] Ejército destruye fábrica clandestina de explosivos atribuida al ELN en Chocó",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQanFJWU9LbGwwQnQyeV93cGlZODdFT21Jb2hBRk1zV25jbjR1ZjM3TTBKUXNfR05qVXctZEM5eHZJc2lEWWlsNU1VeTN2d0JjOUJ0UHIwbWlid1pkd3Q1RHhmcmtSWGcxelI4VmxPd3N3RDA3SGhmSW5hUFBWOHpJZGxNZ0xlOFNPakJiN1VOeGp4UFJnU2s5aVBqdGV0U1lnb2d4NzFWQXV2QkJId29oREVMNm5VUVhYcVE?oc=5",
-      "fuente": "Análisis Urbano",
-      "fecha": "2026-12-29T16:07:13.000Z",
-      "tema": "Fuerza Pública"
-    },
-    {
-      "titulo": "Golpe a las economías ilícitas del Clan del Golfo en el sur de Bolívar",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU8zb1pzY3lKNmxVNS0zUmFkbW5OTC1LZW5xc1JXTkc3bXdBbGpqczloSFJMY0ZBNFYtR2JpVktyU29HRWE5M2JkMXpJYWFUWjBmX1gxM1RKbHNTWmItNWNtRGQ3ZG1VRHpzQU1TVUZoNGhZUzIxMk5VcjdOZW5oWU1DcEJuMjRTT2IydTMyN3FJV3RDb0dXcVpJYmV0OUk?oc=5",
-      "fuente": "Ejército Nacional de Colombia",
-      "fecha": "2026-12-29T16:00:12.000Z",
-      "tema": "Fuerza Pública"
-    },
-    {
-      "titulo": "Estos son los congresistas que salieron favorecidos con la eliminación del impuesto al patrimonio en la ley de rescate económico: tienen patrimonios superiores a 4.000 millones",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSW9nb0tqM2liVXZnVEU2QlduclFfMVY0SzM2QWlTZFJkQkM3QzZONWstbHloT3RLTnhDcmVqRjJDMlk5Wi0tZHdTeHUxZXpoNURobG9RUFhrVVZUZ2pKUkYyVEkweTlCZ0d0TmhLVVlNeFBBTEdtcjdBMndaUjFoSlNjeUtLZXJZY2dFWU1GN3FPbUFlYnJod1E3b0hINENJY2ZRMzMtZTI5SGJBMHAtRnZXbVZ5dkdjUGh4T1RiR0hRRjJ2Zm12a0tfSndJbUJteEV4ak9SdTVnblFQQmlvTWJlakt3ZFF6ZktFOWQzVHlRMEF1eDVpR1EtRVlfNDVQWW9Demo1ODU1RlhJLUwwM3k0ckZYRTNTSE01RV95aDBSMVZtYi1UeHJCRWVUQnpSY1lTQ2ZpTW5LczRUSkxTRdIB2wJBVV95cUxPdTRBTHc0UVcwN05DQlp1Rjl2Wi1zTWxrODFyc21seGJLOGV6aHZqUkJCQlhDVTRiT19BZFcyTmN1WjBOSElmVkxxSVM2V1FVcHkyMkpLVWt2d25WcHAtTEt0OTJKNWlQYVpuQ1lRUUh6RkRkOURIZ0JYS0ZFS0lyLTA2d3E2c2syeWxTNzh5UDczT25LWXdoT3I1N2VqMjhjdmRMbFJRdHVYak1LWE5kWDVJOXFvcGY0dHdfZ25JM085UEVQSEpubmVrcHpCU2JtQlo4QVgtUXhLYTJWV0Y5cER1b0dJMllnZmlJWFBtU3pobHlGTXlVSGpHTzBWcW5DWE00ZEdiRFB6cjJXek1rOGpnLTN6VHZ3ZjE2SndReFAwcjk1MEJEX3B1SVl6QWRDR3paeW50QTU5VS15TmhhV202cE1TZFFnVDdLemdyc2VqMGlvdjNjQTFWVQ?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T16:00:00.000Z",
-      "tema": "Congreso"
-    },
-    {
-      "titulo": "De la Espriella respalda la ofensiva de Trump; Santos, Petro, la CUT, Timochenko y el ELN la rechazan",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcmJLdEdGcHVEUVRqdWctTGJxMFU3UUF3RnBlOVJiUnNRSF9XWGVsZEF5STYxdVR4VzlXR05DVlY3VEJjbnpLc1RNNEVjNDRudUFJSUVFZXo1QUdDVXlQa3NRTks2ZE1hWjJDajVXSkJ4R0xsU2V1QndxYkFKZXo1YWZEWU10eFRSRENLcEZYYVpURHZlanVjOGdneEEzQWRMS19TbG83b3V4TWJlX3lkUzJwQUpVbTNOSFdRQk51Vk1pSExMNjREY3J3WmpsS3B0WkJQVnFJcUJwVnN0RWZj0gHkAUFVX3lxTFBOSndNSUNTZXB0UHBIXzdMOFM0bS1fRy1reFhLSEdVcVh0QllGYWlKQTFIaGFrdlpyQklLWnIwdjdkZnZRU0FlVnRrY3JpR1ZzaElOQzBSTEIzcWpSM2FQdjBTbE43VDI3TjZqc2J0V1ZnaFV4ZzlTUGd3Q1I1ZTZiNENsNUhpdk52VF9XbThRNjZZVFNHMnBKOTJ4OWQ4MnpCYXhRdW5KZmFTSW5kaGhqRjBLUllUS3lORXhxb01mOHhwaXl0Zy1qN0RwQnpJS1lpUGpuVElKRjR1TzA3SFBIUGhOcA?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-29T15:58:24.000Z",
-      "tema": "Petro"
-    },
-    {
-      "titulo": "Al presidente Abelardo de la Espriella le habrían revelado las coordenadas de la ubicación de alias Silvana Guerrero, cabecilla del ELN: estaría en el Catatumbo",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPc1o4cHN3WnhWcFEzMjgzVG00ZGJ0bF9hcl9TMzJwVEo2N3YyU1hYNzlFWkFHWG9jTmZ5VzhjQlJGak5PQm92cDJUMkM1NjNsWFY0Q3ZWaWZOTzdubVkyQWVMekFZRjBtbWhodjhEYWlReXVFUFNOU21tREVkSjNHd2xQVHk1V0Zzc3duY3Mwb18wSGFYdFEyejU1dW14SnNHYkJJTUJRajVQaWFQSk5OTDJVNnhkSEtaQTBZRDZROTIwR25vamptWW9BWDAtOGV0anJSZGxuTk5fYUtLcG91a2thQVZYZnVQdGpCZEtfQU5BRk1KTllKdEQyOS1BRnhXQ01QSDhjSXBpN0ZyUE9fSk5NSzZrNzJLWnVDaUdtV3dUbFBXNTdzQTl0NNIBxgJBVV95cUxPa1NKQXJ1cHJHYm94QVBkTUFlNmdmQzF6NVZwZTZVVHE4dUszTFNpU2Fkc0FmcXAwbUNqSGlFV1pBLTFfUkF3dXJ2cFVSUndJcUpHNmI2U3kwVTZiZF9YSktlODNfak9pQXp4ZkxwcklwRUNKb1B4WEdnWEdFM3NhOXZ2TmtfZW84TnpDOTh5SHJvVXBWTEpyQmRjNkY2d1pRR2xkOWJHM09YQ3ZfODF2UWM1TkJOYy1ILWEzRXBETE5LYU1hZ1FoRDVTOHhibzZfODh6VnBrTjdmTjJ4c3lxLU45RXRVVFBHR2VhQ1h6WXNoODVqS0ZiaE9PT3ZPSzlhVHRxQU54cnVpTENmc1VKMUVuMlRtZ0N5aTRBMDltbFFPRDlQTGxCUWtEN1Q3VkNxUDNZLXZWbEVKT1A0SzAwNmJaRzBhQQ?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T15:58:10.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Alcalde Galán destaca la entrega del cable aéreo de San Cristóbal: \"es el más moderno de Colombia\"",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU1k3U2RoUDNrd01JSnppNEhKaWEtWW45WlQ1cXNKTmd6ekl0N0taZkl1RThuMVVxN0FESm9ZY3hOXy1lVUwyVFVyRkRjempNaFNOOHJNemNiMVpfTlh2VlZkYUxPaWdNcHdMTFJGbGZxZU5qbExrUGlpMklDT0VzNkwyM0J4V1o2ZFJSeTk5R09Ra0dxTEF3eXh1bVJ4UFN1dDk5Wlp5REFWOFgzamE2YlY0WUI0U0ZNS1RyWTBPTmNlQQ?oc=5",
-      "fuente": "cablenoticias",
-      "fecha": "2026-12-29T15:52:25.000Z",
-      "tema": "Regiones"
-    },
-    {
-      "titulo": "Meta título: Galán destaca entrega del TransMiCable de de San Cristóbal",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU1k3U2RoUDNrd01JSnppNEhKaWEtWW45WlQ1cXNKTmd6ekl0N0taZkl1RThuMVVxN0FESm9ZY3hOXy1lVUwyVFVyRkRjempNaFNOOHJNemNiMVpfTlh2VlZkYUxPaWdNcHdMTFJGbGZxZU5qbExrUGlpMklDT0VzNkwyM0J4V1o2ZFJSeTk5R09Ra0dxTEF3eXh1bVJ4UFN1dDk5Wlp5REFWOFgzamE2YlY0WUI0U0ZNS1RyWTBPTmNlQQ?oc=5",
-      "fuente": "cablenoticias",
-      "fecha": "2026-12-29T15:52:25.000Z",
-      "tema": "Regiones"
-    },
-    {
-      "titulo": "Los cabecillas del ELN que se esconden en Cuba: Abelardo De La Espriella reveló la lista",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQXRPdGYyZVUwZzB3T1BfVVRBc1hzMUV1VWVPOUgyclh2cVF1VzJPNDlDM2JDSmwwdEZvOXh1MEJKN0xkdlBOcnJXanVzT2NZUC1Nc3U1Z3lJTXVYLU50dDdHTFE0OU9uZnA0NmVPM1hvbDdhb0dobTVvWEtiTUs0VTlZTV9lV2doRG05bGlnSEhEVTlGWnNYcnZrOHUxc1JUZHYzNG8tZUx2WmRHY1dHUlZjdVhTelh5R1VLM25YSXAzdkNuUUx0WEY4aHhTc203UkHSAdcBQVVfeXFMT0pwYUlxeWtURmpqRDVXemFKUWNiQzZmWXRCSHJVZ2NqeTJNdWs5c0FyQmpRWUtSTG9jcHA2WWtIWmJQTTFmS2J0WTh0anJRZHVkUHJjeHc1d0R4aVR1ajBad2gwemxMeUpHTWFaWUFHMW9PdnF2clU1VFFaV2hfTjdjOVVuUjdnU2gxQXpTemU3UUNBX0dsT083Yi0weGQ0NGo3VHRwcjdLc1oxS0E2azZHUlZrVURodjVYUWVOdTE4VWhlck0tTlN5Ml8wcnFBM0lTYlIya1E?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-29T15:50:57.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Procuraduría pidió a las autoridades “investigar rápidamente” ataque contra el periodista José Antonio Hurtado en Arauca",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeVYxdDE4ckxtN2JJQ3lTcTYwejhkOTNLcXFXMkhnQ1ZNbEhCTzliQlRMbGFCS2FiaERhdXJsTVFDd2c4NEg0NXdkNTBWT3Bjd05RWGJ1d1htTHpweUpJbXF2UTNGaDYybm9xOEo4bVp3RjFOUndZSFJDbUUwSlhLenpsaURvdnNZVnhsdmU3Zk9BcVBIV3EweW9ETlpBeVd1WG9lb2RWWUhOSVpwWGlXTGR0U0NJQjZuRmlUS3Nla3pUTW14YVI1VzhYUmh6ZXppSG5lNlVzbWNOXzdFNHQyZVlKeXp1aTZYdkxlTmc0U1p5SXRFclJZ0gGSAkFVX3lxTFAxWjVWdnBPSmZ4bEFHZHE5X1lBVEJYb25RY0RtdjFIZVFqYmRuMnNsdjhULUF5ejNlMXNMUVFEbExwQXZiRzBpeThCWUxLSjFsclE5Ukk2NmYzSDd3VldMNWNLcXJmUVhZcnUyV21DdDJfZmNMbl8zY0N1VXBiaXlqNHlJTVhDWnZXTEVoZXgwS0FkeDlPTU04bnphVGR4Y1pHUTdzcjNGQmJ2Y3l5cmtHOElPY2kzYWJsNHd0N1gtUWdiTmF6aWstV0NoTDRQSm9HeDU2SGh5b08zRzRPS3pBLTFUUDJVNE1vOFUzdm1mR3J0NXIwWFcxWGg1MFBoSGtzZXBwbjBkX0loTGJWc09qS0E?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "fecha": "2026-12-29T15:49:51.000Z",
-      "tema": "Justicia"
-    },
-    {
-      "titulo": "Red de trata dirigida desde Colombia: 14 capturados y unas 50 víctimas en España y Francia",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeGVMellUMW8tLTNJc3VGNDZkTFpjTDNud1VueDdWRnJSUms1U1lLdmUwZUk2Yk94OE85aVA3UkVWTDJ4dmR1Rk4yMThBTnNtZll6eUJXQjB0ZFdhTE53WXRLWmJLUkQyM0wzTS1HNFliakIzQ1B1YmNKOWktYWk0Y0IzQmNLUjFX?oc=5",
-      "fuente": "Minuto30",
-      "fecha": "2026-12-29T15:48:04.000Z",
-      "tema": "Fuerza Pública"
-    },
-    {
-      "titulo": "Presidente Abelardo de la Espriella ordena acciones tras atentado contra periodista y escoltas en Arauca",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVmJGdzNaZHdLZmJjWnpHUFdWTUswWnlqZVJ0Z21RZ1dKQXJpdkJwU0dTMHd5b3VndTFvZ3hyRnNMNng2RHRZMFk1RlVkZ1lRX0RHVHlBb2Y5Mm81Y2JFOWxrV3ltckIxMWdjQk9tMDhtQ2o4NTZzOWpFWGFWdnlKSWwxZmdVdV9GTFVrUUZCekxrbWJZekRwQTlBNHdsc20za3l6bmpzdlNZc016WHMtWXkwWUVIVTE5RGM1bmVVRHI2SGhfWXdPM29BN2VpNTBWTzhfRUsxVHQwazVH0gHiAUFVX3lxTE1STV9VY1Jta0NELTlTeUl4RU9WZ3R1aUtzSTNqVkw3Q0FyRXFZemVFdi1uUHRXdVJXcFJMY1BQV0I4aDdHODZPajdCWUdJYkZXMzFuUjdva0ZNUlZJYV9hcnZaTHc2NUxCSWRfZ1dqTzBEeG9YaDZjSjhIMXkydmROTXhfY3ltWERhZzZrbk9XbkdSMU82MFpxSEZ1SmN1cndtSmdTNF9hdkN3VWhNU1lldWVYc1hRMXBVcXBHRWtwSV9nS0k0dW16c0pHU25WTUs4ckxXejFDYS1QWkFlVWJ5REE?oc=5",
-      "fuente": "Pulzo",
-      "fecha": "2026-12-29T15:40:44.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Detalles del atentado contra José Antonio Hurtado, director de emisora en Arauca: alcalde reveló amenazas y aseguró que hay videos de los sicarios",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOb2ZTbWVBLUFsTUM3TFJjNEJUR0ZOSHduSWhzVElJMS1DMFByLTFJMlJXaHJzZmE5YmlWWG9fYmFITFpOQ0RYaHVUOHJTMmJLQkdSa3FtRUdGTHYzWEpMaVlyUlJpbjVhTUVkVXdUNXN6clhFZ0ZaR3ItTHU2RlhnenNNZXR6ZXc4ZWZnejZDaEZNTy1YRloxZHBtTE4ybklkZkZTaWlhQW1IeDU3UTNSUU95WnJyc28talJlVWFiVTBMc1B3WWxqSEFza20wMzZzc1dXaWk5LUEtaXN2Ymk1UWh2d0R0dFpPSnRENzd1T1pyM0hiMWFrMHM0VkVxVGtfaDVUNjNDTmFzR3NxMURIb1lveG9CSFpKcVlGYVBUdHRpX3o4aXJFZdIBrgJBVV95cUxPdVc1ME01WjAyZGtZS3FWRzFUTkM5b3d2MWFheEVkQzk1V0hDSkt2OFYtbTdMaFZ1dnh2ZUpJSTRlRjNxMGlxOC1jWkpvTDVBV1d4RmduZWVNMUtyS3gwSjJSTkIwYnMyamVaYVYwcUFjZnd1ZTRLUEozelVUSzgtYzE2eDJWSjJZMmxBOHZuM3VrTEo4NGhJN2gxelkzUUY1Y2lMQVJvaDAwR3hBVHdsWmlBY0pNbDVWazBZVmhVa001ODVLUGZ6cFEwNm5INk9SLUVhVmNJV3lZRkVJNTJrUThEZlExVVRPNkJKVktfQU9JM2lSWTQ0SlJVUzlJQ0FzR05HUGZnSDY0N09DRFFjTmNMczJ6RmJzalVmSzRHLVdrcFJwUmxBRTFiMUJ1dw?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-29T15:25:52.000Z",
-      "tema": "Regiones"
-    },
-    {
-      "titulo": "Detalles que reveló el alcalde de Arauca del atentado contra el periodista José Antonio Hurtado: habló de amenazas y denunció recorte de los escoltas",
-      "enlace": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPZm91cnRUZFQwZUlQZWhfbHpjRUVpS1Zhb3ItMmZncmZGNUhYMWgySG9BM1N5bFJfZi0xN2F5bmlJNDB0RUR2d0Rxbi1kd1RHZlVQWU5GR0JSZGE0UmlZcW92S3JvcEkwSlI4RWtUWVJXR3B2YWluMjNyWUQ5N1F0aml5dmVCbjZleHVCc0VaNjF3NGo4OThpejVSRlN6bGJoc2xJOWljNUg2TWpYcDJnYVJhQ2VVUk1NVUY4WE1obm5KYzd6cTd3UHBobVB6VEQyLWJETnNsTGh2UWgwcUZHbHN6RVFWQU95QW5JMjQtM2VGV0pzbGNtU3F0UmN4UExVUk5Db2IycVZvcjJac2pCQl9McWxGZnFHcjJ0bnJxN1h6ejFyRzZsdldHVEVqQdIBswJBVV95cUxQOGdHaWFkS2lOOTY1R3V2Mmxmc3g2dkRoY085U2l6MjlKZmJYU1pmNk8teEZGRkwzNE1YUGpDUmI0a1EwQkEtZk9fdjgyZHI0UE5ybnNQellrMGMwLVJBSDc5akFUY1JsZGhiNGxsMGpVVTM3THhhM0ozckh2QjM4WjgyckZaYi04WXlpOGMyOENLVzExenZtWDhBcWlSZjQ1U3hBYUV4YV96WVBwU1BFZTVIU1BLUWpWRWpraXR2VTUyeHRfLTAtcmRiUmRuODBpU0k0aTRpamd6NDZrYmx4WmhuQzhPbF9iM1dGeFB1TU4ybEpHMVZOb0dRdTRlQ1J2RU1SNXlfdVBiV2hONXdQX2RJU3BxXzJOT1RNMWxHTnNBcEUyTzlKbE51SGp0WEtvSlpV?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-29T15:25:52.000Z",
-      "tema": "Regiones"
-    },
-    {
-      "titulo": "La Policía Nacional capturó en Montería a presunto agresor sexual de dos niñas de 7 y 9 años",
-      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGkzNm5sRVU1dy1Ja1VNZF9XbkU0Vnh5ZV9EbzNlSmFLLVdrUGlrNGZ3cC1MZEZjdVdiNHd2eTNMNk9obnYwTFJmeXZ3RmVyVEgtbnlIQkZvZUtQbTlDS2hMZ3pwX1hvdzFWRUlOQ2UxTnl2TXdWZEk1djhyVU9UVW5Ycm1TVTcwU2NWV05za29TV2EyUV9xcjFOWnc5Ui1sNGQwa0xQeEJGZ3RaUFUtRDlPR3poRmtZY3VjUkJwWEgxSV9qbl9GLUtFTjlsNEVMYnRNZtIB7wFBVV95cUxQVGxyUmVJb3NYMS1NVkhzcnlqOFlTR3BaNHdkMmNvUjZCczZ0bEtNbTE2TmlNeXpnSE4wYTVRTkFuRG03aTdBOUJQQVNxUERrcUYycTZnRUdjRUx2eldyZlRpdTJncjRqb1kyN2hHZS1SZlRLSE94aXdCRUlSaUxVMmU1cE1lV1BTYlNRY05OWVl3YnhjVm00SmVuZjJaMG1hWk51dWVfelJmSGltc2NMamVneDFWVlY3eDJUNlZUX0o5LUZOVXlZcllWS2JEa05oMnpneDkzWl9WdVlEV29zZkJRYjM0QUtCb1ZtbkhUZw?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "fecha": "2026-12-29T15:24:18.000Z",
-      "tema": "Fuerza Pública"
-    },
-    {
-      "titulo": "Abelardo de la Espriella rechazó el atentado contra el periodista José Antonio Hurtado que dejó un muerto y ordenó capturar a los responsables: “Todo nuestro respaldo”",
-      "enlace": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOTE9zclpYYlZrdHB1N2VfVHVKeFlZN0J4SUFZSEJLUVNyZGRGOE4yS3dpdWNvSDRSMHo1TWMxYVRzd0FNU3EyV3F1ZC1Majg0VEVzeDFCQmo3dGp6VnNOSEp3UzVSZXZlcEczY3JrS3hBckpKaTlhWDZucXh5LTVvZm9CejlwbGVLRXJfb1Jud20zVThOZXF1NTE2WGxCdGhjblJXUGxUdDU0MjBxS2ZTQ09hLWZBWUx4Tzk3anFoNExjcm40R0hpdTBlN281V01wbnhHZS1tdmZ4OWxyOGpyOWNHOGxKWUxRNzVhWkJJdmhWLXdRQ1N5YjBKRFMtQlVHa2ZvUFRXbU9fNnFOdWdydHcyTGlvM1l5alhLTTAzUktoODIzSm9HQlh4WWZaWXZpTU840gHOAkFVX3lxTE5Ub2JpTzZPX3F6dHlfSVE3aTIwTWI1YUtCLURCWVJYbjg0RXhtYWNLREF1TktOMklzUjc0eWZqS2FOWURsSWVCV1JzclE2NXE5UTZqWl9CNWFfWXotNmdsbllMWlo2bnBKS3JNcHFETy1ab2Z1ZW5xSE83WVV0RjVHcjl3LVp6cktLWmR1cmVIaV92U19UQmxyanFhNXg0MV9yczZpOF9SdndaN0lVeklTZkF4Vk1BdzkzYUdmMEQ0LWVSTE5wcW1lVDRsSFRXeWhxOExiZnUtdTNGTDQ4eXZCeE9ZSm1mUTVrTm9SVHlSeTNPclFSYlBxN1BEVzRYMG1ZdXdFQ3RJRTRxU0tCNFlKQUJhNHNiMklXRHQ4NGlMM0tKcGVsUkZrc095YjBHYWR5NUlsUk5mSU41a0tpMGJ1U3k0VUItSHMyeGlDcHc?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T15:23:00.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "El presidente De La Espriella reaccionó tras el ataque armado contra el periodista José Antonio Hurtado: entregó detalles",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbnhnNy15RERteWlTNjlHTkFaMWtGR2htZGNyUG91eGE0YXRwYldiUy00RW9xZzRtdUlmTGZiUXZtR3Zoa0ZMTTZwRjdtcGZsNnpQa3ZYQ0ZUajZ3bU1Rc0U4YU5BSTNQT210MXkxMDF2VUVrX2J4OGNRaWtnbWhsdkpJOFVBX0ZrSmIzbm9yUlk3cXFLbGY1ZVZXT2ZZM182SkZQX084MzJReFV3eTZHOXNOOUNqOHBqMkZybGRfMkV2WUpZOTJxTWZ5WTN0ek1DR2d5amxud2lHWkIzTDlqZURtc29LZnhMb0FDVWhCdXdXc2RLbzNrMF8tYw?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-29T15:20:21.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Gobierno De la Espriella cambia las reglas de los CDT: esto pasará con el dinero sin reclamar",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNEdXTXhoMUdpczJGUWVnb2R1NXZ3dERubVlqNkNjX0pDY1QzX0FvbnBMYWxHcFBEWGRLeFBBM1BDSXZBWG1LOFJadllvR3ZNUzFiOTh3TTBnc1Nvc0gzb3M0NG42Z19ONmM3Y0p0QzNldWZhUDJ3bDdxTmVsay1PMF9MY1pXVzZyLXNGOTdCZmhaREJXdl9DUFpGQUZkQk5oMDh2TXRZZXdWelFPMUdKQnBwN3NLXzR1QW1ORGZLbw?oc=5",
-      "fuente": "La FM",
-      "fecha": "2026-12-29T15:20:21.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "“El documento es falso”: madre de exministra de Petro habría mentido en certificado laboral de Televisión Española | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaVlLLTUzdTBoLW0zcm91dG9zWDNpbi1QRjBsdnBIX05NYjgwbm5TLUZJN2pNckxOYnRJSTNCalRLdVVRUnBhbGZ4cEtrdnI5YlpEX2VFaVpWd2haTklSZWc0YXh3QWNfSHBfNTZkS255bWFXcDVxV2lyM1NBdzBiU3c3Rmp5aVVTcDVCUzNBUzBZdlVTVjZrMXR4eXJpQllTbXM4YWpmZTRqTG80QklZbmFJd1RMV3JReWxuUzcyeUlpZG9xT1dvQkhoSG9NeS1lMzdLdGl4MkNNb1U10gHiAUFVX3lxTE5SU29OZXlTeHRyanMwZHlXN2JVeTJvTGRlMmM4UGpzZUYtSmVkM3BrODZRZTczajdmY0JRQ3VlMGl2ZTJoRXV1SGppeXowVjhUMzdGbWw3MUlMUVQ5RnBERXJoLVpqVFkxb1NNTTZRUWVLUnlXdklEYzhjZm1meGoxNTUxZFZkeWxLeV9MUmNycXlObGJvMmh6SVRmOHNVbjVENFktSDVWbktmX1laQVBITWgwZ3FoT2tOQTFZTUdrRE5pZ3VOUTdBM1JCYnBRWnRtNTJmUEMyeHdmYXFja3hDTlE?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-29T15:11:34.000Z",
-      "tema": "Petro"
-    },
-    {
-      "titulo": "Actualización catastral e incremento del predial, el ‘chicharrón’ que tendrá que asumir el gobierno De La Espriella en el plan nacional de desarrollo",
-      "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTldpaGVqaGVhU1VYMWVZNUhIS1VVWm1qNGJGQV9rdFBGZngtYTJYSzM4ODhPWS1TV28wS0NYTzg0U3NaZ056My1iYjZmbEtGNjlyTHJkUU5nVHpjZFA0WUY5NE52M28zaDBkRi16LWpHVmJsY1NXcnhITXVGSjloSDRVaW9hUkJqLVhyeWxvU2k1cmxsbEcteWhvRS04N05fZmNvM05wbVdPYVRpLS14SVUxZDdseFVMOE82R1BwXzF4ckpBOGNEVjNXSTFhMl8wdld6RXE2REl2VURKcS1zdzI4bHNOcGtDUFFLZzU2dFRjMnpWU2sxOTFDQTBFVnF6dXlhdktnc1Robm8zRGdMem51SVY2T3RENi02WGROVmg2a1HSAagCQVVfeXFMUGk2eUZRblNmWlVYZF82Z3hUNUk4ZWkzZ3Y4WW50MUV4MG94dnBjTGd2N3IwUklBSHkzcEVSNGxjOUEzdXNqMG1QaVVoZUFxVHRhUFh0a0o0NHp6NGNkYV8wa3lvb3FBeUowdi0xaGgyX3A0cUV3NXgxNW5nLVItbXlSWTRlWXhMVHdOU1JKblF4WnlmbWNyd1lnUktPRUsyRGx4Vkw5ZC1ZUTdsaU5xX0VxbG1OdFMybnRpY3lBcGlQUE1seFE1Yk5GX1NMZjVyYkU4YmxzcTJaWHRGWWtKNXo4cHZUVVBCdTNYMWo5OE9KOXVkcHBHR25BM2taWVE2QlFnS2ZVSnRvVXR6Rm5PT2xrQ2VJTGxvNjRlbVJyc1c1MjRub096aUM?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-29T15:11:26.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Abelardo de la Espriella ordenó capturar a responsables del atentado contra periodista en Arauca",
-      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQkVKanhZUEFiM0t2WWdKaUdneklZeVF3QkM3Y2tudmZTY00zMm9Nem03YnpiQnRfVWR0NVkxRGx3Q2RFd0ZjbDM4ZFpWYjJtbkV1bVpmQjd1aTU0VlIzOVgyS2U2dGJibEE2TkRYUmNWRUtPX3FfcHlTeDljWW5MckZQNmdNT3pMTlRFRUlCLXM0N2lteHRmMmFTcFVaMEwyemJwTzlTa1o2MXQweWZpYVVxOWItZ3NnUjh3TWM2MXpLLUlWTEUwSnBJYjVTYlB0TDU4S09fcFE1Rl9KWnR6RnJ1eENJdDdwbnBVU3MzRHRhbHFIR3ZWU3RXNEVDZGRRNWJtaA?oc=5",
-      "fuente": "Publimetro Colombia",
-      "fecha": "2026-12-29T14:57:05.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "“En Colombia no se va a silenciar la prensa”: De la Espriella, por atentado contra periodista José Hurtado",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTlJBRDJXSkJTX1lubERJLW5pY0lONDJka2N4cmNUNVJmb1JzSlpXZXMxbEpWcVc2blhfSmNJdERmWnVqSUMzdERDMzB5NlpCT0t4RUNqeTJLSHJrdzFYN3NQQ2htLTYwMnNXeGl3S1pmMHNNbVl4MEpwR2Z4RnJKYXhhTFJHckU3YXFOc1JxdnRYTXlNV0FRR2wxLTdsWmcxcmFWUENiMnhfeXfSAbABQVVfeXFMUERxZWpSSVQtRWw0NDNxSnFZN056RXpmQVFCTGo4c1pnT3BoTE1QUWxlUTd5ZE4wSVJLNi1ldWVWWmxVeloyNlFfVF9HUldVNzNZZjBPRzZRc0tkSzFYUTBrcThpZGUtQWs4MlpES0drMEhWUWpRMVZtNXJxZm0zOGdRbXVzS0YwUnVxbjNzVTRZRlZhS25mb19Kb2M2bThjakt5bHNhb0xQZURISHp0UjA?oc=5",
-      "fuente": "Pulzo",
-      "fecha": "2026-12-29T14:56:43.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Cuba: Petro invita a bailar salsa contra ataque de EEUU",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1pCd3RRaTYyajRPRjRFZFBiVjhPR1AwR19tNTZndUEwZjJGaVFLSE1BYTRVUGVhZndIM1h2emtLYzhhMlN6bE1uT2RHU2hlbFFOU2hUYmdCT1dCSUc3YnFnY2pGTzZXaWdOWUoyY1d4WVd0VTR5NjhGdnJ4a0c3bVdzamY2Z1hCaFFmcXI3ZWtaOTJQcDhwUEZyWWlpTnpVY1NtcC1YVWs1VGfSAbABQVVfeXFMUFhrY3dodzBzZ0huOGVJNVVMLTRIX0s5R0k4d19HWXdLR0hBSmhOOGRFWHBwZEJ4LV8xS2RLQXVuTEtmaF8wV2J4RzR4NVlXYXpqdjJJTDU4OUp2cm9iSTNscXBQR1JSRHd1aFJIYnAzaF9IcjlIaDFZU1J3VlAzUEt0TkxqaVNyNURMQkt5TGhZb0lIRndCY205QnRkX3VzVzEtWmRWSzJaZVdOSW5CaHk?oc=5",
-      "fuente": "Diario Las Américas",
-      "fecha": "2026-12-29T14:55:33.000Z",
-      "tema": "Petro"
-    },
-    {
-      "titulo": "Así se movió la política en Colombia durante el 2026: ¿qué viene para el próximo año?",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0MwWFBkRm9PVm5vVXNGdlZZNl9xZGdhdmoyTzFTQ0xNazNMSzV2NWFzTDIwOWFRQ0VpeXk5MEVaZzgzME9xcmp4b2gzb0V4YnJtck9ndkxXRjgyVkFHSUx6V1VIdzRJNG8zb19XdEJ1YmEyN0tJMzMxcmlGYWwwZlpxTzVDeW5qbkE4NG1DbWRYRUVudWpyVkdCUEgyS1BzVUtsZGZfQUF0ZnNxZUhkTV91NHVIYXJu0gHMAUFVX3lxTFBEY1JlMTRRajl1dDFkQW9kZGt4Y3RYLVN3dkQxU3poREt5Z1hNLTlwOUw4c0QtZDdaZ3BvNkZtelpKWVBzV3piTFZuMDlPazh5cVdYM3BYeDYzakFCazhqUGlJWndUT0ZCVTd2ZUx4MUlRbkZJekR2SHpKUUxlU2xZN0UwVW8yZzItUmljVGw2SEMzNjFiTXZkVC1SMEE4LURhdUZMTEM5MkxjTHpOWW1lbDJtZnlZSkhGRlNkNi14VkM0MG9MN3EyNGZMYw?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-29T14:50:46.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Andi responde a De la Espriella: “No podemos comprometernos con puestos que no existen” | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1A3T1JadnZhSHJvcVJXc3FuMS1UYmJQME02bHpmeThxZTZrWFZ0ZEhsUk5rbkE1aW9aeUdQTGdJeFVOdFhSaDE2c3J0YVozbGllYnhUdXpmdUxVR3BrWUJ0Q3IyOEprYVpEaC04dzlOSjhzMFZGelVNNVNOMS1wMWNkUkJJeXVCM2hENThIVnRkYkM3NDJRbmxHUllVT09CcUE?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-29T14:48:34.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "Westcol destacó la gestión del presidente Abelardo de la Espriella en las cárceles y valoró cómo, según el influencer, “acabó” con la corrupción: “Ese tipo cambió todo”",
-      "enlace": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOQlBvN3VNX0lod0xnT1ktWFNQSzVoSmQ4N1lxaGtzSFBtQllQTHRoR3luMUM4cmZEU2tqWGxKNkhIZnlwU1ZGMlppQjF3NjNzcURYczNhRnpILWtKZG9sWmhWY1Q0M1lidDhXRXFWQlhtNWhadFVfZHdWSzBLa0IxdEpuYWpxakdXT1djZ09qRVE3dFU3Nm45RzFNRWRrUzZxMWNuaXkzNnNqVWdMSi1ldERIdzdQZnJpTC1uamxjemRuM3I2aWx0Wkd4dGpIQllHLUJpUDVKcW1DbUhCU1FJd1IyQXVfYTRUUkU5UlE1c05kamxLTTNIenFSbXJ0amlQT0NmbWg4bDBWZmF3UExEV1VKWE5Kb2cyTlpVenpDVGlMVmtFWTJoS1JEY0pRQ1HSAcoCQVVfeXFMTWdqOUE3d3N6WUR4RVVwc3VUYVJacnRwb2swT1BQRkprQTdNMmVpZzcyc1YybS1XMWJSNEFiLWNDRUpZYVl1Ty1rVThRR2otenZJYk9ITE1XLVNiaEh3M3VVY2lZS1BCRVg2d0Yya0JCT1RIS0RJU1R4UDBRdE8xd2x6YlFmQzVTcGh4bVdOLTlzWW1ENkJ5SzNVYWxWTW5GdWdzYjhyQ0VGdUlJTG13UWxzS3NYNHE1TU9PZ2FQTVNlcGhrMi15cDMtLTBmdk9fT2JMaDZhdFBjWEdiU1Fwd04teGFYVzB4bW5fajF3Rll1cEhyb2x1ZEFPb09VWXI1ODcycFViWklGN0dLdU40c2RJbTFFLXVTQ1BVN0E2YzRGNi1BU2dHdVMxRmp5Vjc0RUV5R0ZVVzBGYnpCQ2RucW14Q0JzZi05NFFB?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T14:48:03.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Westcol habló de la política carcelaria de Abelardo de la Espriella",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWVBHNDFlWnJYYzhfNHJLY1JDLUdGLXN2WXVhV0hlcC1hZEl4MG9qbU1qc2VJS0RVZHZCX3dFZElpd3FBMGFuZEYtZnNhRWpfRndUSDBUUHowNXRBSzcyM0E4ZEp1cW9OeFhMeVR6aHZUUlpCV09fbG1ieVVzakUzOThpSUw1U05Wb0RGNEc0NGUxcEozeVZOalpDcVVqcG1OU1UyUDdQcWxVTWZZQXNGeUwyVi05azQ?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T14:43:50.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "De la Espriella pidió a embajadores de Centroamérica estar en sus puestos en fin de año",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNFBlVmltQ3doSE5EOFlrdkxVWWlNNS1XcGhDTW1KekcxWDVzakpJcE0yMU13WFlsVEVxVVVfQVJ1N19QVE5CMFpmUFhBaFdRTTFzRVBnVTV1TEh1LVlmT2FsLThhZFMwVldNc1F6ZTFBNWt6WnowSHBNRGVNXzY0RzhyZXB3OE5iSnNQOHVUaEZrVDl4WnMtQmF3VTNlVjRTelN1X3VuZjVSZkxyWDB5Z2lyUjliLV9LRm9nWnFLSFdLV1BhMzQ5dUNoWdIBywFBVV95cUxQQzdMZGNlUVFlRXRUSm5KbEZfRkZscy1jejdmZTVsN1lDeDB3ZWFuYTNWeGc0aWNVNXlnOXdUbGx4ZTBvT0ZuSlBRM1ZBU3pqTzBqeU1iS01fNHBvdk5yLXJHc0xrWXRpLUZ6aDhOSzNBNnhhNXd1NXppOWw0LWZ2dk5vbGRFRzNRUFJGcVFQSnhLRXFQU1RjTTdFMFV4VGVTc0JxTkFGSExZcXRIeUJHZ0ZzaHAtVlo3R0dpNGVNbU41dU1zSEtJSEhGaw?oc=5",
-      "fuente": "LaRepublica.co",
-      "fecha": "2026-12-29T14:40:29.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Antonio García, líder del ELN, cuestionó las recompensas que ofreció Abelardo de la Espriella por los cabecillas del grupo guerrillero: “Por eso pasa lo que pasa”",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNaWFMUktMV3NOczlVSTZKUjByT1kzNU84Ny1fWHkwclZPVmRpT1hIUVViRzZpRm00TnVPMnJ6QXVuNEg2STFidWxqeFlENTNqZUxRT2U1dWZyQWRBWWlPODhneXNodk9DZ2lSb1ZGQU5VM1V1UDFHT2VpNTBLZDZyOGlaZHUwZXd1QlMzZXlQZkNFRFdLYnFKbi16RDJGRzNLWEhpTVJ4enMzTXozRmsydTlmZjVDLTZGeS1zTW8xZ2F3aXA0d3I0dUhtekxrMy1ZWEs0cVlZMUVZY0pTelNzRHBLMkl3cENzUzhIUG5KSEdGTG1WQ3E3aUY4SEpwZGZSQy1TMy1YSzlEMXZnSTBQR3dXS2YtUWVqMVdlcVB2SVdMNEVodmRZZDd30gHEAkFVX3lxTFBUb1ZCdXRwV1gtZ3lmb0FWek5UWF9zaWdEVjJ6VUdGUnJ0SExBNmp5ck1ZbE0zTVhJSTZHeDhLaU5pNUF0QlNrMXJ5bTBPVGtMMWZWMFRuZGYwOXdtdXIwNFA2azlYbmMzR1JadWthdkUxcTdWQ3pKd2s0RUs5TkVaY280X3gtY2hsY19KSW5iVVRxUGJVZjlCOWl2aTNxUW5SekZPdTRZbU9YenlObzZmQjRISzI5eTRreVRhYlFSdVFjbC1OdnRRZ082bkZhcUFmeVRiVVBsSU56S0dpeTliMkt5Wmw5cWFITktRMjFiU3dURW1LbFEyenczRkFGVEZVU29FQS1jRlBPYWYxenNoeUhwMy1SWFV3VkN4NERsenRKdlh6aG1ITUtCOUNoUnRtU1NEdVRabVNRN1RsdE0xTW9fWA?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T14:37:00.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Video: persona disfrazada de Gustavo Petro preso fue la sensación en la Feria de Cali",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWdWTlVTZ2dwSl9zTUh3XzRsR3BNSjdybURxa0lLNXpXbFJMY2d0QjhyQWZKeHZrNjFTTW50UHpudXZGOXA2NEpmT3hUVWRMZF9kVFMxSzdtUXEwdzIzVWF1SzRvZ1dZNFBoRmcxcmZKcFJCVVdiRTRaY01aUHdlX01kY0l2djh2NG1kSk05R2ZmOXRNUF90a282azlJWnFCMWJJWW5OdzZKN0NNV3pFNGxiSnFtX0RTendVRDlMNXdibHgt?oc=5",
-      "fuente": "Agencia de Periodismo Investigativo",
-      "fecha": "2026-12-29T14:36:07.000Z",
-      "tema": "Petro"
-    },
-    {
-      "titulo": "Salida de última hora en el Real Madrid: equipo emitió comunicado oficial e hizo anuncio",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaFh6anhPZ0NMNjRLbkZxaHRJOGpFd1lIdTBaOHZ6UXZMVDVTYy1jOG92S0MyTWttZkdGUjh5OWlmaXhXUFFFV01NdTFNZnE2UHlxU3VRTTBEX0xYaDBBbEthM0F0Yk5wckRiZ1hOMTM0eXAyRldrRkhQd1kxbjhfRmQyakY4TDVSQUtoOWZuTGpiLW16UjRGTTFvTVVUcXJWYTBCb1pTTTM5Q3o2anFGc3VuYXgwVXdSTXFlSklQNzBmZEhrbnVHdUtIN0dmTkVZMGfSAdcBQVVfeXFMTmpfeHVTQnc1TXJpTDVvTGhBdkVHcFFTeldrT3BjMnBaamN2WTh5eXBhUVVnN0J6QzJ1ek1TUlg3Zmg5SXF3X3NTT096ZXQwbmFKWkNsd216UDY2R0VyN0V1eGpkZ2VCbEJDX3BZV1JnRktNRTFlLU9UVmpSdTd3cFNwRGJkRHdBZm5kYURiNm5BdGV5QVhmZ2x1RFUtOHVWVTVlZjU1amhzRV9XV3drSFJ5c19FZ2kwa2FnRjN2RnRYUUEtNUFMZVRwYVctRGJWaHVrT29TbzA?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-29T14:35:42.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "La Ley de Espectáculos Públicos alcanza recaudo histórico en 2026 | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDZtUEQwZHU3a2hPa3E5SXZ2Y2tvcEFXUHZhc19qZndFdlFTS3VKbVo0dE9mV2U3aElVNmdobHZ5Q20tUC1ILWZkT0Njb2w2WURVMUVZVEJDaGpYdHpnZTRmRE1kcG1nUjVsTDRpczZITnoyN0RVd3BmSXk0SW9VTVVLa0pSTEdHUHhQUjdualpTRWJ4VUFBR2dsTFBUcFpYS1FINk9Zek4zNkpnUzhveFF1ZWFZOUYyR1hNS1JMVlowQdIBxwFBVV95cUxQVVNhSjJBTTM2YU1nSTVMTTRlaENEdXBueUVURmlENlBNczJFYUFqVm01dWdPQ29DZ2FVS2pXUXBzOUhKUmhxa2g4SC1FREZWRWZ4RVFSYXlhTFR4S0ZfNnF5Uk0xYkdnak9WWHBmWDF0NUprMkhuRVBvSVQ2dER0eVNYLXh3LWJTbjN5TFhfZzNEZThuRERESUR6bWxjUmpqLXVOYkFEMGx6dDMwbXQyU1A1QWNOV2xjWE43X2ZFc2xhTTVZTlZ3?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-29T14:32:24.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "Balance Legislativo 2026 de Colombia: Más efectividad del Ejecutivo con menos legisladores propios",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ2xvZFVaXzhreTd1eUJOSDZMM3FHVWNaQ1JMdDVDdlVEeWN0LWRuR0h6QkFSdkRGMkpyVU1mSWJkVE1iS3o5bnc0dHNjMWVuUkxVSUtvOGlRd3ZlLU9JSGtFcGdzNDc0RTV5NTZDbTBzWkVySmFTcWtqbjF1MnNPSmFGdEFDT1lJZVVTQzNvQWw5ZklzbHMtUlpmTS1rcWJpQlBNTzMtLVFPS1EwOFhLdVNuOHlRdEJ6eEpGVm1TY0pxRnBsYmdZSXU4dFA2d0Fo?oc=5",
-      "fuente": "Directorio Legislativo",
-      "fecha": "2026-12-29T14:28:20.000Z",
-      "tema": "Congreso"
-    },
-    {
-      "titulo": "Atención: las primeras imágenes del atentado criminal al periodista José Antonio Hurtado en Arauca",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ0JGT29XMTlDWXZZeHlCbWxETHkxS0Q0WUoyRW9MQUxXRDE2WG1XM3loSWVuYU41SmphTF9pUUxEZm10VlBpRUNncDZFcnRPbXo1M2VJWUIydTNRd3pDZnd6UWZqSkhlb3dKbVJTcjB6WkRtU0ZiRFhycTE4NDVxU2F6N0VkTjc3b3lJMXVjcXFZcEVNRmJMb2xTQkNnSHJJRGVkY0NMWlU5Nzc0OFVrY3FTc3c3VTNRcl9iYmpoM2tLdTJfTG1udFpzaTZJUXJOQWQtZDhiekE0MUgzSXloaEc4UHFwZw?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-29T14:26:11.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "Ejército destruyó depósito clandestino del ELN en Chocó donde se fabricarían hasta 800 artefactos explosivos",
-      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWDNJbEl4M3U1Vkp5Rmh6LVRWS3R5VnJkNkI5UDBqYlU2TjNoUkgzZlk1NmJwZFhBSkZiRUhGckN0V3dzdE1Rd2xfbGVDV0czbjdHWWVJd1Ewa0R5aDRjeFprcjU2dTVXUFJ4bnRaN2tDSTRKb1p4LTkyZ3k1ZEpjejdQeDNWcUY0ZFEtLWRLNFNjNHFIaHZFaU9hUFBhLU5vbFRhM1VXWFo0ZWdfU2tEb3lJOWRXWE43QWZlQXVrOGhwenA1em5OVkNOVElRTmFaQUxabmJ3SExKa1VqVmhpU0pXd2pobTdIS21BWlBHN29iajdzb1ZDVFlMRF9CNFNWdmtkTHlnTTJ5Qjg4OVE?oc=5",
-      "fuente": "CAMBIO Colombia",
-      "fecha": "2026-12-29T14:25:40.000Z",
-      "tema": "Fuerza Pública"
-    },
-    {
-      "titulo": "Sicarios dispararon contra el periodista José Antonio Hurtado, director de Kapital Stereo, en Colombia: una persona murió y el vehículo recibió 22 disparos",
-      "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdjN0cDctZnRrQllOZHJLOGJRUnB3cFF0MGtTc2VvNHhZeGwwY3FrYWxFVy1MMTBmWTJzUXBxbmw5NDU5aXZhU3NFNUFiMXljdmhBd0xNb0MwbWhYTFpsNFRXVVFReVBYQU0waWZibGhPQUZLNy1md2JPMW1XSm9FeWlsTFl4Tm5kSlhJVHdmMmVKVVZTZWdiTEhWY0hod25aemVzQkhXMk92Y1J0dlR5a1poNkJ5c3ZEQzJPOXVrVGpMeW1tVlg0VEtaZVhLaDNWMVN5Xzd5c1dQRFdKaXlWSW5EVVhGVWVZVzJFdUFTcFhtV2RjTENvZjRPV01HNFBnbXdhVVpadjl1YVh4T2VxWNIBqwJBVV95cUxQSVJKcU9pTXNWb0RBR3VIRGljdlRKMkRTR2J1UmpHT3VqcjFCZzJzcTJGMXF2UHRXYmxrb2JKUkxLaG9BNFZvaHFiQ2JiVXpDdm5NbTlCNkctRTU2c1gwUDU4N2ViblM3T2ptR1ktWWZyX0FwbFphTzg1RDRHWlRjdlFjUzR6T0tYbVRZeDA5dDNrazh1ZGxQVll6a3dXUWJieUpOcUxVNnRUODVBOFNINnNOVWgwVkV3Z3NHeThlVC0yRjdOeU13Nk1YMGVxS2dQcFA5dUFNYjlpODk3dUVCTDg0OXctekl5bkh0Vk5PaENidXZ1THZEckhTNjFzbjFjTEVuSEh4N1FPQlZTZVN2dWtUUFB5R3lCV3h2NU9ScElsbExNMFhBeHRJNA?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T14:24:45.000Z",
-      "tema": "Regiones"
-    },
-    {
-      "titulo": "Donald Trump reúne al Escudo de las Américas tras atacar Cuba: ¿qué papel tendría Colombia y cómo están las cartas en la región?",
-      "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPY0dObklZaVo4cXhBbnhBbHg1OUozay1zTktIcFlITUdKR2szWmtsNGtyZW1WQ3N3WUtpbS1Hay1WXzBFRklCWEJsbUxneGdmSUtweTRITTVIMXBiUGZ6VFhud210NGdmS3hWMVlnMUJqaW05TU9Lb0ZmTm12YkRlUUpwOWs3cllnVGNyQzJnclV4YzVHUmdoLUt4cElxellEeXFjSERVSGl5aS1WUEJXSlBHR3dRYXVpY21sdWlKZU4zMkpTZnIwcC0xcDlvLUpCcHJ1NmlzdC1sdjdtT0QxQlk2Y0VpbWlkd21xSXNaTXVfOFozdk9CYVQzSHVCOW5mVHJNSDZzT1lYd9IBjwJBVV95cUxOR29pQ3RoUzdzWVlMSV92ZUJ6X0tva3B1Ul9XaWxyR3BFQ18tbFBDaHVZMTJUeS1uTTh3R19LWEt2V2NsZzZZYmxxTGlWQ0NaZTZNUlg4UklQd2h2OFpKQ3J5eDhRajU4ZGQwVHJZMElUMlI5akJvTGY1dDB1ZTlrYW91NjdOYkk3TmRhb3I4bHd2TmQ2STMxYmdvQWpBb3ZGQXJ4X3doaEJVaVc0dDBMdkdCX1hEUHlSQ1pHdjU1ZHZkd3prQlJhY3ZVU09HcTVOSUx3RkdoaDluLW9qS3BCRC1oRDVoYnQxbEljQWRnTWF2ZHV3enUwQ3FfQnZTQ2NDZTREam5rMi1wZVVLcnpV?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-29T14:23:53.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "¿Por qué hay una 'invasión de zancudos' en Bogotá? Epidemiólogo explica el origen del aumento de los mosquitos y si son peligrosas sus picaduras",
-      "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSnFjTGpGNjZCY0g4RVMteDdhSEdCcy1yeFJibmVUa01MWFNGVDM0enFkN2ZVT1Utb2tNTHB4Y2NCYy1jUWM1RmN6aHBoYmtKYU10NVV4S1htZ1N1V21LTE0yRjE0XzFTdnpGdUs5SzZia3Y4ZllNbmxwVnFneVdVb1VORUF5cl8weTNud2JvTmZHbWVWVEJTc0x4NkF1dmY0SXVlTUxGbTBwRmlQcHp3dTBJTHo0Nzdnc010WUVUN2YyMENzd0R1Q2UyU2t0YWVFTlhRYk82bFZmcUNoZlh6cEUtaTZpV2JtY1paRGRlSFNpYjlMZEpBR0FCNnpnT1YxV1NJNFVzNlFWdFo3?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-29T14:18:03.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "De la alegría del vals al dolor de una despedida: los últimos recuerdos de Quiñones junto a su esposa Ana Gabriela | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTklmRGZkREg1aUpCMV9ZOFJJdDc5Yi1pMlliZnpQWU84WEhpUVFwZGRYWklSMTRuUG1uS052ektmY2xqYlJxMlNOZHJZcGxtVU9Xd21fVFJmNTNjQV9qNFdtY3VZWGpvYnR0Smp3MktMUDJBc1MxWXJwNHFKUkRickE0aXVIRm90VlNXdU1uU0lValdBRlpiMTd0R2lyd00yamEteTYyWGVKR2s2cmQwUE84T3pxaHVKWFlKaXN2NA?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-29T14:17:21.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "En mensaje de Año Nuevo, el ELN planteó un “frente de resistencia” para sacar del poder a Abelardo de la Espriella en 2027: “Vienen tiempos de represión y guerra”",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZ2tJbkxSWmRzbVdoSXdDbHU2TkJwQXpyNDNYbm04UkNSTU1HeS1ob3h1bVh1RnlLaEVNYzZ6RDcxc3E3WUpjelptTlVlalZYQjJQMmp4Y0QyOVRHVDlSSGtweTZpQ0x2UHFFN2N4ZTFKbURUVWljMUVsVklKNGYtbXluZC1DTFh1QjVxZExMdU1WeTJ4QlBjZFpzWExGUXpVcnJpUndtSjlhRnJpZW1BUVdiSGtmQVFfbW9HNE16RGQ2dUdNaHlkNXJTcjFldU1RVkxBWFlQbWJIVFBLV08tNFFRMG9FdXc5d3dlbjA2OEtMckpRTXNFYk9URVVKSWhsS0p1SEdKa2tXQkhKeDNjVkxNam94TC13UXZYOUtpbEZCUjNFUGdfUtIBwwJBVV95cUxObnBvY3o0c1hBeF9RMlNWWnZRb1NvYlRxSFVqRUVIak1GNEo2NTE2aURTbW94eS1oY0xCWVRWYUh6dXFEbEhWdVhZMDU3REFsQ0ZsbnJ5WWk1Rk5yLTVSRG1aMlc4dDFucW44dzB0c1cyU1dYMUFFSE9aOUtTMkxQSWRPV0hBeHhrNHV1VmtkUWtnWHdWblljbllIR2VqbU9PMXc1dnRTcHJzX28zTW51UVR3VjZFVmZJSktTeEJ6WEN3VktkdzE1T05RdEh0X1EzYnRPaEtLS0Q3ekFma1F6bWdhbEhVMWxacVcwNS1VcEFvRjNNbnBGbi1EZlNBMVJpMXNjRVZPS1JwYmZaMDNyTl9SV3ZOQU9xLW5rRHdEN1lFV0tmbndKYWEtOFB2RTVLOHM0ZmFGREVZdkx5NjZCUnRRZw?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T14:13:00.000Z",
-      "tema": "Fuerza Pública"
-    },
-    {
-      "titulo": "Violento robo a reconocido supermercado de cadena en Bogotá: ladrón apuntó con arma traumática a policía",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNnFfNTJFcjNndTJLREl0ZFRka1NfekpteEpGNURReVR3ZzBoeFRSSVhjdFhRQmlfVlBuRkVLYTdNdEZFQkpzLTJneTFHWWVBdXZRR3NkbDZzR0xUeGtKLUJ5dEZnUGQzbUVvS3BVNUI0YUt3ajJpRW90d2VYNkFzSmhtMXNHTjV0OVRBakM1NWlLY3dJVlVOM1JWOS12TTl1S0NrNnRDem5OSl9WMC1wUl8zS0FOWUZjd1V6dXBHaGZkQ0tEazhtM1ZUOGNTcERlaUp6Ty0yRjhnZF9OdG43a3hR?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-29T14:10:41.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "Elecciones de mitad de mandato 2026 en Texas: Resultados en vivo",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdE16V1MyM3YwZXUzbklUdTQ4c0pfZktOVmxsX0RVQUhYYjg0OWotTC1iT1BRNi05UUZwaVo3VVIxcElGNUFoa1MtOVFJZmIzYW03blNjb3pNOG94M3NQd2lMTjllZ28zaFhPRUk4OFhSWEJwNmdPYlVDSUJDMTFYNmdUcF94VlVBRVZVZHIzZElwWkZzTXBGRmRwQlI2RXJWRktZ?oc=5",
-      "fuente": "Telemundo",
-      "fecha": "2026-12-29T14:00:21.000Z",
-      "tema": "Congreso"
-    },
-    {
-      "titulo": "¿Qué tanto se diluyó el ajuste fiscal propuesto por el gobierno De la Espriella?",
-      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLU5XSnFMcHVFazE1UHhCT0Q5VWs4U2dXYmNOa0gzd0Q0NzJPanBqQWpTcmY2NVdTWi1XLVdDN25TcGFBV0dWUXFKZElyNmI3Sl9wUVVRQURDN3I1cG4tQkEwT2hPUHhxdzFwVzBWLWlGcFFGSnNEbzJramZQVTRRWWRMdFM?oc=5",
-      "fuente": "Forbes Colombia",
-      "fecha": "2026-12-29T13:55:04.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Barranquilla y Puerto Colombia ofrecen descuentos en el predial de 2027 sobre los mismos 18.000 predios: ¿a quién deben pagar sus propietarios?",
-      "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNWU3M0xpSG1GRHlkUjQ0emZRTWZNalpGcUFHSVJraEw4QW9OWUtTcWIyNHJoZGZOUnhIT1U1MDduWTNyNVgyZm4yVUpZNGwzLTJOdm52YUZEckNESmF0TFdmblAtWG9ka0ppN0ZUNWd0S0szcEZMUGs5Z084N1NXRS1sV0ZLUzN2U3pTVl9LVmtYeVAwbFNNVU9TblhmYXNzYVZWVk1LVm54ektHWkx2Wm5PaVJMeS02S2QwSHZTSVZZSTlGRHp4QTVYaWF4ekZrSks4UW5qRmhHb1FlTVBaRkdXdkpkM0padHFETkVCMEdvU0l4cVZ4bURiRGN2QW9nSER2RGZKOFhGcXRyNEpQZFpVdzhTdThFNnJ6LTNQZzbSAaYCQVVfeXFMTkVpVlM3Y0FZc1k0ZTZQT21ib3dfSEQzcnBiQURUemhZOFV1R2ljTWt5RUl3ZFh6TWxrOFdnVzFMVE5QTW9PNmNudHlwRVp1ZnA5XzBMNXRna2lxZS0za1Q5NDE0LVIzWkkyNGJXOW1zTjJqNmFOeTJfUE1pUUFpYUdyb0tWeUxVNjJOcUZPcTY4ODUzNzNrNlBXYzhuekNDVEJWbmJDT2k4cFVfdkJvMjlsbnRsLWNRZTd5VFRWU01lNGRDX0dNVnJHNjR4YjBmN1hkeDkyb1hxSW55Y0xjQ3Y2TE1CTjdZY0I4SElTTjBGNTlvMkFmMVZsVEFnUEVRSVZDM0YwQ0NjYllRdHU5VHRISnF5ak81eGIxV2hJMWdmcE52aW9B?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-29T13:55:00.000Z",
-      "tema": "Regiones"
-    },
-    {
-      "titulo": "Gobierno calma a los arroceros: aclara qué pasará con aranceles de EE. UU. y crea mesa técnica con cinco prioridades | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlMtUHJ6UllRbXZfSnEzVzdFaGIxUFBVYWM3OENuanY0R2EyUXJXRG8zWlA2Vmd2UjRxaDRnM2R3RVRYYW9NbGxOMEQ5UnNyVDNEOTNLZU1Hb3E5aWwyamRYVXZtUG1mZUI3TVY4SWRwQWJ2OWljM2w1X1cwenZ6ZTBUclhveXdaek95MTVES3FYTnh3X21fdXVHWmhyOFh1ZzdmYXF1aTLSAa4BQVVfeXFMTjZkQ2JnLXplQWpzSlp4ZWcwQ3V4RWtiR2gyNjZEUDBVcjUtNm4yVUR5UkJPVmRoV21TYWhkZW5acUxUY21jYzRudU1QYllWdWZBNUxUOHRGUmN4RHZNRVNzMnhOT213Nk11bm04VTlzTWlpVk00bEQ2YUkzTFJfYXZlNW5WUTdJaEdRX3RCdjhjR21jMnhpbXZBZmZ1RUUzZFdQZm5naHNaV0RRR3BB?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-29T13:54:08.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "Presidente Abelardo De La Espriella se pronunció por el atentado contra José Hurtado, director de emisora Kapital en Arauca: 'He impartido una orden'",
-      "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRzczZHYxUVFKVDdpd1NUUGNMX29PSlBCRzZfMlYyLUZxRjJQQ2xrZHAyWUFESFd0MmF4TFltbGZFZ0JSWXVlUE82WDJ6LXlHYllIeTFfajRzT2x0bkEwSXQwX3RaOHdzVkVaMUVjalVud0l1ZGFyeVNzZTU0ZTFQLWpnRkxLbnhQWnloeHdXMGpMVk9fSkFJYWFZSHM4S09vQmFxUDcwRm8xYk5rXzVuckVwOFhabGZjbmRhcDZCX2p0TnRvREJzLVhLR1dzakw4Y3NucWhaTHpLNmNYYkxldHI4Uk9DYXhOTEdjQjJZaFRzMjVfa1BtNjY0Vl9RMTZhV0pPLXBLaXN1MklLMkdlMXFlUW9oVHo2S09iNnYzVWd0UdIBpwJBVV95cUxOdVdZR2lrTXZpd2k0QUs5dXVZUEYyeVh4UFFlQ3lBdmljM2tDVDFLc0lNUVQ0T0dNV25oeXZKNlFUYzZzOGFxcTV5TWF6QjAySDVES1l0TG5PWk9GUFBqdnRELVJ0ODJpbVQ5bllZQzFYSWpSWTNiRWNRVXhLZGZwUVI4V1pIUngtSDJXckE0NVJXUWpoWU1USFFVeHV6OTdzMEYtSU5vY3A5cThSQWhXZkhtM3RHbjJGZ3J6YV9DenpBQng1Ynp0bXV6VEEwRmtCNzduMFdBa18zaVVjNzhWeVFvLUFzWFpvNmxoelVFZ3VwMzVRaUtoMHRIM21lNm5GaTVNMWlpTkd1MDlTQjc1WkxqdXROOW1fUC1wRWE2QWdwVC1UZThF?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-29T13:47:53.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Raúl Castro habría pedido a su familia que lo mate si EE. UU. intenta capturarlo | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXVwRHZhVjNMaXFqZnBzd1EzSy00UWdFZGxtVEU5OWtGYzhnc21pVmRDU2ZnUG00OEVpcVUybHNwcnc0REZnX3RiT1hmaXAxdnVPYTVqMnNLdlFsSnVKV3I5emx0czlfbmlId3JWRkJlLWVhUm5NTkZza3NNeWNNLU1RWW1kb05NM2NGNE1jOFE4dzJqMlU4NWMzemJMU1VmbEY2VUhUcVZRYktXNUJpbDIyM0I3QdIBuwFBVV95cUxPV2NZYm1xNUhVVm05T29vRnFmTFY3cXRNeE1ncGxUUXdnUHRBdS00YVJJdVFXZmJWMmdhTC13a01qTTVHWWhXOWNiNG9PYkNmVm01VWcyMjJmQTFaZVJjdUozUWlSZkN6RjNjbkxWSVBKWEU5MUZ3WlRJU3pSRTRTV0NWTGFEZ2JkeE8zOG1NbTR0TTVMbXI0VWlJU21fb0FaNDJaUncxVmVYSnVNTDFzUjcyMUlnekhpWk5F?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-29T13:42:47.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "Carlos Suárez, estratega de Abelardo de la Espriella, se desbordó en elogios para Marco Rubio: “Así se empieza a construir un líder para competir por la Presidencia”",
-      "enlace": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOWnRQME5qbTVsdy10MFRpdXNvSTJfZldNdkZHRHBLZklWUjFOX20xbDhHRGRtbk41SjZtaVp3dTh6eURELVZQQnl3ZDlYdFhIMnY0d1VuakU3YTdUZDlYUVZHckwyLXRydlVaNUNfMHFIWXI0VHpTOTdnV0pUcG15dUR3YlVMS25PUHowcldkX0xWRWE3MG82SlNUUGUtc01OcnA2Z1BrMzRXT0NOaklabnBBbzhreVY4cDJLM2x2VFdxdHJ4d2l2UmlEd21MYUxDTnMtcVg3dEFrN3Zwa1BWbHRHckUtWmk3Y1VjVFJmSXhIZU5Rbl9NUVl0Wm5tSDkwYm55SFBHQXNDckgzM0pybDFXMWlMdzNNbnVESTlZT3dPdkw3Slk0STVNX3E5QdIByAJBVV95cUxPYktfMEE1Y2NpLXhKbW42VFg2N2lYazdGcHpkbERnOG9LbEZWZVhBZFI1Ql9MNjE3cnlhb1VnSTQyLU1zN01rdzVrVUtuRndVeEVMTTFYVWJ5NThUdmM4VGRBOTNYSGNFM3hSWnZhNUF4Wm1rcVJzMDdHbHZXWkEwdUtpLXhqajdYU1JmbHZNQmJsVWhpNDVsNEVCbXRTUmNkQ0dDYWFreHZpa201VzV0bGktNDQyaEFZT1NrRmlHY3JxREpoblgzUFYtSDZLMnpabDFzdHVwako5dWdzbGNpTko2bzZsakNTUnJ1Z2pVVTBDTUIwZk1heFF1S0tvNlJIZjRHb1UwRFBXRHFfbWd1SEtrNHpyZVVOeEN1RUdaT0lxbzhCTFEtcGM1UGxDOWc1b0Ffemk5MEVWNUZmaml0ajJHb1BOUi1I?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T13:41:00.000Z",
-      "tema": "Gobierno"
-    },
-    {
-      "titulo": "Este es el disfraz de Petro preso que generó reacciones en el desfile del Cali Viejo: “Hacer esto es digno de admirar”",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOHI1eFdVWUppZE0tZWxxVVIzSTdiMGlqWE43OWtHY0xWbjdfck9OencyeGg2Vy01UE5ZWm1JQ3RSNGNHb1FxNlVMTEhtUTlOMGVkSUcyVTBPSk9FeTc0VlVlVkk0bFBjSEpocEF6YmFKcWZwc1FoZlcxUjl3MEZ5QjBZZHlCYjRsdFdXRndBS0cxWExxVU1VM2NaNW5OQUVScDVoejRGX01ZY0twR1lCUU9aV1A5bVJDMTVleWNXUlByVFd3eHZVWVJFXzIxRjdmWTUybWtycDhlMUxsdXQzcGFsWGVxZnVCZmVHSzJvTHNzQdIBjAJBVV95cUxQYm50bUJLc3BSdUVwUUpHbUFnaEZsdTNScG5uMjB2dU5NT08yazlfempLSFR3aDNHbVgyVXRuOGVKTjVITXplanE2bnRTNDhHTkZwRWo1dEZFdDRhNmVZb0FxZnZ0djVhLUp3UHRQb0JIU0V4cjIwNjJVREdlMk9nUk8tX3dZUElKOEg5M25acW9wLTg1clJiZ0p1SWxKTUZuaDlIdm9OOHN5NnRPRkxnUEVfOGd5WUhfcXJ0LWQxeHZqVlJyODB5bkEteXRSN3c4cWZvOGh4VDY5Um1wMDVWU3ItV20wRFhfYU5DZTBrQTh6ZWJObHpzUkhQMTh6dkhiTjBRUnQ5QzBvMFlj?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T13:41:00.000Z",
-      "tema": "Petro"
-    },
-    {
-      "titulo": "Abelardo De la Espriella anunció duro golpe contra el ELN: mostró imágenes de lo que encontraron en el Chocó",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZnB2V0NtbUdkcUNNdmhDWUtPVUt0QjJqNE5WSVVIVkJjSl8tMjVId0lhYzNvZVBJTERBbTQwcDVid1FBejRCOXVxMV9lWnBDVkVvbzB4ZlZucFpCZjh3N1VPeEFZMGRsRkd6V1JtSk5JQTF1V3FMTXR5aEQ5dTczN01MTVkwOWRvR0swT05KSnBiUVJxLXRWcEpPM1NqVGlrUlBpV0JhNXVrNU1IYWwtQk16dE04MG9NQnNMY3kydlNhZ3RLMGRscE9iUU54bkxmbkFJYjlwMlhvS05UZkt4elR2amw0UHN6eWc?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-29T13:35:32.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "Frisby España dice que no pudo participar en compra de Presto: “favoreció a comprador del Gobierno”",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbkZhMlkzWlpvS2xYVWVfSWxHbWJ6T0I1NDlIR0JLd01WeVFLeHloX2ZHRUlaR193YlhHTXB4eEloZXg5V2hjUjVvWUFKUElhX3FFWlNlQ3IyVy1iWmhuTE93ZE5NSnowclMxcXpxbFp2ejZtR09pNTFPSmFNU1pHSEtuekl1N0UzQThaazU5T1F1NDNhNTNDQzZxaXpfU0h4ZUNZYllINUNUd2ZwVUZuLU82TkFhZXBJQ1Fqekt5eGwtMi1mVUhEN0Q0UmFiUzjSAeMBQVVfeXFMUHhmUVplbUVuV3dOS2hGX1Q3MWg0a3llaWx6SDFRdlBSVllrT3ZhNF83NWQ5WmZkaGxxYUlGZXZ1M0RHMUVya1hPVWFDQUdrR1hxYld0SG1sQzk1cDZkdWNmOVhjVjRSVkZXckF0VHRjS1VuNGFqUGEzWWs3RFVkMWZ6aVQ0Um5ZUzhENTJXNFJ3aFFRYXhwSHBjSlMwRjZpVDNNZ0FjXzdtSUZ4RUstei1rb1NzalJtTk1nRWhkLXg5SjZpcXROZGhJbXFKLTctVm1ZYlc4TjhQNlgyTWJPS2JBN2c?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-29T13:27:09.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "Empresario ofrece su avión para que políticos de izquierda viajen a Cuba para defender al régimen",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd2lDQ0FGck9IQkpCM2ltcmUzaUx4cTJ0amZNclNQd0E4R3Z5YnJLYTRTT0xxVXZBQk5iVUNOcFRMbVZ6bG5yTi1CUUVBY1o5VktTTGNFRnYwNzFUVmlwRGhZeDFSV0lWV0g1MGpqVGxUYTd1bVFRejl3dDBCbzBjOGtFLUVzS3lfRlNlRFF1Sk1GbVphd2NfNUNhY3J6TlBONnBOdUY1a0JkQ0ZZcHd5Vjd6YThLSDJqbTE1TTNGOWwzaURfdnlzLUxEQUlZZzRPcGgxNEFqSUJvbHPSAeABQVVfeXFMTk5NeU9WOGtMekdaUUVPUV9OMEF2T2syeFdlZHZfMjVhNFpwaGtuZG82a09KMHN5cUt6UFB4LUJhQ09qUkt1bU0yckh4UVZaejBvMG9hNjdXY01tMnozRlBzTlV5M2s4V0VxbVlUU1ZjM3g3VXhPX0ZfY19sblNMTU9HUlY5QXdFcnB0THBsclNNWUhIZGRmeXczZkFUYktnU2NFa2VnNDBocmg3TzZ2MFItVEJFMDBuN1A2V3BGaldHRFZGT1ZuMVFJanNqcEVQczRmUUM4YXZvcTlxZEdRRTE?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-29T13:26:24.000Z",
-      "tema": "Congreso"
-    },
-    {
-      "titulo": "Alexandra Fonrodona Montoya, la mamá de la exministra de Cultura Yannai Kadamani en el Gobierno Petro, habría falsificado referencia laboral de Televisión Española: “El documento es falso”",
-      "enlace": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPTWZKLWotWEFOOVJGTGw3VkpqRGw0cW43QWwyX1hYQkhKZS1USXpHTUdpRGFIamFoeEFqNGdwVURSQU5FZi1pemN3QUVXTnF2czRpbEI0dkgzaXJmd0FYVEV2anhUWW9HbHdqa0ttZDhxYlM5czRjWi1POFRZbkRsWFpMYjZ4M0lrYmRjM1hEWlV1aXJCaEUwaHVBUFFyaGFkV1NMQjhUWUtlTF9WTjctVzY4b2ttdGVwNUduMVRaRlJOdmtDM1VvMndIMWE4MXJGcW9mRC1NRkU1YUhxQnZRbU1kN21rTl8xaFBjQUlXNG04Wi1hd29jaE53MHZDeXptVFFwd0MySkNlZVRhbTJJYU82ZjBGd0dweDVlOXNoSWMtNFM0V1MtNGcyNThxNFRMbHpMR3N1N3RCd3NvekJfdmhYenN0WlMzNm5YONIB5wJBVV95cUxORUIwSTdxNE0xdURzcEZoTmlnOWpFSzRUQ1J1NER4UGFMOG9OaHNaX1ZmNUdlcWZhUDJYTGNYNXk1VVViRGVZanZJNWFhRF9mREUxeFNxalNuVkNDTjV2VlRVRFpEZGoyMFRMUHpPTFNTdHZsZnlEQVNrV24zTTNYYUx0WTc2U3I5M0NMUEN3Rjc2WjlpUVN1LTdmbXJmOEZteThtcnhWVW5EdVJudURkM1htNkl2a3pLTFJMTkhQbElOczJnTS1LU1pQT2Yxbm1hRWdIaTZ2MmRZcFRobl9BM0xlUEx4M2ZuTkVfWGt6ejZDWFFLTV8xdFQ2QWRKQTc2TzBOMmZiLXBmT3QybjJ5S2puNndJUldDZjFTVWh2TkNKYWM2WDB1YVgxMWJpaThwSmFSSVBXc01SWTJQNGxpTjJwMkdUT1JaYjRBMnllMG53VHdCM2tqbktVUi0wX1A2WkZQVlVQMA?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T13:25:00.000Z",
-      "tema": "Petro"
-    },
-    {
-      "titulo": "Alcaldía de Soacha denunció penalmente a padres de menores lesionados con pólvora durante diciembre de 2026: “Que padres y madres de familia entendamos que la seguridad de los menores es responsabilidad de nosotros”",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQYlRGZ1JLdVk5RXpqeHBYZXg4d19UMGVKTVV6T01iMUt2bzhXV3IxZFhic0lRNUxCMzFweEhjTzdfWWVBSmZSeG91WlgwOWxqMnY5SFBraWNHQ3VtQ2Z5UkVmamxmTERBZ0VUbmtzX3BTb2ptWUNIRklYZ2h0VXFGOW85R005VGR0ZDRPdlM2WWhvVHlmUmszbTc5N3dNMkVUamdORUlRWXVyYi1iU1Z6V3NKTWxYLUpKSXYxY2FXWU1oVHJwTlJXMVJ0QUt1ZlJrdnBkNTJYbTNpbVRyZVIyczJEZE93bVdDcERZbGV3RFJsVmNtWFlXWDgxaWJlcVllYjYwc2xlT2tsSTdKNExNZkF0REhnMmQyQXA2TFhQUWJaVzd4YmdLcy1tWnpRWmFOZVFUemswdVdqNUpLeVQ2WU96c3VrLWU5VFJ5a0dGX1ZiODBBYnlrX3BVS1k5WmY2TXR3NWVMdmVab3ZqU2xkQnVaR3VuelJBZ0Zz0gGWA0FVX3lxTFBlWUExY0FHWElUanRUSkhKYlVYZUZEOWQxYTdlWGk1NHBmR2RORVljNE9HX0NkRDhtazdRNEpISFdGN19ndXJKLUFEN1lxaHlSeVVISkJ1cGI4WWVobmVqV2Q0cWJKVkMwZldNVU1IcUJNbnhHWGlZUDF0bXhCM3piM09tZHdiLUVtZXlfNEZXU29OUlY3aWxWVEhjb0dsVk1fVl9JYWM0cDBycjZPTHM4MGhrSHp6eEs0ajZwTFVDMXBCR2t5UTJQNFFOb1R4QmUwU0tYaHN0Ul8zekFJd096eC02NVAzc2ExRjFjMlZOY3RSYTNEaVBDSjR4X0JyZllZTi1tb3U2VnJ5LUpTTV9aNl92VnpTVlAzc29JRWNxT0lfaEs2LTJ1WFRiWnN6T05DaFp1X2Q3Q0owcGMybWgyOUp6bXBSMWVibG10aTNCc2tjb2hVU004dUpxSl9SV0h0T3ZOSTd2VGpubkE2eHJLczRjaEV6bHMxLXlNbkVFNzJMeUwtQ0pwUFQtOFR5VU83YndmWEE?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-29T13:24:56.000Z",
-      "tema": "Regiones"
-    },
-    {
-      "titulo": "A la cárcel cinco señalados de fraude con libranzas por $2.700 millones",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVhnUXRxcm5hTmNTZ1Z5UFJFQ2lrRHpUQ1ZKTkZPWkxiQzA5VmtDY285QmJaLUVMZkR5elV2MW4tNzRpSVV1cUxibjEzdlNFcksxRXUyNm9VemluNmJzY1ZGbDZfQ0h3dlYzbmN4RFhjejBXOWpIVUhmVURCMy1SdXVPWkZqZkJ2VTBKWHpVbG1XYnNjeDVLZWVaTzlqLW8yZzBLa09DTGUweDdBdU9DV9IBtgFBVV95cUxOS2lXdlNvS0RjZWJvMnJqeG5rUHBhZ3NLZ1gyVFhjZE5EMnhrOERJeEtzSDdyYUVzWXJUYnB0VTkyaVN3Y1o0Z3FDQkVGTU4yZ0RUd25teDh1VE9ZU3VSckY5SHh5bndPWm1nVEx5NWJ0bW5jMWk4dVZRbnJUallqZzdSd2otVTF2ZnhYNVYwRWRUTUQ1Q0xtdDRTaWh1ZXRtQl9NdjFWMXF4UWFpZUZ3cmRoYlFMZw?oc=5",
-      "fuente": "Canal 1 En vivo",
-      "fecha": "2026-12-29T13:17:36.000Z",
-      "tema": "Justicia"
-    },
-    {
-      "titulo": "Tom Rae, el astrofotógrafo de 21 años que durmió en la nieve para capturar una impresionante imagen de la Vía Láctea sobre Nueva Zelanda: 'Se alineó'",
-      "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNc3VqTGljaEF3aFVaWVpabjlfZktybk1xSWVPMEhkc0tpNjVDYlpSZElHSDBKcm52UmFrcGpPZ0diUURLQUtHS1JES2h6QUJ3ZDFfUmhrS3lEbzFXeUxpSHc4S0QyNXpLc2MxZDNIdGZ5UzU1Y2tFQzJOMmlBSDhKbHFSWUpyeXBxYWoyRUs0QlFrcG04M21uaENKZU9ZbXlzNDZZOWVWQUlCQ0IyZmdwLUN0VU9jcHdjaHpheldUVkN2OGxHS1FMcVNzcWpPM0RyZy1iME9RQXRtaDN2UG03dmVYbjNTOXYwVEtYVmxOSVJvRG5ZYllRYXhtOVFKVkltNDFTSThCYkdzR0NtTk50d0xOS3FPNEdyalhR0gGgAkFVX3lxTFB6OWpwbzJkTk1VSTJzaDV3elFmdzdmQ0ticHlvSlhHY2ZJbTVOWG1nYTVtYXlfVkNZOEF1ZldSeE9DRms0T0VPcWhrWkZwQlpWSko2QXI4dUd5ODNJeU5DWU5XVUQ0Qnl2MHZSTEN5S1FkMUNKc0VROEI4ZDBUUkZwQWcxY1JsLVhEYU5lWjVLWnZ3b3BnMkRvU0RYUW1DVEI4THRreEUtVU1ZSjV6MmRrYTRhWi1veEV1d0xrOS01TDRRNjJHc2NHeGlVeGtmTEprY0ZJaEdJMEdVbENKV1FYSWpqWEVfS3RkSWhVT3J6NE9MX3VtZmdIZ25NMDNKRURJZXlmcnNTd09rdGpleGZmTU5QLWdRRzVxeFU1Vnltag?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-29T13:15:12.000Z",
-      "tema": "Última hora"
-    },
-    {
-      "titulo": "De la Espriella: los jefes del ELN en Cuba huyen a Nicaragua",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYXpzQ3p6cU81NFR3Z1U1T3BTTHFoWmdRZ2QxVHAxMkFoQWxIV0Jnam5pbjlpU3oxR2NCb3kydi1rY1F5SU13X21WaEUtZ05HUGdTLUhzODNJc2NlS2pnUmNKc3pRUWhhd0g0eTZpWFZfUEJMblFTaWsxRW9qZGlPVmlkUHpDSFhaMUstc1JPSl9IR3hzWEhpQklwdEhUWW9XUHIxcDNZZFYtTF94STdoQkN4VE4zWW9JU2dQckNwZW10NnZpdEg3OTZYLTlMMmdSMWfSAdcBQVVfeXFMUHJXQ0pjUFNRMGVDNGJER2NUekNEdzJTalQ1eS13N0xlY0p0S3lMb3U4bS00NlNlTkNxMjdFaGJobzQ0bVRCS1U4RDljMmxlbmVJQWxHNUNGelVqR2tsbTR2YUZKTUZLZjJZR2t6TVZKdVRiOWlTSFg4T3RnZG5EWlNaV0FkRFM5cWtXS1N4cGUtYWlRV3hLdFJwSHdOUF9zcF9rLXljbUQxd0JSbU9kUTVLQ2dteG1aX2tEaDJvcmVkaVBVcWhUTXZTT1JZODdlckxXV1hxQUE?oc=5",
-      "fuente": "Estrella Digital",
-      "fecha": "2026-12-29T13:06:38.000Z",
-      "tema": "Congreso"
-    },
-    {
-      "titulo": "Desmantelan red de trata de mujeres entre España, Francia y Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMEs0MkpubTZGU3BhOEZMRUdneXllaEc2ejhzNkk3WXlUYjdNenZvRkZYYlowZHY4cmE5dEVJd0pkM3Vldmk3eXVNRG5TdVlnWl9PZ3BFbzVxQ1dXSFBkOFVKMG9SSUxCOXpGWllFLVVlRzNRVlhPVEdVenBETUgyckotUGhGSDJMUVNvc2hUdGJVbTRDNG1TR3RQTUVGVmowZ0FYaEItYnU?oc=5",
-      "fuente": "Diario Versión Final",
-      "fecha": "2026-12-29T13:03:53.000Z",
-      "tema": "Fuerza Pública"
     }
   ]
 }
